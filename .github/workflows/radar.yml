@@ -1,0 +1,62 @@
+name: radar
+
+on:
+  schedule:
+    - cron: "30 0 * * *"   # 06:00 IST, every day
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ["radar/**", "tests/**", ".github/workflows/radar.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: radar
+  cancel-in-progress: false
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install pytest
+      - run: python -m pytest -q
+
+  scan:
+    needs: test
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+
+      # Reuse yesterday's LLM cache so unchanged pages cost nothing.
+      - uses: actions/cache@v4
+        with:
+          path: .cache
+          key: radar-cache-${{ github.run_id }}
+          restore-keys: radar-cache-
+
+      - name: Scan
+        env:
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+          GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-2.5-flash' }}
+        run: python -m radar run
+
+      - name: Publish if changed
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "radar-bot@users.noreply.github.com"
+          git add docs/data/signals.json
+          if git diff --cached --quiet; then
+            echo "No change in signals."
+          else
+            git commit -m "Nightly scan $(date -u +%F)"
+            git push
+          fi

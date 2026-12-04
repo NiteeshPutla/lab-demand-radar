@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lab Demand Radar</title>
+<meta name="description" content="Ranked, source-verified signals that AI labs need expert data, RL environments and evaluations.">
+<style>
+  :root {
+    --bg: #f6f5f1; --panel: #ffffff; --ink: #16181d; --muted: #5d636f; --line: #e3e1da;
+    --accent: #1f5eff; --accent-soft: #e8eeff; --ok: #0f7b4f; --ok-soft: #e3f4ec;
+    --warn: #a1520b; --warn-soft: #fbefe2; --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --panel:#171a21; --ink:#eceef2; --muted:#9aa1ad; --line:#2a2f3a;
+            --accent:#7aa2ff; --accent-soft:#1c2540; --ok:#4cc98f; --ok-soft:#14291f; --warn:#f0a35b; --warn-soft:#2d2115; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.55 var(--sans); }
+  a { color: var(--accent); text-decoration: none; } a:hover { text-decoration: underline; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 28px 20px 64px; }
+  header { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; align-items: flex-end; }
+  h1 { font-size: 28px; letter-spacing: -0.02em; margin: 0 0 4px; }
+  h1 .dot { display:inline-block; width:10px; height:10px; border-radius:50%; background:var(--ok); margin-right:10px;
+            box-shadow: 0 0 0 0 var(--ok); animation: ping 2.4s infinite; vertical-align: middle; }
+  @keyframes ping { 0%{box-shadow:0 0 0 0 rgba(15,123,79,.45)} 70%{box-shadow:0 0 0 10px rgba(15,123,79,0)} 100%{box-shadow:0 0 0 0 rgba(15,123,79,0)} }
+  .sub { color: var(--muted); margin: 0; max-width: 640px; }
+  .by { color: var(--muted); font-size: 13px; text-align: right; }
+  .banner { margin: 18px 0 0; padding: 10px 14px; border-radius: 10px; background: var(--warn-soft); color: var(--warn); font-size: 14px; }
+  .stats { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line);
+           border-radius: 12px; overflow: hidden; margin: 22px 0; }
+  .stat { background: var(--panel); padding: 14px 16px; }
+  .stat b { display: block; font-size: 22px; letter-spacing: -0.01em; font-variant-numeric: tabular-nums; }
+  .stat span { color: var(--muted); font-size: 12.5px; }
+  .stat.good b { color: var(--ok); }
+  .filters { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-bottom: 14px; }
+  .seg { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; background: var(--panel); }
+  .seg button { border: 0; background: none; padding: 7px 14px; font: inherit; font-size: 13.5px; color: var(--muted); cursor: pointer; white-space: nowrap; }
+  .seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+  select { font: inherit; font-size: 13.5px; padding: 7px 10px; border-radius: 999px; border: 1px solid var(--line);
+           background: var(--panel); color: var(--ink); }
+  .count { color: var(--muted); font-size: 13px; margin-left: auto; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; margin-bottom: 12px; }
+  .top { display: flex; gap: 14px; align-items: flex-start; }
+  .rank { font: 600 13px var(--mono); color: var(--muted); min-width: 26px; padding-top: 3px; }
+  .main { flex: 1; min-width: 0; }
+  .tags { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 8px; }
+  .tag { font-size: 12px; padding: 2px 9px; border-radius: 999px; background: var(--bg); color: var(--muted); border: 1px solid var(--line); }
+  .tag.lab { background: var(--ink); color: var(--bg); border-color: var(--ink); font-weight: 600; }
+  .tag.prod { background: var(--accent-soft); color: var(--accent); border-color: transparent; }
+  .headline { font-size: 17px; font-weight: 600; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .meta-row { display: grid; grid-template-columns: 1fr 2fr; gap: 6px 18px; font-size: 14px; }
+  .meta-row dt { color: var(--muted); } .meta-row dd { margin: 0; }
+  .score { text-align: right; min-width: 92px; }
+  .score b { font: 600 24px var(--mono); }
+  .bar { height: 5px; border-radius: 3px; background: var(--line); margin-top: 6px; overflow: hidden; }
+  .bar i { display: block; height: 100%; background: var(--accent); }
+  .score small { display: block; color: var(--muted); font-size: 12px; margin-top: 4px; }
+  .opener { margin-top: 12px; padding: 10px 12px; border-left: 3px solid var(--accent); background: var(--accent-soft);
+            border-radius: 0 8px 8px 0; font-size: 14px; display: flex; gap: 10px; align-items: flex-start; }
+  .opener p { margin: 0; flex: 1; }
+  .copy { border: 1px solid var(--line); background: var(--panel); color: var(--ink); border-radius: 6px; font-size: 12px; padding: 3px 8px; cursor: pointer; }
+  details { margin-top: 12px; }
+  summary { cursor: pointer; color: var(--muted); font-size: 13.5px; }
+  .ev { border-top: 1px dashed var(--line); padding: 12px 0 2px; margin-top: 10px; font-size: 14px; }
+  blockquote { margin: 0 0 8px; padding: 8px 12px; background: var(--bg); border-radius: 8px; font-family: Georgia, "Times New Roman", serif; font-size: 15px; }
+  .verified { display: inline-block; font: 600 11px var(--sans); color: var(--ok); background: var(--ok-soft); padding: 1px 7px; border-radius: 999px; margin-left: 6px; vertical-align: 2px; }
+  .src { color: var(--muted); font-size: 13px; margin-bottom: 6px; }
+  .kv { margin: 3px 0; } .kv em { font-style: normal; color: var(--muted); }
+  .empty { text-align: center; color: var(--muted); padding: 40px; }
+  h2 { font-size: 18px; margin: 40px 0 12px; letter-spacing: -0.01em; }
+  .funnel { display: grid; grid-template-columns: repeat(7, 1fr); gap: 8px; }
+  .step { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 10px; font-size: 12.5px; }
+  .step b { display: block; font: 600 18px var(--mono); }
+  .step.reject { border-color: var(--warn); } .step.reject b { color: var(--warn); }
+  .method { color: var(--muted); font-size: 14px; max-width: 760px; }
+  code { font: 13px var(--mono); background: var(--bg); padding: 1px 5px; border-radius: 4px; }
+  footer { margin-top: 36px; color: var(--muted); font-size: 13px; }
+  @media (max-width: 760px) {
+    .stats { grid-template-columns: repeat(2, 1fr); } .stat:last-child { grid-column: span 2; }
+    .funnel { grid-template-columns: repeat(2, 1fr); }
+    .meta-row { grid-template-columns: 1fr; } .meta-row dt { margin-top: 4px; }
+    .top { flex-wrap: wrap; } .score { text-align: left; width: 100%; order: 3; }
+    .by { text-align: left; }
+    .seg { width: 100%; overflow-x: auto; scrollbar-width: none; border-radius: 12px; }
+    .seg button { padding: 7px 11px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1><span class="dot" aria-hidden="true"></span>Lab Demand Radar</h1>
+      <p class="sub">Public evidence that AI labs need expert decision data, RL environments or evaluations, mapped to a specific offering and ranked. Every quote below is checked word for word against its source.</p>
+    </div>
+    <div class="by" id="by"></div>
+  </header>
+  <div id="banner"></div>
+  <section class="stats" id="stats" aria-label="Run summary"></section>
+  <div class="filters" role="group" aria-label="Filters">
+    <div class="seg" id="product"></div>
+    <select id="lab" aria-label="Lab"></select>
+    <select id="domain" aria-label="Domain"></select>
+    <span class="count" id="count"></span>
+  </div>
+  <main id="list"></main>
+
+  <h2>How this run worked</h2>
+  <div class="funnel" id="funnel"></div>
+  <p class="method">
+    The agent reads labs' own job boards (Greenhouse and Ashby JSON feeds), searches their research posts and model releases
+    (Tavily), and pulls new arXiv work. It drops pages
+    that don't mention the lab or any target domain, and asks Gemini for at most three specific signals per page.
+    Two guards then run in code: the <b>quote guard</b> rejects any evidence that isn't found word for word in the page, and the
+    <b>attribution guard</b> reassigns signals whose lab isn't named in the source. Surviving signals are mapped to one concrete
+    offering, scored as <code>specificity × recency × source type × confidence × lab tier</code>, and combined per
+    lab, domain and product with a noisy-OR, so independent signals that back each other up raise the score.
+  </p>
+  <footer id="footer"></footer>
+</div>
+
+<script>
+const GITHUB_URL = "https://github.com/NiteeshPutla/lab-demand-radar";
+const AUTHOR = "Niteesh Putla";
+const PRODUCT_LABEL = { expert_decision_data: "Expert Decision Data", rl_environment: "RL environment", evaluation: "Evaluation" };
+const nice = s => (s || "").replace(/_/g, " ").replace(/\b\w/g, c => c.toUpperCase());
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
+const safeUrl = u => /^https?:\/\//i.test(u || "") ? u : "#";
+const $ = id => document.getElementById(id);
+const state = { product: "all", lab: "all", domain: "all" };
+let DATA = null;
+
+async function load() {
+  for (const path of ["data/signals.json", "data/sample.json"]) {
+    try {
+      const r = await fetch(path, { cache: "no-cache" });
+      if (r.ok) return await r.json();
+    } catch (e) { /* try next */ }
+  }
+  throw new Error("No data file found");
+}
+
+function ago(iso) {
+  const h = Math.round((Date.now() - new Date(iso)) / 36e5);
+  if (isNaN(h)) return "unknown";
+  if (h < 1) return "just now"; if (h < 48) return h + "h ago";
+  return Math.round(h / 24) + "d ago";
+}
+
+function renderHeader() {
+  const m = DATA.meta, c = m.counts;
+  $("by").innerHTML = `Built by ${esc(AUTHOR)}<br><a href="${GITHUB_URL}">Source on GitHub</a> · model <code>${esc(m.model || "n/a")}</code>`;
+  if (m.sample) $("banner").innerHTML = `<div class="banner"><b>Sample data.</b> Fictional labs, shown to preview the layout. Run <code>python -m radar run</code> to replace it with a real scan.</div>`;
+  const stats = [
+    [c.documents, "pages scanned"],
+    [c.signals_verified, "signals verified"],
+    [c.quotes_rejected, "quotes rejected by the verifier", "good"],
+    [c.opportunities, "ranked opportunities"],
+    [ago(m.generated_at), "last automated scan · " + new Date(m.generated_at).toLocaleDateString()],
+  ];
+  $("stats").innerHTML = stats.map(([v, l, cls]) => `<div class="stat ${cls || ""}"><b>${esc(v)}</b><span>${esc(l)}</span></div>`).join("");
+  if (m.run_url && /^https:\/\/github\.com\//.test(m.run_url))
+    $("stats").lastElementChild.insertAdjacentHTML("beforeend", `<span><br><a href="${esc(m.run_url)}" target="_blank" rel="noopener">View the Actions run ↗</a></span>`);
+  const steps = [
+    [c.queries, "searches"], [c.documents, "pages found"], [c.documents_after_filter, "passed keyword filter"],
+    [c.signals_extracted, "signals proposed"], [c.quotes_rejected, "rejected: quote not in source", "reject"],
+    [c.signals_verified, "verified signals"], [c.opportunities, "opportunities"],
+  ];
+  $("funnel").innerHTML = steps.map(([v, l, cls]) => `<div class="step ${cls || ""}"><b>${esc(v)}</b>${esc(l)}</div>`).join("");
+  $("footer").innerHTML = `${esc(m.error_count || 0)} isolated errors this run · labs: ${esc((m.labs || []).join(", "))} · window: last ${esc(m.time_range)}`;
+}
+
+function renderFilters() {
+  const opps = DATA.opportunities;
+  $("product").innerHTML = [["all", "All products"], ...Object.entries(PRODUCT_LABEL)]
+    .map(([k, l]) => `<button data-k="${k}" aria-pressed="${state.product === k}">${l}</button>`).join("");
+  $("product").onclick = e => { const k = e.target.dataset.k; if (k) { state.product = k; renderFilters(); renderList(); } };
+  const opt = (vals, cur, all) => `<option value="all">${all}</option>` +
+    vals.map(v => `<option value="${esc(v)}" ${v === cur ? "selected" : ""}>${esc(nice(v))}</option>`).join("");
+  $("lab").innerHTML = opt([...new Set(opps.map(o => o.lab))].sort(), state.lab, "All labs");
+  $("domain").innerHTML = opt([...new Set(opps.map(o => o.domain))].sort(), state.domain, "All domains");
+  $("lab").onchange = e => { state.lab = e.target.value; renderList(); };
+  $("domain").onchange = e => { state.domain = e.target.value; renderList(); };
+}
+
+function signalHtml(s) {
+  return `<div class="ev">
+    <blockquote>“${esc(s.evidence_quote)}”<span class="verified" title="Found word for word in the source">✓ verbatim</span></blockquote>
+    <div class="src"><a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener noreferrer">${esc(s.title)}</a>
+      · ${esc(nice(s.source_type))} · ${esc(s.published || "date unknown")} · specificity ${esc(s.specificity)}/5</div>
+    <p class="kv"><em>Says:</em> ${esc(s.observation)}</p>
+    <p class="kv"><em>Inference:</em> ${esc(s.inferred_need)}</p>
+    <p class="kv"><em>Would disprove it:</em> ${esc(s.disconfirming)}</p>
+  </div>`;
+}
+
+function renderList() {
+  const list = DATA.opportunities.filter(o =>
+    (state.product === "all" || o.product === state.product) &&
+    (state.lab === "all" || o.lab === state.lab) &&
+    (state.domain === "all" || o.domain === state.domain));
+  $("count").textContent = `${list.length} of ${DATA.opportunities.length}`;
+  if (!list.length) { $("list").innerHTML = `<div class="empty">No opportunities match these filters.</div>`; return; }
+  $("list").innerHTML = list.map((o, i) => `
+    <article class="card">
+      <div class="top">
+        <div class="rank">#${i + 1}</div>
+        <div class="main">
+          <div class="tags">
+            <span class="tag lab">${esc(o.lab)}</span>
+            ${o.tier ? `<span class="tag">${esc(nice(o.tier))}</span>` : ""}
+            <span class="tag prod">${esc(PRODUCT_LABEL[o.product] || o.product)}</span>
+            <span class="tag">${esc(nice(o.domain))}</span>
+          </div>
+          <p class="headline">${esc(o.headline)}</p>
+          <dl class="meta-row">
+            <dt>Likely buyer</dt><dd>${esc(o.buyer)}</dd>
+            <dt>Why now</dt><dd>${esc(o.why_now)}</dd>
+          </dl>
+        </div>
+        <div class="score" title="0-100: specificity × recency × source × confidence × tier, noisy-OR across signals">
+          <b>${esc(o.score)}</b>
+          <div class="bar"><i style="width:${Math.max(0, Math.min(100, +o.score || 0))}%"></i></div>
+          <small>${esc(o.confidence)} confidence</small>
+        </div>
+      </div>
+      <div class="opener"><p><b>Opener:</b> ${esc(o.opener)}</p><button class="copy" data-t="${esc(o.opener)}">Copy</button></div>
+      <details ${i === 0 ? "open" : ""}><summary>Evidence (${o.signal_count} signal${o.signal_count === 1 ? "" : "s"})</summary>
+        ${o.signals.map(signalHtml).join("")}
+      </details>
+    </article>`).join("");
+}
+
+document.addEventListener("click", e => {
+  if (!e.target.classList.contains("copy")) return;
+  navigator.clipboard?.writeText(e.target.dataset.t).then(() => { e.target.textContent = "Copied"; setTimeout(() => e.target.textContent = "Copy", 1500); });
+});
+
+load().then(d => { DATA = d; renderHeader(); renderFilters(); renderList(); })
+      .catch(err => { $("list").innerHTML = `<div class="empty">Couldn't load data: ${esc(err.message)}</div>`; });
+</script>
+</body>
+</html>
