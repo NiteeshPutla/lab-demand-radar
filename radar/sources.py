@@ -1,5 +1,7 @@
 """Where evidence comes from: Tavily web search (per lab) and arXiv (field-wide)."""
 
+from __future__ import annotations
+
 import hashlib
 import time
 import urllib.parse
@@ -114,8 +116,7 @@ class JobBoardSource:
         "ashby": "https://api.ashbyhq.com/posting-api/job-board/{slug}",
     }
 
-    def __init__(self, *, max_per_lab=4, cache=None):
-        self.max_per_lab = max_per_lab
+    def __init__(self, *, cache=None):
         self.cache = cache or DiskCache(None)
 
     def fetch(self, lab, ats, slug):
@@ -126,7 +127,9 @@ class JobBoardSource:
             payload = net.request_json("GET", url, timeout=90)
             self.cache.set(key, payload)
         parser = parse_greenhouse if ats == "greenhouse" else parse_ashby
-        return select_relevant_jobs(parser(payload, lab), self.max_per_lab)
+        # Return every relevant role, best first: prefilter applies the per-lab cap only after
+        # the domain check, so a strong role further down the board isn't cut before it is seen.
+        return select_relevant_jobs(parser(payload, lab))
 
 
 def parse_greenhouse(payload, lab):
@@ -161,18 +164,21 @@ def parse_ashby(payload, lab):
     return docs
 
 
-def select_relevant_jobs(docs, limit):
+def select_relevant_jobs(docs, limit=None):
     """Rank a lab's open roles by how clearly they are about training or evaluating models."""
     from .catalog import JOB_KEYWORDS
+    from .extract import matched_terms, normalize, term_pattern
+
+    pattern = term_pattern(JOB_KEYWORDS)
 
     def relevance(d):
-        title, body = d.title.lower(), d.text.lower()
-        return 3 * sum(k in title for k in JOB_KEYWORDS) + sum(k in body for k in JOB_KEYWORDS)
+        title, body = normalize(d.title), normalize(d.text)
+        return 3 * len(matched_terms(pattern, title)) + len(matched_terms(pattern, body))
 
     scored = [(relevance(d), d) for d in docs]
     scored = [(s, d) for s, d in scored if s >= 3]  # one title hit, or several body hits
     scored.sort(key=lambda x: (x[0], x[1].published or ""), reverse=True)
-    return [d for _, d in scored[:limit]]
+    return [d for _, d in scored[:limit]]  # limit=None keeps all
 
 
 def _html_to_text(value):

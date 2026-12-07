@@ -61,7 +61,7 @@ def main(argv=None):
 
     tavily_key = os.environ.get("TAVILY_API_KEY")
     gemini_key = os.environ.get("GOOGLE_API_KEY") or os.environ.get("GEMINI_API_KEY")
-    model = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+    model = os.environ.get("GEMINI_MODEL") or "gemini-2.5-flash"  # blank in .env -> default
     missing = [n for n, v in (("TAVILY_API_KEY", tavily_key),) if not v]
     if not args.dry_run and not gemini_key:
         missing.append("GOOGLE_API_KEY")
@@ -75,7 +75,7 @@ def main(argv=None):
         min_specificity=args.min_specificity, time_range=args.time_range, model=model,
     )
     llm = None if args.dry_run else GeminiLLM(
-        gemini_key, model, min_interval=float(os.environ.get("RADAR_LLM_MIN_INTERVAL", "4")),
+        gemini_key, model, min_interval=float(os.environ.get("RADAR_LLM_MIN_INTERVAL") or "4"),
         cache=llm_cache,
     )
     result = pipeline.run(

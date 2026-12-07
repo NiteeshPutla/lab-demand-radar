@@ -91,13 +91,12 @@ def collect(config, web, arxiv, report, jobs=None):
 
 def prefilter(docs, config, report):
     """Cheap keyword gate before any LLM spend."""
-    domain_words = [w for words in catalog.DOMAINS.values() for w in words]
+    demand = extract.term_pattern(catalog.DEMAND_KEYWORDS)
+    domain = extract.term_pattern([w for words in catalog.DOMAINS.values() for w in words])
     kept_by_lab, arxiv_docs, jobs_by_lab = {}, [], {}
     for d in docs:
         text = extract.normalize(d.title + " " + d.text)
-        if not any(w in text for w in catalog.DEMAND_KEYWORDS):
-            continue
-        if not any(w in text for w in domain_words):
+        if not demand.search(text) or not domain.search(text):
             continue
         if d.first_party:
             jobs_by_lab.setdefault(d.lab_hint, []).append(d)  # the lab's own board: no mention check
@@ -113,7 +112,7 @@ def prefilter(docs, config, report):
 
     kept = []
     for items in jobs_by_lab.values():
-        kept.extend(newest_first(items)[: config.max_jobs_per_lab])
+        kept.extend(items[: config.max_jobs_per_lab])  # already ranked by relevance at the source
     for items in kept_by_lab.values():
         kept.extend(newest_first(items)[: config.max_docs_per_lab])
     kept.extend(newest_first(arxiv_docs)[: config.max_arxiv_docs])

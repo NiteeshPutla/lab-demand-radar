@@ -64,6 +64,8 @@ board, not the model, and they get the highest source weight because the budget 
 
 ## Run it
 
+Needs Python 3.9 or newer; there is nothing to install.
+
 ```bash
 cp .env.example .env            # add TAVILY_API_KEY and GOOGLE_API_KEY
 python -m radar run --dry-run   # search + filter only, no LLM spend: see which pages would be analysed

@@ -80,3 +80,9 @@ def test_parse_ashby_skips_unlisted():
 def test_select_relevant_jobs_drops_unrelated_roles():
     docs = parse_greenhouse(GREENHOUSE, "Anthropic")
     assert [d.title for d in select_relevant_jobs(docs, 4)] == ["Research Engineer, RL Environments - Anthropic"]
+
+
+def test_select_relevant_jobs_has_no_cap_by_default():
+    jobs = [{"absolute_url": f"https://x/{i}", "title": f"RL Environments Engineer {i}",
+             "first_published": "2026-11-01", "content": "reward design"} for i in range(6)]
+    assert len(select_relevant_jobs(parse_greenhouse({"jobs": jobs}, "Anthropic"))) == 6

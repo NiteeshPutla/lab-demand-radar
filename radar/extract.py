@@ -121,6 +121,45 @@ def verify_quote(quote, source_text):
     return True
 
 
+class TermMatcher:
+    """Whole-word matcher for keyword lists ("law" must not match "flaw").
+
+    Plurals: a trailing "s" is allowed, and a term ending in consonant + "y" also matches its "-ies"
+    form ("vulnerability" -> "vulnerabilities"), reported as the original term. Longer forms are tried
+    first, so "rl environment" is one match, not also "environment". An empty list matches nothing.
+    """
+
+    def __init__(self, terms):
+        self._canonical = {}
+        for term in (t.strip().lower() for t in terms):
+            if term:
+                self._canonical[term] = term
+        for term in list(self._canonical):
+            if len(term) > 1 and term.endswith("y") and term[-2] not in "aeiou":
+                self._canonical.setdefault(term[:-1] + "ies", term)  # a real term of that spelling wins
+        forms = sorted(self._canonical, key=len, reverse=True)
+        alts = "|".join(re.escape(f) for f in forms)
+        self._pattern = re.compile(rf"(?<![a-z0-9])({alts})s?(?![a-z0-9])") if forms else None
+
+    def search(self, text):
+        """First match in already-normalized text, or None."""
+        return self._pattern.search(text) if self._pattern else None
+
+    def found(self, text):
+        """The distinct original terms found in already-normalized text."""
+        if not self._pattern:
+            return set()
+        return {self._canonical[m] for m in self._pattern.findall(text)}
+
+
+def term_pattern(terms):
+    return TermMatcher(terms)
+
+
+def matched_terms(matcher, text):
+    return matcher.found(text)
+
+
 def lab_mentioned(lab_name, source_text):
     lab = catalog.lab_by_name(lab_name)
     if not lab:

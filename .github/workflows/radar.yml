@@ -58,5 +58,7 @@ jobs:
             echo "No change in signals."
           else
             git commit -m "Nightly scan $(date -u +%F)"
+            # main may have moved while the scan ran; replay this one-file commit on top of it.
+            git pull --rebase origin main
             git push
           fi

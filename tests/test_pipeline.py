@@ -155,3 +155,28 @@ def test_job_board_post_is_first_party_and_attribution_is_forced():
     assert opp["lab"] == "Cohere" and opp["signals"][0]["source_type"] == "job_posting"
     assert result["meta"]["counts"]["attributions_corrected"] == 1
     assert result["meta"]["run_url"].endswith("/runs/1")
+
+
+def test_job_cap_applies_after_domain_filter():
+    """Generic post-training roles that rank higher must not crowd out a domain-specific role."""
+    from radar.sources import JobBoardSource
+
+    def job(i, title, content):
+        return {"absolute_url": f"https://jobs.example.com/{i}", "title": title,
+                "first_published": "2026-12-01", "content": content}
+
+    board = {"jobs": [job(i, f"Post-Training Researcher {i}", "Post-training and evaluation of frontier models.")
+                      for i in range(4)]
+             + [job("sre", "RL Environments Engineer", "Build RL environments for Kubernetes incident response.")]}
+
+    class Cache:  # serve the board from "cache" so no network call is made
+        def get(self, key):
+            return board
+
+        def set(self, key, value):
+            pass
+
+    docs = JobBoardSource(cache=Cache()).fetch("Cohere", "greenhouse", "cohere")
+    config = pipeline.Config(labs=["Cohere"], use_arxiv=False, max_jobs_per_lab=4)
+    kept = pipeline.prefilter(docs, config, pipeline.Report())
+    assert [d.url for d in kept] == ["https://jobs.example.com/sre"]

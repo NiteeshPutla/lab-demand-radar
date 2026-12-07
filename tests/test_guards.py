@@ -33,3 +33,31 @@ def test_lab_mention_uses_word_boundaries():
     assert not lab_mentioned("Meta", "We store metadata about each run.")
     assert lab_mentioned("Meta", "Meta Superintelligence Labs released a new eval.")
     assert not lab_mentioned("Not A Lab", SOURCE)
+
+
+def test_keyword_matching_is_whole_word():
+    from radar.extract import matched_terms, normalize, term_pattern
+
+    p = term_pattern(["law", "sre", "eval", "evaluation", "rl environment", "environments"])
+    assert not p.search(normalize("A security flaw; outlaws; medieval disrespect"))
+    assert matched_terms(p, normalize("Our evals and SREs follow the law.")) == {"eval", "sre", "law"}
+    # Overlapping terms count once: "rl environments" is not also "environments".
+    assert matched_terms(p, normalize("Build RL environments")) == {"rl environment"}
+
+
+def test_model_names_alone_do_not_attribute_a_lab():
+    paper = "We evaluate Gemini, Llama, Claude and Grok on AWS with GitHub Copilot."
+    for lab in ("Google DeepMind", "Meta", "Anthropic", "xAI", "Amazon AGI", "Microsoft AI"):
+        assert not lab_mentioned(lab, paper), lab
+    assert lab_mentioned("Google DeepMind", "Google DeepMind released Gemini 3.")
+
+
+def test_keyword_matching_plurals_and_empty_list():
+    from radar.extract import matched_terms, normalize, term_pattern
+
+    p = term_pattern(["vulnerability", "policy", "day"])
+    found = matched_terms(p, normalize("Triage vulnerabilities and policies; two days."))
+    assert found == {"vulnerability", "policy", "day"}  # -ies maps back; vowel+y ("days") uses plain -s
+    empty = term_pattern([])
+    assert empty.search("anything at all") is None and matched_terms(empty, "anything") == set()
+    assert term_pattern(["", "  "]).search("text") is None

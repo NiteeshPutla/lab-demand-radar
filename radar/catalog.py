@@ -54,24 +54,26 @@ DEMAND_KEYWORDS = [
     "reward", "rubric", "human data",
 ]
 
+# "aliases" decide attribution: a page counts as being about a lab only if it names one of them.
+# Keep them to organisation names. Model and product names (Gemini, Llama, Claude, Grok, AWS,
+# Copilot) appear in countless third-party papers and benchmarks that merely use those models.
 # "jobs" = public job-board JSON feed (no key, no scraping). Only boards confirmed live are listed;
 # labs without one are covered by web search.
 LABS = [
     {"name": "OpenAI", "tier": "frontier", "aliases": ["openai"],
      "jobs": {"ats": "ashby", "slug": "openai"}},
-    {"name": "Anthropic", "tier": "frontier", "aliases": ["anthropic", "claude"],
+    {"name": "Anthropic", "tier": "frontier", "aliases": ["anthropic"],
      "jobs": {"ats": "greenhouse", "slug": "anthropic"}},
-    {"name": "Google DeepMind", "tier": "frontier", "aliases": ["deepmind", "google deepmind", "gemini"]},
-    {"name": "Meta", "tier": "frontier", "aliases": ["meta superintelligence", "meta ai", "llama", "meta"]},
-    {"name": "xAI", "tier": "frontier", "aliases": ["xai", "grok"],
-     "jobs": {"ats": "greenhouse", "slug": "xai"}},
+    {"name": "Google DeepMind", "tier": "frontier", "aliases": ["deepmind", "google deepmind"]},
+    {"name": "Meta", "tier": "frontier", "aliases": ["meta superintelligence", "meta ai", "meta"]},
+    {"name": "xAI", "tier": "frontier", "aliases": ["xai"]},
     {"name": "Mistral AI", "tier": "emerging", "aliases": ["mistral"]},
     {"name": "Cohere", "tier": "emerging", "aliases": ["cohere"],
      "jobs": {"ats": "ashby", "slug": "cohere"}},
     {"name": "Thinking Machines Lab", "tier": "emerging", "aliases": ["thinking machines"]},
     {"name": "Reflection AI", "tier": "emerging", "aliases": ["reflection ai"]},
-    {"name": "Amazon AGI", "tier": "enterprise", "aliases": ["amazon agi", "amazon nova", "aws", "amazon"]},
-    {"name": "Microsoft AI", "tier": "enterprise", "aliases": ["microsoft ai", "microsoft", "copilot"]},
+    {"name": "Amazon AGI", "tier": "enterprise", "aliases": ["amazon agi", "amazon"]},
+    {"name": "Microsoft AI", "tier": "enterprise", "aliases": ["microsoft ai", "microsoft"]},
 ]
 
 UNATTRIBUTED = "Unattributed"
