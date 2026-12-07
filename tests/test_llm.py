@@ -58,3 +58,25 @@ def test_thought_parts_are_ignored():
     payload = {"candidates": [{"content": {"parts": [
         {"text": "thinking...", "thought": True}, {"text": '{"a": 1}'}]}}]}
     assert parse_gemini(payload) == {"a": 1}
+
+
+def test_circuit_breaker_skips_a_down_model_until_cooldown_ends():
+    clock = [0.0]
+    request, calls = fake({"primary": [503, OK], "backup": [OK, OK]})
+    client = GeminiLLM("k", "primary", fallback_models="backup", min_interval=0, cooldown=600,
+                       request=request, clock=lambda: clock[0])
+    client.generate_json("s", "p1", {})
+    client.generate_json("s", "p2", {})             # primary is in cooldown: straight to backup
+    assert calls == ["primary", "backup", "backup"]
+    clock[0] = 601                                   # cooldown over: primary gets another chance
+    client.generate_json("s", "p3", {})
+    assert calls[-1] == "primary" and client.usage == {"backup": 2, "primary": 1}
+
+
+def test_models_in_cooldown_are_still_tried_last():
+    request, calls = fake({"primary": [503, OK], "backup": [503, 503]})
+    client = GeminiLLM("k", "primary", fallback_models="backup", min_interval=0, request=request,
+                       clock=lambda: 0.0)
+    with pytest.raises(net.HTTPError):
+        client.generate_json("s", "p1", {})          # both go down
+    assert client.generate_json("s", "p2", {}) == {"ok": True}  # still tried, primary recovered
