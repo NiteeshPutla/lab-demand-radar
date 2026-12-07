@@ -1,4 +1,7 @@
-"""End-to-end run: collect -> filter -> extract -> verify -> map -> score -> rank.
+"""End-to-end run: collect -> filter -> extract -> verify -> map -> score -> rank -> deep dive.
+
+The first six stages are a fixed pipeline. The last one is an agent (see deepdive.py) that
+investigates the top opportunities and chooses its own follow-up searches.
 
 Every stage isolates failures per item (one bad page or one failed LLM call never
 kills the run) and records them in the run report shipped with the output.
@@ -28,9 +31,11 @@ class Config:
     max_opportunities: int = 25
     time_range: str = "month"
     model: str = ""
+    deep_dive_top: int = 5        # how many top opportunities the agent investigates (0 = off)
 
 
-def run(config, *, web=None, arxiv=None, jobs=None, llm=None, now=None, dry_run=False, run_url=None):
+def run(config, *, web=None, arxiv=None, jobs=None, llm=None, now=None, dry_run=False, run_url=None,
+        agent=None):
     now = now or datetime.now(timezone.utc)
     report = Report()
     report.run_url = run_url
@@ -43,6 +48,7 @@ def run(config, *, web=None, arxiv=None, jobs=None, llm=None, now=None, dry_run=
     signals = extract_and_verify(docs, llm, config, report)
     mapped = map_all(signals, llm, config, report)
     opportunities = rank(mapped, config, now, report)
+    deep_dive(opportunities, agent, config, report)
     return {
         "meta": report.meta(config, now),
         "catalog": {"products": catalog.PRODUCTS, "domains": list(catalog.DOMAINS)},
@@ -232,6 +238,27 @@ def rank(mapped, config, now, report):
     return opportunities
 
 
+def deep_dive(opportunities, agent, config, report):
+    """Let the agent investigate the top opportunities. Ranking is not changed: the verdict is
+    shown next to the score so a person can weigh it (the agent has no eval set yet)."""
+    if agent is None or config.deep_dive_top <= 0:
+        return
+    for opp in opportunities[: config.deep_dive_top]:
+        try:
+            result = agent.investigate(opp)
+        except Exception as exc:  # noqa: BLE001
+            report.error("deep_dive", f"{opp['lab']} / {opp['domain']}", exc)
+            continue
+        opp["deep_dive"] = result
+        c = report.counts
+        c["deep_dives"] += 1
+        c["agent_steps"] += len(result["steps"])
+        c["agent_searches"] += result["searches"]
+        c["agent_evidence_verified"] += len(result["evidence"])
+        c["agent_quotes_rejected"] += result["quotes_rejected"]
+        c["agent_" + result["verdict"]] += 1
+
+
 # --- output -----------------------------------------------------------------
 
 def write_output(path, result, *, allow_empty=False):
@@ -251,7 +278,8 @@ class Report:
     COUNT_KEYS = (
         "queries", "documents", "documents_after_filter", "signals_extracted", "quotes_rejected",
         "attributions_corrected", "below_specificity", "signals_verified", "signals_mapped",
-        "opportunities",
+        "opportunities", "deep_dives", "agent_steps", "agent_searches", "agent_evidence_verified",
+        "agent_quotes_rejected", "agent_corroborated", "agent_weakened", "agent_inconclusive",
     )
 
     def __init__(self):

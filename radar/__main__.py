@@ -9,6 +9,7 @@ import sys
 from . import catalog, pipeline
 from .cache import DiskCache
 from .llm import GeminiLLM
+from .deepdive import DeepDiveAgent
 from .sources import ArxivSource, JobBoardSource, TavilySource
 
 
@@ -42,6 +43,9 @@ def main(argv=None):
     r.add_argument("--max-docs-per-lab", type=int, default=6)
     r.add_argument("--min-specificity", type=int, default=3)
     r.add_argument("--no-arxiv", action="store_true")
+    r.add_argument("--deep-dive", type=int, default=5, metavar="N",
+                   help="let the agent investigate the top N opportunities (0 = off)")
+    r.add_argument("--deep-dive-steps", type=int, default=8, help="max agent steps per opportunity")
     r.add_argument("--dry-run", action="store_true", help="collect and filter only; no LLM calls")
     r.add_argument("--allow-empty", action="store_true", help="overwrite output even if empty")
     r.add_argument("-v", "--verbose", action="store_true")
@@ -73,16 +77,25 @@ def main(argv=None):
     config = pipeline.Config(
         labs=labs, use_arxiv=not args.no_arxiv, max_docs_per_lab=args.max_docs_per_lab,
         min_specificity=args.min_specificity, time_range=args.time_range, model=model,
+        deep_dive_top=args.deep_dive,
     )
     llm = None if args.dry_run else GeminiLLM(
         gemini_key, model, min_interval=float(os.environ.get("RADAR_LLM_MIN_INTERVAL") or "4"),
         cache=llm_cache,
     )
+    web = TavilySource(tavily_key, time_range=args.time_range, cache=source_cache)
+    arxiv = ArxivSource(cache=source_cache)
+    jobs = JobBoardSource(cache=source_cache)
+    agent = None if llm is None or args.deep_dive <= 0 else DeepDiveAgent(
+        llm, web=TavilySource(tavily_key, time_range="year", cache=source_cache),  # wider window for checking
+        arxiv=arxiv, jobs=jobs, max_steps=args.deep_dive_steps,
+    )
     result = pipeline.run(
         config,
-        web=TavilySource(tavily_key, time_range=args.time_range, cache=source_cache),
-        arxiv=ArxivSource(cache=source_cache),
-        jobs=JobBoardSource(cache=source_cache),
+        web=web,
+        arxiv=arxiv,
+        jobs=jobs,
+        agent=agent,
         llm=llm,
         dry_run=args.dry_run,
         run_url=github_run_url(),
@@ -106,6 +119,11 @@ def main(argv=None):
     if llm is not None:
         print(f"LLM calls made this run: {llm.calls}", file=sys.stderr)
     written = pipeline.write_output(args.out, result, allow_empty=args.allow_empty)
+    if counts["deep_dives"]:
+        print(f"Agent: {counts['deep_dives']} deep dives, {counts['agent_steps']} steps, "
+              f"{counts['agent_evidence_verified']} quotes verified, {counts['agent_quotes_rejected']} rejected; "
+              f"{counts['agent_corroborated']} corroborated, {counts['agent_weakened']} weakened, "
+              f"{counts['agent_inconclusive']} inconclusive", file=sys.stderr)
     print(f"{'Wrote' if written else 'Kept previous'} {args.out}: "
           f"{counts['opportunities']} opportunities from {counts['signals_verified']} verified signals "
           f"({counts['quotes_rejected']} quotes rejected)", file=sys.stderr)

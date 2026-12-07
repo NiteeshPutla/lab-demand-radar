@@ -77,6 +77,18 @@
   .method { color: var(--muted); font-size: 14px; max-width: 760px; }
   code { font: 13px var(--mono); background: var(--bg); padding: 1px 5px; border-radius: 4px; }
   footer { margin-top: 36px; color: var(--muted); font-size: 13px; }
+  .dd { margin-top: 12px; border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; }
+  .dd-head { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; font-size: 14px; }
+  .verdict { font: 600 12px var(--sans); padding: 2px 9px; border-radius: 999px; }
+  .verdict.corroborated { background: var(--ok-soft); color: var(--ok); }
+  .verdict.weakened { background: var(--warn-soft); color: var(--warn); }
+  .verdict.inconclusive { background: var(--bg); color: var(--muted); border: 1px solid var(--line); }
+  .dd-meta { color: var(--muted); font-size: 12.5px; }
+  .dd p.sum { margin: 6px 0 0; font-size: 14px; }
+  .trace { margin: 8px 0 0; padding-left: 20px; font-size: 13px; color: var(--muted); }
+  .trace li { margin: 4px 0; } .trace b { color: var(--ink); font-weight: 600; font-family: var(--mono); font-size: 12.5px; }
+  .trace .obs { display: block; font-size: 12px; white-space: pre-wrap; opacity: .85; }
+  .stance { font-size: 11px; font-weight: 600; margin-left: 6px; color: var(--muted); }
   @media (max-width: 760px) {
     .stats { grid-template-columns: repeat(2, 1fr); } .stat:last-child { grid-column: span 2; }
     .funnel { grid-template-columns: repeat(2, 1fr); }
@@ -117,6 +129,11 @@
     <b>attribution guard</b> reassigns signals whose lab isn't named in the source. Surviving signals are mapped to one concrete
     offering, scored as <code>specificity × recency × source type × confidence × lab tier</code>, and combined per
     lab, domain and product with a noisy-OR, so independent signals that back each other up raise the score.
+    Finally, an <b>agent</b> investigates the top opportunities: it chooses its own next step (search the lab's job
+    board, the web or arXiv, read a page, record a quote, or stop), and gives a verdict. Its quotes go through the same
+    quote guard, evidence already behind the opportunity doesn't count, and a "corroborated" or "weakened" verdict
+    without a verified quote to back it is downgraded to "inconclusive". The verdict is shown beside the score; it
+    doesn't change the ranking.
   </p>
   <footer id="footer"></footer>
 </div>
@@ -169,7 +186,8 @@ function renderHeader() {
     [c.signals_verified, "verified signals"], [c.opportunities, "opportunities"],
   ];
   $("funnel").innerHTML = steps.map(([v, l, cls]) => `<div class="step ${cls || ""}"><b>${esc(v)}</b>${esc(l)}</div>`).join("");
-  $("footer").innerHTML = `${esc(m.error_count || 0)} isolated errors this run · labs: ${esc((m.labs || []).join(", "))} · window: last ${esc(m.time_range)}`;
+  const agentLine = c.deep_dives ? `Agent deep-dived the top ${esc(c.deep_dives)}: ${esc(c.agent_corroborated)} corroborated, ${esc(c.agent_weakened)} weakened, ${esc(c.agent_inconclusive)} inconclusive (${esc(c.agent_evidence_verified)} quotes verified, ${esc(c.agent_quotes_rejected)} rejected). ` : "";
+  $("footer").innerHTML = agentLine + `${esc(m.error_count || 0)} isolated errors this run · labs: ${esc((m.labs || []).join(", "))} · window: last ${esc(m.time_range)}`;
 }
 
 function renderFilters() {
@@ -196,6 +214,27 @@ function signalHtml(s) {
   </div>`;
 }
 
+function deepDiveHtml(d) {
+  if (!d) return "";
+  const icon = { search_job_board: "🗂", search_web: "🔎", search_arxiv: "📄", read: "📖", record_evidence: "✍️", finish: "🏁" };
+  const argText = a => Object.entries(a || {}).filter(([k]) => k !== "quote").map(([k, v]) => `${k}: ${String(v).slice(0, 80)}`).join(" · ");
+  const adjusted = d.verdict_adjusted ? ` <span class="dd-meta">(agent said “${esc(d.claimed_verdict)}”; not enough verified evidence)</span>` : "";
+  return `<div class="dd">
+    <div class="dd-head"><b>Agent deep dive</b><span class="verdict ${esc(d.verdict)}">${esc(d.verdict)}</span>${adjusted}
+      <span class="dd-meta">${d.steps.length} steps · ${d.searches} searches · ${d.evidence.length} quote${d.evidence.length === 1 ? "" : "s"} verified · ${d.quotes_rejected} rejected</span></div>
+    ${d.summary ? `<p class="sum">${esc(d.summary)}</p>` : ""}
+    ${d.evidence.map(e => `<div class="ev">
+      <blockquote>“${esc(e.quote)}”<span class="verified">✓ verbatim</span><span class="stance">${esc(e.stance)}</span></blockquote>
+      <div class="src"><a href="${esc(safeUrl(e.url))}" target="_blank" rel="noopener noreferrer">${esc(e.title)}</a> · ${esc(nice(e.source_type))} · ${esc(e.published || "date unknown")}</div>
+      ${e.note ? `<p class="kv"><em>Agent's note:</em> ${esc(e.note)}</p>` : ""}</div>`).join("")}
+    <details><summary>What the agent did (${d.steps.length} steps)</summary><ol class="trace">
+      ${d.steps.map(s => `<li><b>${icon[s.tool] || "•"} ${esc(s.tool || "?")}</b> ${esc(argText(s.args))}
+        ${s.reasoning ? `<span class="obs">Why: ${esc(s.reasoning)}</span>` : ""}
+        <span class="obs">→ ${esc(String(s.observation || "").split("\n")[0].slice(0, 180))}</span></li>`).join("")}
+    </ol></details>
+  </div>`;
+}
+
 function renderList() {
   const list = DATA.opportunities.filter(o =>
     (state.product === "all" || o.product === state.product) &&
@@ -211,6 +250,7 @@ function renderList() {
           <div class="tags">
             <span class="tag lab">${esc(o.lab)}</span>
             ${o.tier ? `<span class="tag">${esc(nice(o.tier))}</span>` : ""}
+            ${o.deep_dive ? `<span class="verdict ${esc(o.deep_dive.verdict)}">agent: ${esc(o.deep_dive.verdict)}</span>` : ""}
             <span class="tag prod">${esc(PRODUCT_LABEL[o.product] || o.product)}</span>
             <span class="tag">${esc(nice(o.domain))}</span>
           </div>
@@ -227,6 +267,7 @@ function renderList() {
         </div>
       </div>
       <div class="opener"><p><b>Opener:</b> ${esc(o.opener)}</p><button class="copy" data-t="${esc(o.opener)}">Copy</button></div>
+      ${deepDiveHtml(o.deep_dive)}
       <details ${i === 0 ? "open" : ""}><summary>Evidence (${o.signal_count} signal${o.signal_count === 1 ? "" : "s"})</summary>
         ${o.signals.map(signalHtml).join("")}
       </details>
