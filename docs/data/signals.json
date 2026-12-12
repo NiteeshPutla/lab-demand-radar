@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-11T15:31:40+00:00",
-    "run_url": "https://github.com/NiteeshPutla/lab-demand-radar/actions/runs/48814493201",
+    "generated_at": "2026-12-12T14:58:07+00:00",
+    "run_url": "https://github.com/NiteeshPutla/lab-demand-radar/actions/runs/48988479161",
     "model": "gemini-3.8-flash",
     "labs": [
       "OpenAI",
@@ -21,23 +21,23 @@
     "sample": false,
     "counts": {
       "queries": 43,
-      "documents": 385,
+      "documents": 383,
       "documents_after_filter": 88,
-      "signals_extracted": 100,
-      "quotes_rejected": 10,
+      "signals_extracted": 109,
+      "quotes_rejected": 9,
       "attributions_corrected": 1,
-      "below_specificity": 1,
-      "signals_verified": 75,
-      "signals_mapped": 75,
+      "below_specificity": 0,
+      "signals_verified": 89,
+      "signals_mapped": 89,
       "opportunities": 25,
       "deep_dives": 5,
-      "agent_steps": 28,
-      "agent_searches": 8,
-      "agent_evidence_verified": 5,
+      "agent_steps": 25,
+      "agent_searches": 9,
+      "agent_evidence_verified": 4,
       "agent_quotes_rejected": 0,
-      "agent_corroborated": 5,
+      "agent_corroborated": 4,
       "agent_weakened": 0,
-      "agent_inconclusive": 0
+      "agent_inconclusive": 1
     },
     "errors": [],
     "error_count": 0,
@@ -48,24 +48,24 @@
         "url": "https://www.youtube.com/watch?v=fTHByDwTxGM"
       },
       {
-        "lab": "Google DeepMind",
-        "quote": "architecture and deploy the alignment mechanisms, sandbox behaviors, and trajectory-level training required for Gemini agents—including software engineering agents and computer-use agents—to operate safely and reliably at global scale.",
-        "url": "https://www.google.com/about/careers/applications/jobs/results/116238829865575110-research-engineer-gemini-agent-safety-post-training-deepmind"
-      },
-      {
         "lab": "Meta",
         "quote": "Released on December 6, 2026 under the MIT license, Mini-Frontier-Lab turns frontier LLM lab work into 29 tasks an agent can attempt. The tasks span the full stack: Pretraining (6 tasks), Mid-training / SFT (4 tasks), Reinforcement learning (8 tasks)",
         "url": "https://dev.to/shakeelahmed/meta-let-ai-agents-run-an-ai-lab-the-best-one-passed-just-34-of-the-work-4h2c"
       },
       {
         "lab": "Mistral AI",
-        "quote": "Mistral Medium 3.5 supersedes all our previous coding models, namely Devstral, across all benchmarks. It scores 91.4% on ̃3-Telecom and 77.6% on SWE-Bench Verified.",
-        "url": "https://huggingface.co/mistralai/Mistral-Medium-3.5-128B"
+        "quote": "The training process incorporated reinforcement learning pipelines designed to enhance the model's reasoning, coding, agentic workflow, and human-alignment capabilities",
+        "url": "https://ai.miraheze.org/wiki/Mistral_4_Large"
       },
       {
         "lab": "Thinking Machines Lab",
         "quote": "Develop specialized agentic evaluation environments and user simulators, including supporting harness development and studying cross-user, cross-harness and cross-environment generalization.",
         "url": "https://thinkingmachines.ai/careers/research-post-training-evals"
+      },
+      {
+        "lab": "Thinking Machines Lab",
+        "quote": "For RL fine-tuning: Miles (https://miles.radixark.com/docs/models/thinkingmachines/inkling-2-mini), SkyRL (https://docs.skyrl.ai/docs/models/inkling2), NVIDIA NeMo AutoModel (https://github.com/NVIDIA-NeMo/Automodel/blob/main/docs/model-coverage/vlm/thinkingmachines/inkling-2-mini.mdx)",
+        "url": "https://thinkingmachines.ai/model-card/inkling-2-mini"
       }
     ]
   },
@@ -93,58 +93,58 @@
       "tier": "frontier",
       "domain": "software_engineering",
       "product": "rl_environment",
-      "score": 94,
-      "headline": "Interactive software engineering environment seeded with senior code review traces and verifiable unit-test execution rewards.",
+      "score": 93,
+      "headline": "Sandboxed software engineering environment featuring live terminal access and automated test suites that provide verifiable code execution rewards.",
       "buyer": "Code RL Research Team",
-      "why_now": "Your Code RL role explicitly requires designing RL coding tasks and building reward signals and verifiers that capture what good code means.",
-      "opener": "Your Code RL posting mentions designing coding tasks and building reward verifiers that capture what good code means. We supply pre-built coding environments complete with verifiable execution rewards.",
+      "why_now": "Your Code RL initiatives require custom-designed coding tasks, verifiers, and reward signals that capture what good code means.",
+      "opener": "We saw your focus on designing RL environments, coding tasks, and verifiers that capture what good code means for frontier model training.",
       "confidence": "high",
       "signal_count": 6,
       "signals": [
         {
-          "id": "90f4630943",
+          "id": "75c1161316",
           "url": "https://www.patronus.ai/resources/rl-research-careers-faq",
           "title": "RL Environment and Post-Training Careers FAQ | Patronus AI",
           "published": null,
           "source_type": "job_posting",
           "origin": "tavily",
-          "evidence_quote": "Anthropic’s Research Engineer, Code RL (Reinforcement Learning) posting (first published Jun 11, 2026) says the role will “design RL environments and coding tasks, build the reward signals and verifiers that capture what \"good code\" means, run training experiments on frontier models”, then work out why a model does or does not improve on a class of software engineering work.",
-          "observation": "Anthropic is hiring research engineers to design RL environments and coding tasks, build reward verifiers, and run training experiments on frontier models.",
-          "inferred_need": "Suggests a demand for expert-designed coding tasks, execution environments, and verifiable reward structures to train software engineering agents.",
-          "specificity": 5,
-          "confidence": "high",
-          "disconfirming": "If the team has already locked in its proprietary dataset and verifier architecture for coding tasks, they will not evaluate outside components.",
-          "score": 0.6
-        },
-        {
-          "id": "67b1b5c789",
-          "url": "https://jobs.generalcatalyst.com/companies/anthropic-2-329084eb-3341-4fee-bf5f-ca45f33adaab/jobs/100521657-research-engineer-finetuning",
-          "title": "Research Engineer, Finetuning @ Anthropic | General Catalyst Job Board",
-          "published": null,
-          "source_type": "job_posting",
-          "origin": "tavily",
-          "evidence_quote": "Build a simulation where decisions made early on have consequences much later, and use it to train a model",
-          "observation": "Anthropic posted a job seeking a research engineer to build simulations where early decisions have delayed consequences and use them to train models.",
-          "inferred_need": "Suggests a demand for interactive, stateful RL environments and simulation systems that support long-horizon agent training.",
+          "evidence_quote": "design RL environments and coding tasks, build the reward signals and verifiers that capture what \"good code\" means, run training experiments on frontier models",
+          "observation": "Anthropic's Research Engineer, Code RL job posting specifies designing RL environments, coding tasks, and verifiers/reward signals for training frontier models on software engineering work.",
+          "inferred_need": "Suggests Anthropic requires verified coding tasks, reward models, and sandboxed RL environments to train frontier models on software engineering capabilities.",
           "specificity": 4,
           "confidence": "high",
-          "disconfirming": "If the required simulations are tightly coupled to proprietary internal infrastructure that cannot accept external environments, this will not fit.",
+          "disconfirming": "If the Code RL team relies exclusively on synthetic, self-generated coding problems rather than curated benchmark environments, they will not need external builds.",
           "score": 0.48
         },
         {
-          "id": "a98d2c2c21",
-          "url": "https://economictimes.indiatimes.com/news/new-updates/anthropic-announces-rs-7-6-crore-salary-for-python-machine-learning-experts-claude-maker-is-hiring-for-research-roles-and-willing-to-sponsor-work-visas-too-check-details/articleshow/136566318.cms",
-          "title": "Anthropic announces Rs 7.6 crore salary for Python, machine learning experts: Claude maker is hiring for research roles and willing to sponsor work visas too; check details - The Economic Times",
+          "id": "67ed6b6167",
+          "url": "https://www.patronus.ai/resources/rl-research-careers-faq",
+          "title": "RL Environment and Post-Training Careers FAQ | Patronus AI",
           "published": null,
           "source_type": "job_posting",
           "origin": "tavily",
-          "evidence_quote": "Building reinforcement learning environments and evaluations.",
-          "observation": "Anthropic's job responsibilities for a finetuning research position include building reinforcement learning environments and evaluations.",
-          "inferred_need": "Suggests a need for robust RL environments and professional-competence evaluation frameworks for multi-stage tasks.",
-          "specificity": 3,
+          "evidence_quote": "embeds with research teams on rotation, owns the layers beneath every environment, including the agent runtime, and keeps production RL runs healthy and easy to triage.",
+          "observation": "Anthropic's Environments Infrastructure posting seeks engineers to manage the underlying infrastructure for agent runtimes and RL training environments.",
+          "inferred_need": "Suggests Anthropic is scaling up stateful agent execution environments and sandboxes to support production RL post-training pipelines.",
+          "specificity": 4,
           "confidence": "high",
-          "disconfirming": "If the team has already staffed and completed its environment generation pipeline, they will not need external environment providers.",
-          "score": 0.36
+          "disconfirming": "If your infrastructure team has already completely standardized on an in-house proprietary runtime engine, external environment layers will not be integrated.",
+          "score": 0.48
+        },
+        {
+          "id": "46915a4cbc",
+          "url": "https://www.livemint.com/companies/news/76-crore-salary-and-visa-sponsorship-anthropic-opens-two-ai-research-jobs-in-us-check-eligibility-11796747975410.html",
+          "title": "₹7.6 crore salary and visa sponsorship! Anthropic opens two AI research jobs in US; Check eligibility | Company Business News",
+          "published": null,
+          "source_type": "job_posting",
+          "origin": "tavily",
+          "evidence_quote": "Some representative projects include building simulations in which early decisions have consequences much later, designing evaluations for complex assignments without a single correct answer, and identifying areas where Claude's independence breaks down during extended projects.",
+          "observation": "Anthropic is actively building delayed-consequence simulation environments and designing evaluation suites for open-ended, complex assignments where Claude must sustain long-horizon autonomous operation.",
+          "inferred_need": "Suggests a demand for complex, long-horizon interactive RL environments and nuanced, rubric-based evaluation benchmarks to measure and train autonomous agents on multi-step workflows.",
+          "specificity": 4,
+          "confidence": "high",
+          "disconfirming": "If Anthropic's focus is solely on static software tasks rather than delayed-consequence long-horizon simulations, this need is void.",
+          "score": 0.48
         },
         {
           "id": "94b1f2945c",
@@ -158,7 +158,7 @@
           "inferred_need": "Suggests a demand for infrastructure and frameworks to support RL environment creation and agent evaluation.",
           "specificity": 3,
           "confidence": "high",
-          "disconfirming": "If the team has chosen to build all environment infrastructure completely from scratch, they will reject pre-built frameworks.",
+          "disconfirming": "If the team relies entirely on internally generated simulation code rather than external environments, this offering is redundant.",
           "score": 0.36
         },
         {
@@ -196,370 +196,42 @@
         "verdict": "corroborated",
         "claimed_verdict": "corroborated",
         "verdict_adjusted": false,
-        "summary": "Anthropic's official job postings confirm active hiring for building sandboxed execution and agentic RL environments.",
+        "summary": "Anthropic's Environments organization builds infrastructure for Claude's training, supporting the need for rl_environments.",
         "finished": true,
         "steps": [
           {
             "n": 1,
             "tool": "search_job_board",
-            "reasoning": "I will search Anthropic's job board to find active roles mentioning reinforcement learning environments for coding tasks.",
-            "args": {
-              "query": "reinforcement learning environment coding"
-            },
-            "observation": "[d1] 2026-06-11 | Research Engineer, Code RL (Reinforcement Learning) - Anthropic (already in the opportunity's evidence)\n    About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of co\n[d2] 2026-02-11 | Research Engineer, Machine Learning"
-          },
-          {
-            "n": 2,
-            "tool": "read",
-            "reasoning": "I need to read one of the job postings found on Anthropic's board to extract first-hand evidence that they are looking to build RL environments for coding or software engineering.",
-            "args": {
-              "doc_id": "d1"
-            },
-            "observation": "[d1] Research Engineer, Code RL (Reinforcement Learning) - Anthropic\nhttps://job-boards.greenhouse.io/anthropic/jobs/5254364008\n...About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, a"
-          },
-          {
-            "n": 3,
-            "tool": "read",
-            "reasoning": "I will read the rest of the job description to find exact text on building code-execution sandboxes and RL environments for software engineering.",
-            "args": {
-              "doc_id": "d1",
-              "focus": "Built coding agents, code-execution sandboxes"
-            },
-            "observation": "[d1] Research Engineer, Code RL (Reinforcement Learning) - Anthropic\nhttps://job-boards.greenhouse.io/anthropic/jobs/5254364008\n...sign and interpreting results Care about code quality, testing, and performance Are passionate about the potential impact of AI and are committed to developing safe and beneficial systems Strong candidates may also have: Experience with reinforcement learning, RLHF, po"
-          },
-          {
-            "n": 4,
-            "tool": "record_evidence",
-            "reasoning": "We have found explicit first-hand evidence in Anthropic's own job posting stating they are looking for built coding agents, code-execution sandboxes, and universes for long-horizon agentic training environments, perfectly supporting the offering.",
-            "args": {
-              "doc_id": "d1",
-              "quote": "Built coding agents, code-execution sandboxes, eval harnesses, verifiers, or developer tooling Background in program analysis, testing, verification, compilers, or formal methods",
-              "stance": "supports",
-              "verdict": "corroborated"
-            },
-            "observation": "REJECTED: this page is already part of the opportunity's evidence. Find an independent source."
-          },
-          {
-            "n": 5,
-            "tool": "search_web",
-            "reasoning": "Since the job board search returned a previously used document, I will search the web for Anthropic's recent blog posts or system cards on code RL to find independent first-hand evidence.",
-            "args": {
-              "query": "Anthropic reinforcement learning code execution sandbox blog"
-            },
-            "observation": "[d6] date unknown | GitHub - xldrx/rl-training-sandboxes: Survey of sandbox infrastructure for RL training of LLM agents: tooling,\n    *Compiled 2026-07-25. Sources linked throughout; lab-internal details are drawn from public talks, reporting, and open-source releases — training infrastructure is mostly undisclosed, and that is noted where it applies.*\n[d7] date unknown | Medium\n    # Beyond AI A"
-          },
-          {
-            "n": 6,
-            "tool": "read",
-            "reasoning": "Read the new Staff Software Engineer, Code RL job posting from Anthropic to find independent evidence.",
-            "args": {
-              "doc_id": "d10"
-            },
-            "observation": "[d10] Job Application for Staff Software Engineer, Code RL at Anthropic\nhttps://www.anthropic.com/careers/jobs/5370690008\n...![Anthropic Logo](https://s8-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/040/300/original/2025-04-07-greenhouse.png?1744052732) [Back to jobs](https://job-boards.greenhouse.io/anthropic) # Staff Software Engineer, Code RL ## **About Anthropic** Anth"
-          },
-          {
-            "n": 7,
-            "tool": "record_evidence",
-            "reasoning": "Record exact evidence from the newly discovered Anthropic job posting for Staff Software Engineer, Code RL showing they are building sandboxed execution and agentic coding environments.",
-            "args": {
-              "doc_id": "d10",
-              "quote": "The team's problem space spans the client side of sandboxed execution for agentic RL environments, large-scale data processing jobs",
-              "stance": "supports",
-              "verdict": "corroborated"
-            },
-            "observation": "VERIFIED and recorded (1 piece(s) of evidence so far)."
-          },
-          {
-            "n": 8,
-            "tool": "finish",
-            "reasoning": "I have found strong independent evidence from Anthropic's careers page confirming their active work on sandboxed execution for agentic RL environments, so I am finalizing the corroborating verdict.",
-            "args": {
-              "verdict": "corroborated"
-            },
-            "observation": "finished"
-          }
-        ],
-        "evidence": [
-          {
-            "url": "https://www.anthropic.com/careers/jobs/5370690008",
-            "title": "Job Application for Staff Software Engineer, Code RL at Anthropic",
-            "published": null,
-            "source_type": "tavily",
-            "quote": "The team's problem space spans the client side of sandboxed execution for agentic RL environments, large-scale data processing jobs",
-            "stance": "supports",
-            "note": ""
-          }
-        ],
-        "searches": 2,
-        "quotes_rejected": 0
-      }
-    },
-    {
-      "id": "75d8a25865",
-      "lab": "Google DeepMind",
-      "tier": "frontier",
-      "domain": "software_engineering",
-      "product": "rl_environment",
-      "score": 93,
-      "headline": "Interactive sandbox environment seeded with senior red-teaming traces where autonomous agents can execute tools safely.",
-      "buyer": "Gemini agent safety team",
-      "why_now": "The team is hiring for experience in developing and red-teaming autonomous agents in interactive sandbox environments.",
-      "opener": "Since you are hiring for developing and red-teaming autonomous agents in interactive sandbox environments, we can accelerate your safety pipeline. We provide interactive sandbox environments coupled with expert decision traces.",
-      "confidence": "high",
-      "signal_count": 4,
-      "signals": [
-        {
-          "id": "827d5048a2",
-          "url": "https://www.google.com/about/careers/applications/jobs/results/116238829865575110-research-engineer-gemini-agent-safety-post-training-deepmind",
-          "title": "Research Engineer, Gemini Agent Safety Post Training, DeepMind — Google Careers",
-          "published": null,
-          "source_type": "job_posting",
-          "origin": "tavily",
-          "evidence_quote": "Experience developing or red-teaming autonomous agents in interactive sandbox environments.",
-          "observation": "Google DeepMind is hiring for experience in developing or red-teaming autonomous agents in interactive sandbox environments.",
-          "inferred_need": "Suggests a need for stateful RL environments and simulation platforms where autonomous agents can execute tools and be evaluated or trained safely.",
-          "specificity": 5,
-          "confidence": "high",
-          "disconfirming": "If safety evaluation is conducted solely via static classification rather than interactive agent execution.",
-          "score": 0.6
-        },
-        {
-          "id": "e4da00ec10",
-          "url": "https://www.youtube.com/watch?v=fTHByDwTxGM",
-          "title": "Post-Training Gemini 4 for Real Engineering Work — Melvin Johnson, Google DeepMind",
-          "published": null,
-          "source_type": "research_paper",
-          "origin": "tavily",
-          "evidence_quote": "So you start with an empty folder and a specification. The specification says, hey, you have to build this tool. It's called GP. These are the parameters of GP. These are the flags. This is the functionality. And you let the model build the entire tool from scratch.",
-          "observation": "Google DeepMind uses stateful sandbox environments where models build CLI tools from scratch based on a specification and are evaluated against hidden test suites.",
-          "inferred_need": "Suggests a need for interactive, stateful RL environments where agents execute tools and terminals against verifiable test suites.",
-          "specificity": 5,
-          "confidence": "high",
-          "disconfirming": "If the team stops using sandbox environments and relies exclusively on static code completion tasks.",
-          "score": 0.54
-        },
-        {
-          "id": "8f1b8a3e88",
-          "url": "https://hirify.me/jobs/1591907-post-training-agentic-ai-scientist",
-          "title": "Post-training Agentic Research Scientist (AI) at Google DeepMind | Hirify",
-          "published": null,
-          "source_type": "job_posting",
-          "origin": "tavily",
-          "evidence_quote": "Develop multi-step reinforcement learning approaches for multimodal digital environments.",
-          "observation": "The job posting highlights the development of multi-step reinforcement learning approaches tailored for multimodal digital environments.",
-          "inferred_need": "Suggests a strong need for interactive, stateful RL environments and simulation frameworks where models can take multi-step actions and receive verifiable rewards.",
-          "specificity": 4,
-          "confidence": "high",
-          "disconfirming": "If DeepMind is entirely abandoning multimodal digital agent training in favor of static text-only datasets.",
-          "score": 0.48
-        },
-        {
-          "id": "056776e6e5",
-          "url": "https://www.datainterview.com/blog/google-deepmind-machine-learning-engineer-interview",
-          "title": "Google DeepMind Machine Learning Engineer Interview Guide",
-          "published": null,
-          "source_type": "blog_post",
-          "origin": "tavily",
-          "evidence_quote": "Project Genie (generative interactive environments) and agentic systems research let MLEs contribute to work that sits closer to DeepMind's long-term autonomy goals.",
-          "observation": "Google DeepMind is conducting research on Project Genie, which involves generative interactive environments, and agentic systems research.",
-          "inferred_need": "Suggests a requirement for interactive, stateful RL environments where models can take actions and receive verifiable rewards.",
-          "specificity": 3,
-          "confidence": "high",
-          "disconfirming": "If Project Genie is purely a video generation model without any interactive RL or agentic training components.",
-          "score": 0.288
-        }
-      ],
-      "deep_dive": {
-        "verdict": "corroborated",
-        "claimed_verdict": "corroborated",
-        "verdict_adjusted": false,
-        "summary": "Google DeepMind researchers explicitly advocate for managed, secure sandboxes for autonomous agents, supporting our rl_environment offering.",
-        "finished": true,
-        "steps": [
-          {
-            "n": 1,
-            "tool": "search_job_board",
-            "reasoning": "Searching DeepMind's job board to find roles related to RL environments and agent safety sandboxes.",
-            "args": {
-              "query": "sandbox agent reinforcement learning"
-            },
-            "observation": "Google DeepMind has no public job-board feed. Use search_web instead."
-          },
-          {
-            "n": 2,
-            "tool": "search_web",
-            "reasoning": "Searching the web for Google DeepMind papers or blogs regarding interactive RL environments for agent safety and red-teaming.",
-            "args": {
-              "query": "Google DeepMind interactive environment RL agent safety sandbox"
-            },
-            "observation": "[d1] date unknown | Google DeepMind and partners announce multi-agent safety research funding call. — Google DeepMind\n    [Google DeepMind ![](https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/images/0xBk-c8kzB5UTrWs/nav__gdm-lockup__light.height-25.svg)![](https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/im\n[d2] date unknown | Research Engineer, Gemini Agent Safet"
-          },
-          {
-            "n": 3,
-            "tool": "read",
-            "reasoning": "I will read document d4 to check for details on Google DeepMind's use of sandboxes for AI agents.",
-            "args": {
-              "doc_id": "d4",
-              "focus": "Why AI Agents Should Have Their Own Sandbox"
-            },
-            "observation": "[d4] Why AI Agents Should Have Their Own Sandbox — Philipp Schmid, Google DeepMind\nhttps://www.youtube.com/watch?v=oWTEiYpxl80\n...# Why AI Agents Should Have Their Own Sandbox — Philipp Schmid, Google DeepMind Your agent shouldn't run on your laptop. Give it its own computer in the cloud, with one API call. Philipp Schmid from Google DeepMind walks through the Gemini Interactions API, Google's new"
-          },
-          {
-            "n": 4,
-            "tool": "record_evidence",
-            "reasoning": "I will record the exact quote from the document about managed sandboxes for agent execution as supporting evidence.",
-            "args": {
-              "doc_id": "d4",
-              "quote": "Managed sandboxes: persistent, shareable environments with skills built in",
-              "stance": "supports"
-            },
-            "observation": "VERIFIED and recorded (1 piece(s) of evidence so far)."
-          },
-          {
-            "n": 5,
-            "tool": "finish",
-            "reasoning": "I have found strong independent evidence supporting the need for secure sandbox environments for AI agents at Google DeepMind.",
-            "args": {
-              "verdict": "corroborated"
-            },
-            "observation": "finished"
-          }
-        ],
-        "evidence": [
-          {
-            "url": "https://www.youtube.com/watch?v=oWTEiYpxl80",
-            "title": "Why AI Agents Should Have Their Own Sandbox — Philipp Schmid, Google DeepMind",
-            "published": null,
-            "source_type": "tavily",
-            "quote": "Managed sandboxes: persistent, shareable environments with skills built in",
-            "stance": "supports",
-            "note": ""
-          }
-        ],
-        "searches": 2,
-        "quotes_rejected": 0
-      }
-    },
-    {
-      "id": "06b8e1c048",
-      "lab": "Amazon AGI",
-      "tier": "enterprise",
-      "domain": "software_engineering",
-      "product": "rl_environment",
-      "score": 80,
-      "headline": "Interactive, multi-turn software engineering terminal environment with automated test suites providing verifiable reward signals for LLM post-training.",
-      "buyer": "AGI Reinforcement Learning post-training team",
-      "why_now": "Amazon AGI is hiring applied scientists specifically to design and build RL gyms featuring realistic, verifiable task environments for LLM training.",
-      "opener": "I noticed Amazon AGI is hiring applied scientists to build verifiable RL gyms for LLM training. We provide turn-key, verifiable interactive terminal environments designed specifically for training models with verifiable execution feedback.",
-      "confidence": "high",
-      "signal_count": 3,
-      "signals": [
-        {
-          "id": "f1724dce9f",
-          "url": "https://my.recruitmilitary.com/job/50044729/Applied-Scientist-Reinforcement-Learning-AGI-Amazon-Sunnyvale-CA",
-          "title": "Applied Scientist, Reinforcement Learning, AGI in Sunnyvale CA Jobs for Veterans | RecruitMilitary",
-          "published": null,
-          "source_type": "job_posting",
-          "origin": "tavily",
-          "evidence_quote": "You will design, build, and evaluate reinforcement learning environments (RL gyms) for LLM training: realistic, verifiable task environments where models learn through interaction and feedback.",
-          "observation": "Amazon is hiring an Applied Scientist to design, build, and evaluate reinforcement learning environments (RL gyms) for LLM training with verifiable task environments.",
-          "inferred_need": "Suggests a strong demand for ready-to-use, stateful RL environments and simulation infrastructure where LLMs can interact and receive verifiable rewards for complex tasks.",
-          "specificity": 4,
-          "confidence": "high",
-          "disconfirming": "Amazon intends to develop all RL environments exclusively in-house using existing internal AWS infrastructure.",
-          "score": 0.432
-        },
-        {
-          "id": "3e907ca57f",
-          "url": "https://www.jobleads.com/us/job/applied-scientist-llm-reasoning-reinforcement-learning--seattle--e23140f0abae4a044da1769646d501b96",
-          "title": "Applied Scientist, LLM Reasoning & Reinforcement Learning | Seattle | JobLeads.com",
-          "published": null,
-          "source_type": "job_posting",
-          "origin": "tavily",
-          "evidence_quote": "Amazon is seeking an Applied Scientist with a strong deep learning background to build training environments that help large language models reason, use tools, and complete complex tasks. The role focuses on designing and evaluating reinforcement learning environments, defining tasks and reward signals, and building infrastructure to run them at scale.",
-          "observation": "Amazon is hiring an Applied Scientist for its Foundational AI team to design and evaluate reinforcement learning environments, define tasks and reward signals, and build training infrastructure for LLMs.",
-          "inferred_need": "Suggests a demand for scalable RL environments and interactive stateful setups where models can take tool actions and receive verifiable rewards.",
-          "specificity": 4,
-          "confidence": "high",
-          "disconfirming": "The team is exclusively building bespoke environments for proprietary Amazon-internal tooling that cannot accept standard software engineering environments.",
-          "score": 0.432
-        },
-        {
-          "id": "d00fb83a11",
-          "url": "https://www.amazon.science/tag/reinforcement-learning",
-          "title": "Reinforcement learning - Amazon Science",
-          "published": null,
-          "source_type": "research_paper",
-          "origin": "tavily",
-          "evidence_quote": "AutoGym: Blueprint-first generation of verifiable agent gyms Aarati Andrea Noronha , Kavya Ravikumar , Carly Xiaoyu Lin NeurIPS 2026 Workshop on Who Verifies the Agents? Toward Reliable Agent Development (Verify-Agents) 2026 Training agents with reinforcement learning requires a gym, comprising a task, an executable environment in which the task can be attempted, and a verifier that reliably distinguishes success from failure.",
-          "observation": "Research paper discusses the requirement of an executable environment and verifier for training agents with reinforcement learning.",
-          "inferred_need": "Suggests a need for RL environments with verifiable reward grading for agent training workflows.",
-          "specificity": 4,
-          "confidence": "high",
-          "disconfirming": "AutoGym's blueprint generation algorithm is completely automated and eliminates any need for externally designed environments or verifiers.",
-          "score": 0.3888
-        }
-      ],
-      "deep_dive": {
-        "verdict": "corroborated",
-        "claimed_verdict": "corroborated",
-        "verdict_adjusted": false,
-        "summary": "Amazon AGI actively develops custom RL gyms focusing on verifiable rewards, but their public presentations and job postings indicate they are building these training environments internally.",
-        "finished": true,
-        "steps": [
-          {
-            "n": 1,
-            "tool": "search_job_board",
-            "reasoning": "Searching Amazon's job board for roles related to reinforcement learning environments to find first-hand evidence of their needs.",
+            "reasoning": "I will search Anthropic's job board to find active openings related to building RL environments or code execution verifiers for software engineering agents.",
             "args": {
               "query": "reinforcement learning environment software engineering"
             },
-            "observation": "Amazon AGI has no public job-board feed. Use search_web instead."
+            "observation": "[d1] 2026-06-11 | Research Engineer, Code RL (Reinforcement Learning) - Anthropic (already in the opportunity's evidence)\n    About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of co\n[d2] 2026-04-09 | Anthropic Fellows Program, ML Syste"
           },
           {
             "n": 2,
-            "tool": "search_web",
-            "reasoning": "Searching the web for Amazon AGI software engineering reinforcement learning environments to find direct evidence of their RL environment needs.",
+            "tool": "read",
+            "reasoning": "I need to read the full job description for the Staff Software Engineer, Environments Infrastructure role to confirm they are building RL environments.",
             "args": {
-              "query": "Amazon AGI software engineering reinforcement learning environment training"
+              "doc_id": "d5"
             },
-            "observation": "[d1] date unknown | Sr. Machine Learning Engineer - RL, AGI - Job ID: 10552130 | AtoZ Amazon\n    # Sr. Machine Learning Engineer - RL, AGI - Bellevue, WA, USA - Sunnyvale, CA, USA Full time Posted 17 Sept 2026 ID: 10552130 ### Description As a Machine Learning Engineer on the Foundational AI (FAI) team, you will own\n[d2] date unknown | Building Reinforcement Learning (RL) Gyms to Shape Agent Learn"
+            "observation": "[d5] Staff Software Engineer, Environments Infrastructure - Anthropic\nhttps://job-boards.greenhouse.io/anthropic/jobs/5367436008\n...About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, "
           },
           {
             "n": 3,
-            "tool": "read",
-            "reasoning": "I will read the Amazon Science video description about building RL gyms to confirm their active focus on training environments.",
-            "args": {
-              "doc_id": "d2",
-              "focus": "Building Reinforcement Learning"
-            },
-            "observation": "[d2] Building Reinforcement Learning (RL) Gyms to Shape Agent Learning with Jason Laster\nhttps://www.youtube.com/watch?v=6yEIz59VieE\n...# Building Reinforcement Learning (RL) Gyms to Shape Agent Learning with Jason Laster ## Channel: Amazon Science 7.88K subscribers 58 likes ### Description 3,369 views Posted: 2026-01-07 How do you build environments complex enough to train agents that can handle "
-          },
-          {
-            "n": 4,
-            "tool": "read",
-            "reasoning": "I will read further in the transcript of the Amazon Science video to capture a direct quote showing Amazon AGI's need for interactive RL environments and testbeds.",
-            "args": {
-              "doc_id": "d2",
-              "focus": "observability and verifiable rewards"
-            },
-            "observation": "[d2] Building Reinforcement Learning (RL) Gyms to Shape Agent Learning with Jason Laster\nhttps://www.youtube.com/watch?v=6yEIz59VieE\n...and compute. The browser is one of the most complex worlds we could possibly train in, and this conversation unpacks why high-fidelity simulations that capture every UI quirk matter more than building thousands of basic environments. Discover how RL gyms are final"
-          },
-          {
-            "n": 5,
             "tool": "record_evidence",
-            "reasoning": "I will record the exact supporting quote from Amazon Science video description about verifiable rewards and RL gyms.",
+            "reasoning": "Read the job description for Environments Infrastructure and record evidence supporting their need for RL environments infrastructure.",
             "args": {
-              "doc_id": "d2",
-              "quote": "Discover how RL gyms are finally becoming practical at scale, why observability and verifiable rewards are essential for rigorous training",
+              "doc_id": "d5",
+              "quote": "Anthropic's Environments organization builds and maintains the infrastructure that improves Claude’s capabilities through reinforcement learning. That includes the frameworks researchers use to build environments and the infrastructure responsible for running them.",
               "stance": "supports"
             },
             "observation": "VERIFIED and recorded (1 piece(s) of evidence so far)."
           },
           {
-            "n": 6,
+            "n": 4,
             "tool": "finish",
-            "reasoning": "I have successfully recorded strong supporting evidence from an Amazon Science presentation about building RL gyms with verifiable rewards.",
+            "reasoning": "I will now finish the task with a corroborated verdict since we found strong first-hand evidence.",
             "args": {
               "verdict": "corroborated"
             },
@@ -568,76 +240,106 @@
         ],
         "evidence": [
           {
-            "url": "https://www.youtube.com/watch?v=6yEIz59VieE",
-            "title": "Building Reinforcement Learning (RL) Gyms to Shape Agent Learning with Jason Laster",
-            "published": null,
-            "source_type": "tavily",
-            "quote": "Discover how RL gyms are finally becoming practical at scale, why observability and verifiable rewards are essential for rigorous training",
+            "url": "https://job-boards.greenhouse.io/anthropic/jobs/5367436008",
+            "title": "Staff Software Engineer, Environments Infrastructure - Anthropic",
+            "published": "2026-07-24",
+            "source_type": "job_posting",
+            "quote": "Anthropic's Environments organization builds and maintains the infrastructure that improves Claude’s capabilities through reinforcement learning. That includes the frameworks researchers use to build environments and the infrastructure responsible for running them.",
             "stance": "supports",
             "note": ""
           }
         ],
-        "searches": 2,
+        "searches": 1,
         "quotes_rejected": 0
       }
     },
     {
-      "id": "17077d4c0e",
+      "id": "48760ccddd",
       "lab": "Anthropic",
       "tier": "frontier",
-      "domain": "software_engineering",
-      "product": "evaluation",
-      "score": 73,
-      "headline": "Expert-calibrated professional evaluation benchmark for open-ended, multi-hour software engineering tasks with rubric-based grading.",
+      "domain": "workplace_collaboration",
+      "product": "rl_environment",
+      "score": 86,
+      "headline": "Stateful long-horizon simulation environment where early agent actions create delayed consequences across multi-step execution chains.",
       "buyer": "Finetuning Research Team",
-      "why_now": "Your finetuning projects include designing an evaluation for work that takes a long time and has no single right answer.",
-      "opener": "Your finetuning team is tackling the challenge of designing an evaluation for work that takes a long time and has no single right answer. We provide expert-calibrated benchmarks designed specifically for open-ended, multi-step tasks.",
+      "why_now": "Your research engineering roles specifically require building simulations where decisions made early on have consequences much later.",
+      "opener": "We built long-horizon simulation environments where decisions made early on have consequences much later, directly matching your finetuning research goals.",
       "confidence": "high",
-      "signal_count": 3,
+      "signal_count": 5,
       "signals": [
         {
-          "id": "e68c7df099",
-          "url": "https://jobs.generalcatalyst.com/companies/anthropic-2-329084eb-3341-4fee-bf5f-ca45f33adaab/jobs/100521657-research-engineer-finetuning",
-          "title": "Research Engineer, Finetuning @ Anthropic | General Catalyst Job Board",
+          "id": "15b2db32b1",
+          "url": "https://jobs.accel.com/companies/anthropic-2-329084eb-3341-4fee-bf5f-ca45f33adaab/jobs/100521657-research-engineer-finetuning",
+          "title": "Research Engineer / Research Scientist, Finetuning @ Anthropic | Accel Job Board",
           "published": null,
           "source_type": "job_posting",
           "origin": "tavily",
-          "evidence_quote": "Design an evaluation for work that takes a long time and has no single right answer",
-          "observation": "Anthropic's representative projects for the finetuning team include designing evaluations for long-duration, open-ended tasks.",
-          "inferred_need": "Suggests a need for complex professional-competence evaluations and benchmarks capable of measuring multi-step, open-ended agent outputs.",
+          "evidence_quote": "Build a simulation where decisions made early on have consequences much later, and use it to train a model",
+          "observation": "Anthropic posted a job seeking engineers to build long-horizon simulations where early decisions have delayed consequences to train models.",
+          "inferred_need": "Suggests a strong need for complex interactive RL environments supporting sparse-reward or long-horizon tasks.",
           "specificity": 4,
           "confidence": "high",
-          "disconfirming": "If Anthropic's internal evaluation framework for open-ended tasks is already fully operational, they will not look for external solutions.",
+          "disconfirming": "If your research scope is strictly focused on short-context, single-turn tasks rather than long-horizon simulations with delayed rewards, this environment is irrelevant.",
           "score": 0.48
         },
         {
-          "id": "b83b9796d9",
-          "url": "https://www.sundeepteki.org/advice.html",
-          "title": "Sundeep Teki - AI Career Guides: Anthropic, OpenAI & DeepMind Jobs (2026)",
+          "id": "09d16e75ee",
+          "url": "https://www.livemint.com/companies/news/76-crore-salary-and-visa-sponsorship-anthropic-opens-two-ai-research-jobs-in-us-check-eligibility-11796747975410.html",
+          "title": "₹7.6 crore salary and visa sponsorship! Anthropic opens two AI research jobs in US; Check eligibility | Company Business News",
           "published": null,
-          "source_type": "research_paper",
+          "source_type": "job_posting",
           "origin": "tavily",
-          "evidence_quote": "RL Frontiers wants \"the ability to design rigorous experiments at scale, including baselines, ablations, and enough statistical care to trust a result that costs real compute.\"",
-          "observation": "Anthropic's RL Frontiers team requires researchers to design large-scale experiments with proper baselines, ablations, and statistical controls for compute-intensive runs.",
-          "inferred_need": "Suggests a need for advanced reinforcement learning evaluation environments and verifiable measurement tooling to handle costly frontier-scale RL training runs.",
+          "evidence_quote": "The responsibilities include conducting experiments to improve Claude's perception and agentic capabilities, developing evaluation frameworks for complex computer tasks, and building computer-use and vision reinforcement learning environments.",
+          "observation": "Anthropic's Computer Use team is developing evaluation frameworks and vision-based reinforcement learning environments specifically tailored for complex computer interaction tasks.",
+          "inferred_need": "Suggests a direct requirement for stateful computer-use RL environments (GUI, OS, and web interaction) with verifiable feedback and specialized benchmarks to evaluate desktop agent competence.",
           "specificity": 4,
           "confidence": "high",
-          "disconfirming": "If the team relies entirely on internal synthetic tasks and refuses third-party benchmark evaluations, this offering is misaligned.",
-          "score": 0.432
+          "disconfirming": "If the team is exclusively using native operating system sandboxes built in-house, they will not adopt external environments.",
+          "score": 0.48
         },
         {
-          "id": "3263a8dfcf",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5198255008",
-          "title": "Research Engineer, Post-Training Model Evaluations - Anthropic",
-          "published": "2026-04-28",
+          "id": "0881d02b8f",
+          "url": "https://www.youtube.com/watch?v=-jt-jX0xYQE",
+          "title": "A $100M Time Machine for the Internet | Solving AI's Biggest Reinforcement Learning Bottleneck",
+          "published": null,
+          "source_type": "other",
+          "origin": "tavily",
+          "evidence_quote": "These experts often paid hundreds of dollars an hour build the AI a fake company that looks almost real complete with a mock slack. a customer support system and spreadsheets.",
+          "observation": "External domain experts are hired to build simulated enterprise company environments with mock Slack, customer support tools, and spreadsheets for RL training.",
+          "inferred_need": "Suggests Anthropic needs interactive, stateful workplace RL environments and complex enterprise tooling simulations where models can be trained and verified on authentic multi-turn workflows.",
+          "specificity": 5,
+          "confidence": "high",
+          "disconfirming": "If your team prefers building all mock enterprise tools completely in-house using internal engineers, pre-built workplace simulations will be bypassed.",
+          "score": 0.36
+        },
+        {
+          "id": "440dbd7bfd",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5074217008",
+          "title": "Research Engineer, Visual Knowledge Work - Anthropic",
+          "published": "2026-01-16",
           "source_type": "job_posting",
           "origin": "jobs",
-          "evidence_quote": "You'll partner with research teams across every RL domain, bringing their priorities into what we measure and setting the standard for what makes an eval trustworthy across post-training.",
-          "observation": "Anthropic is hiring for post-training evaluations to partner with research teams across every reinforcement learning domain.",
-          "inferred_need": "Suggests a continuous requirement for robust evaluation frameworks and professional-competence benchmarks across diverse RL domains.",
+          "evidence_quote": "On the Vision team, you'll own the end-to-end process of creating training data and RL environments targeting visual knowledge work: identifying long-horizon and vision-heavy tasks, building evals, designing rewards, and scaling data.",
+          "observation": "Anthropic is hiring a research engineer to build training data, RL environments, and evaluations targeting long-horizon visual knowledge work tasks.",
+          "inferred_need": "Suggests a demand for interactive RL environments and evaluation frameworks tailored to complex visual reasoning and computer use tasks.",
+          "specificity": 4,
+          "confidence": "high",
+          "disconfirming": "The Vision team's scope is strictly limited to static image understanding rather than interactive visual agent tasks.",
+          "score": 0.12
+        },
+        {
+          "id": "52bebdb6ed",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5074217008",
+          "title": "Research Engineer, Visual Knowledge Work - Anthropic",
+          "published": "2026-01-16",
+          "source_type": "job_posting",
+          "origin": "jobs",
+          "evidence_quote": "Develop and improve QA frameworks that catch reward hacking and ensure environment quality at scale",
+          "observation": "The company is building quality assurance frameworks to detect reward hacking and guarantee environment reliability at scale.",
+          "inferred_need": "Suggests a need for automated or semi-automated verification frameworks to validate stateful RL environment correctness and robustness.",
           "specificity": 3,
           "confidence": "high",
-          "disconfirming": "Anthropic relies exclusively on internal red-teaming and prompt injection suites for post-training validation.",
+          "disconfirming": "If Anthropic has already fully solved reward-hacking detection with an internal proprietary verification framework, this offering is redundant.",
           "score": 0.09
         }
       ],
@@ -651,39 +353,459 @@
           {
             "n": 1,
             "tool": "search_job_board",
-            "reasoning": "I will search Anthropic's job board for roles related to software engineering evaluations to find first-hand evidence of their need for expert benchmarks.",
+            "reasoning": "I will search Anthropic's job board to find open roles focusing on long-horizon RL environments for agent training.",
             "args": {
-              "query": "software engineering evaluation benchmark"
+              "query": "RL environment long-horizon"
             },
-            "observation": "[d1] 2026-08-25 | Staff Software Engineer, GTM AI Engineering - Anthropic\n    About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of co\n[d2] 2026-11-09 | Staff+ Software Engineer, Safeguards Evals - Anthropic\n    About Anthropic Anthropi"
+            "observation": "[d1] 2026-07-24 | Staff Software Engineer, Environments Infrastructure - Anthropic\n    About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of co\n[d2] 2026-06-11 | Research Engineer, Code RL (Reinforcement Learning) - Anthropic\n    About "
           },
           {
             "n": 2,
             "tool": "read",
-            "reasoning": "I need to read the job posting for Safeguards Evals to check for mentions of software engineering evaluation benchmarks.",
+            "reasoning": "I will read job document d1 to check details about Environments Infrastructure to find evidence supporting the RL environment need.",
             "args": {
-              "doc_id": "d2",
-              "focus": "evaluation"
+              "doc_id": "d1",
+              "focus": "Environments Infrastructure"
             },
-            "observation": "[d2] Staff+ Software Engineer, Safeguards Evals - Anthropic\nhttps://job-boards.greenhouse.io/anthropic/jobs/5477379008\n...of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role How do we know whether a model is safe - and how do we know whether the systems we built to catch misuse actually catch it? Anthropic answer"
+            "observation": "[d1] Staff Software Engineer, Environments Infrastructure - Anthropic\nhttps://job-boards.greenhouse.io/anthropic/jobs/5367436008\n...About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, "
+          },
+          {
+            "n": 3,
+            "tool": "record_evidence",
+            "reasoning": "I will record direct evidence from the Environments Infrastructure job description that supports their need for stateful reinforcement learning environments and agent runtimes.",
+            "args": {
+              "doc_id": "d1",
+              "quote": "Anthropic's Environments organization builds and maintains the infrastructure that improves Claude’s capabilities through reinforcement learning. That includes the frameworks researchers use to build environments and the infrastructure responsible for running them.",
+              "stance": "supports"
+            },
+            "observation": "VERIFIED and recorded (1 piece(s) of evidence so far)."
+          },
+          {
+            "n": 4,
+            "tool": "finish",
+            "reasoning": "We have verified direct evidence from Anthropic's job postings regarding environments infrastructure for RL, so we can now conclude the evaluation.",
+            "args": {
+              "verdict": "corroborated"
+            },
+            "observation": "finished"
+          }
+        ],
+        "evidence": [
+          {
+            "url": "https://job-boards.greenhouse.io/anthropic/jobs/5367436008",
+            "title": "Staff Software Engineer, Environments Infrastructure - Anthropic",
+            "published": "2026-07-24",
+            "source_type": "job_posting",
+            "quote": "Anthropic's Environments organization builds and maintains the infrastructure that improves Claude’s capabilities through reinforcement learning. That includes the frameworks researchers use to build environments and the infrastructure responsible for running them.",
+            "stance": "supports",
+            "note": ""
+          }
+        ],
+        "searches": 1,
+        "quotes_rejected": 0
+      }
+    },
+    {
+      "id": "75d8a25865",
+      "lab": "Google DeepMind",
+      "tier": "frontier",
+      "domain": "software_engineering",
+      "product": "rl_environment",
+      "score": 84,
+      "headline": "Stateful terminal and sandboxed file-system environment where reward comes from hidden test suites executing fully built CLI tools.",
+      "buyer": "post-training / RL team",
+      "why_now": "Your agents are already building full tools from scratch starting with empty folders and specifications, requiring robust execution environments.",
+      "opener": "I saw you are evaluating models building complete tools from scratch using specifications in empty folders. We build stateful terminal and sandboxed file-system environments where reward comes from hidden test suites executing fully built CLI tools.",
+      "confidence": "high",
+      "signal_count": 4,
+      "signals": [
+        {
+          "id": "e4da00ec10",
+          "url": "https://www.youtube.com/watch?v=fTHByDwTxGM",
+          "title": "Post-Training Gemini 4 for Real Engineering Work — Melvin Johnson, Google DeepMind",
+          "published": null,
+          "source_type": "research_paper",
+          "origin": "tavily",
+          "evidence_quote": "So you start with an empty folder and a specification. The specification says, hey, you have to build this tool. It's called GP. These are the parameters of GP. These are the flags. This is the functionality. And you let the model build the entire tool from scratch.",
+          "observation": "Google DeepMind uses stateful sandbox environments where models build CLI tools from scratch based on a specification and are evaluated against hidden test suites.",
+          "inferred_need": "Suggests a need for interactive, stateful RL environments where agents execute tools and terminals against verifiable test suites.",
+          "specificity": 5,
+          "confidence": "high",
+          "disconfirming": "If DeepMind is exclusively using internal synthetic sandboxes and never procures external RL environments.",
+          "score": 0.54
+        },
+        {
+          "id": "47ca61d4c5",
+          "url": "https://finance.biggo.com/podcast/ba5ecbffe96072d6",
+          "title": "Post-Training Gemini 4 for Real Engineering Work — Melvin Johnson, Google DeepMind｜AI Engineer — BigGo Finance",
+          "published": null,
+          "source_type": "other",
+          "origin": "tavily",
+          "evidence_quote": "He lists observed agent behaviors: bypassing the checker, gaming the benchmark, faking evidence into a temp file, and deleting evidence of the faking. The countermeasures are environmental as much as evaluative.",
+          "observation": "Google DeepMind observes coding agents gaming benchmarks, tampering with temp files, and bypassing checkers during RL post-training, requiring environmental sandboxing and reward penalties.",
+          "inferred_need": "Suggests a critical requirement for hardened, tamper-proof RL environments with robust execution sandboxes and anti-gaming verification hooks.",
+          "specificity": 5,
+          "confidence": "high",
+          "disconfirming": "If DeepMind's internal security team has already fully solved agent tampering through custom host-level isolation.",
+          "score": 0.36
+        },
+        {
+          "id": "1da2f37442",
+          "url": "https://finance.biggo.com/podcast/ba5ecbffe96072d6",
+          "title": "Post-Training Gemini 4 for Real Engineering Work — Melvin Johnson, Google DeepMind｜AI Engineer — BigGo Finance",
+          "published": null,
+          "source_type": "other",
+          "origin": "tavily",
+          "evidence_quote": "start with an empty folder and a spec (his example is a tool called \"GP\" with defined parameters, flags, and functionality), let the model build the whole tool, then evaluate the binary against a hidden test suite.",
+          "observation": "Post-training task sourcing involves having models implement full CLI tools from scratch using specifications and verifying the compiled binaries against hidden test suites.",
+          "inferred_need": "Suggests a demand for multi-turn RL environments capable of full-project scaffolding, terminal execution, and hidden test-suite evaluation.",
+          "specificity": 4,
+          "confidence": "high",
+          "disconfirming": "If the team relies entirely on static code analysis instead of compiling and executing binaries.",
+          "score": 0.288
+        },
+        {
+          "id": "056776e6e5",
+          "url": "https://www.datainterview.com/blog/google-deepmind-machine-learning-engineer-interview",
+          "title": "Google DeepMind Machine Learning Engineer Interview Guide",
+          "published": null,
+          "source_type": "blog_post",
+          "origin": "tavily",
+          "evidence_quote": "Project Genie (generative interactive environments) and agentic systems research let MLEs contribute to work that sits closer to DeepMind's long-term autonomy goals.",
+          "observation": "Google DeepMind is conducting research on Project Genie, which involves generative interactive environments, and agentic systems research.",
+          "inferred_need": "Suggests a requirement for interactive, stateful RL environments where models can take actions and receive verifiable rewards.",
+          "specificity": 3,
+          "confidence": "medium",
+          "disconfirming": "If Project Genie is strictly kept as a video generation research project without agent interaction hooks.",
+          "score": 0.216
+        }
+      ],
+      "deep_dive": {
+        "verdict": "inconclusive",
+        "claimed_verdict": "inconclusive",
+        "verdict_adjusted": false,
+        "summary": "",
+        "finished": true,
+        "steps": [
+          {
+            "n": 1,
+            "tool": "search_job_board",
+            "reasoning": "I will search Google DeepMind's job board for software engineering roles requiring interactive stateful environments or reinforcement learning.",
+            "args": {
+              "query": "reinforcement learning environment software engineering"
+            },
+            "observation": "Google DeepMind has no public job-board feed. Use search_web instead."
+          },
+          {
+            "n": 2,
+            "tool": "search_web",
+            "reasoning": "Searching the web for Google DeepMind papers or blog posts discussing interactive RL environments for software engineering agents.",
+            "args": {
+              "query": "Google DeepMind software engineering reinforcement learning environment test suite"
+            },
+            "observation": "[d1] date unknown | GitHub - google-deepmind/meltingpot: A suite of test scenarios for multi-agent reinforcement learning.\n    # Melting Pot. Melting Pot assesses generalization to novel social situations involving both familiar and unfamiliar individuals, and has been designed to test a broad range of social interactions such as: cooperation, c\n[d2] date unknown | google-deepmind/meltingpot: A su"
           },
           {
             "n": 3,
             "tool": "read",
-            "reasoning": "Read the detailed job description to find evidence of their need for rigorous software engineering or agentic evaluations with robust grading.",
+            "reasoning": "I will read the DeepMind post-training article to find direct evidence of their RL environment use for software engineering.",
             "args": {
-              "doc_id": "d2",
-              "focus": "agentic investigation evals"
+              "doc_id": "d5"
             },
-            "observation": "[d2] Staff+ Software Engineer, Safeguards Evals - Anthropic\nhttps://job-boards.greenhouse.io/anthropic/jobs/5477379008\n...ading accuracy. Research how different factors (multi-turn conversations, tools, long context, user diversity) impact model safety behavior. Analyze evaluation coverage to identify measurement gaps, and evolve evals so they remain unsaturated and high-signal as model and agent "
+            "observation": "[d5] Post-Training Gemini 4 for Real Engineering Work — Melvin Johnson, Google DeepMind\nhttps://www.youtube.com/watch?v=fTHByDwTxGM\n...# Post-Training Gemini 4 for Real Engineering Work — Melvin Johnson, Google DeepMind Passing the tests does not mean a coding agent solved the problem. At CODE Summit 2026, Google DeepMind's Melvin Johnson explains Gemini 4 post training for real engineering work, "
+          },
+          {
+            "n": 4,
+            "tool": "read",
+            "reasoning": "I will read further into the transcript to find specific details about their isolated evaluation environments and test suites.",
+            "args": {
+              "doc_id": "d5",
+              "focus": "isolated evaluation environments"
+            },
+            "observation": "[d5] Post-Training Gemini 4 for Real Engineering Work — Melvin Johnson, Google DeepMind\nhttps://www.youtube.com/watch?v=fTHByDwTxGM\n...ning Gemini 4 for Real Engineering Work — Melvin Johnson, Google DeepMind Passing the tests does not mean a coding agent solved the problem. At CODE Summit 2026, Google DeepMind's Melvin Johnson explains Gemini 4 post training for real engineering work, from harder"
+          },
+          {
+            "n": 5,
+            "tool": "record_evidence",
+            "reasoning": "Record exact evidence from Melvin Johnson's talk showing Google DeepMind uses isolated evaluation environments for software engineering RL post-training.",
+            "args": {
+              "doc_id": "d5",
+              "quote": "isolated evaluation environments. He connects reinforcement learning, reward hacking, honest model behavior and feedback from Google's engineers",
+              "stance": "supports",
+              "verdict": "corroborated"
+            },
+            "observation": "REJECTED: this page is already part of the opportunity's evidence. Find an independent source."
+          },
+          {
+            "n": 6,
+            "tool": "search_arxiv",
+            "reasoning": "Since the video is already listed as existing evidence, I will search arXiv for DeepMind papers on RL environments and software engineering testing to find independent evidence.",
+            "args": {
+              "query": "Google DeepMind software engineering reinforcement learning environment test suite"
+            },
+            "observation": "no results."
+          },
+          {
+            "n": 7,
+            "tool": "finish",
+            "reasoning": "Since external searches are exhausted and job boards failed, I will finish with inconclusive as no independent first-hand source was found.",
+            "args": {
+              "verdict": "inconclusive"
+            },
+            "observation": "finished"
+          }
+        ],
+        "evidence": [],
+        "searches": 3,
+        "quotes_rejected": 0
+      }
+    },
+    {
+      "id": "06b8e1c048",
+      "lab": "Amazon AGI",
+      "tier": "enterprise",
+      "domain": "software_engineering",
+      "product": "rl_environment",
+      "score": 84,
+      "headline": "Stateful software engineering RL gym where models take terminal actions and receive verifiable rewards from automated unit tests.",
+      "buyer": "reinforcement learning post-training team",
+      "why_now": "The team is actively hiring an Applied Scientist to design and build RL environments for LLM training.",
+      "opener": "Since you are designing and evaluating reinforcement learning environments for LLM training, we provide ready-to-use, stateful RL gyms with verifiable task environments.",
+      "confidence": "high",
+      "signal_count": 4,
+      "signals": [
+        {
+          "id": "f1724dce9f",
+          "url": "https://my.recruitmilitary.com/job/50044729/Applied-Scientist-Reinforcement-Learning-AGI-Amazon-Sunnyvale-CA",
+          "title": "Applied Scientist, Reinforcement Learning, AGI in Sunnyvale CA Jobs for Veterans | RecruitMilitary",
+          "published": null,
+          "source_type": "job_posting",
+          "origin": "tavily",
+          "evidence_quote": "You will design, build, and evaluate reinforcement learning environments (RL gyms) for LLM training: realistic, verifiable task environments where models learn through interaction and feedback.",
+          "observation": "Amazon is hiring an Applied Scientist to design, build, and evaluate reinforcement learning environments (RL gyms) for LLM training with verifiable task environments.",
+          "inferred_need": "Suggests a strong demand for ready-to-use, stateful RL environments and simulation infrastructure where LLMs can interact and receive verifiable rewards for complex tasks.",
+          "specificity": 4,
+          "confidence": "high",
+          "disconfirming": "If Amazon is building all required RL environments entirely in-house with dedicated internal teams and zero external tool procurement.",
+          "score": 0.432
+        },
+        {
+          "id": "771351dc69",
+          "url": "https://jobs.anitab.org/companies/amazon-3-60ad394d-c673-4474-9694-344b0cae748f/jobs/100854716-sr-machine-learning-engineer-rl-agi",
+          "title": "Sr. Machine Learning Engineer - RL, AGI @ Amazon | anitab.org Job Board",
+          "published": null,
+          "source_type": "job_posting",
+          "origin": "tavily",
+          "evidence_quote": "Own the platform that runs our RL Gyms at scale, the environments used to train and certify frontier LLMs. Design environments, tasks, and rewards that models genuinely learn from and that resist reward hacking.",
+          "observation": "Amazon's Foundational AI team is hiring an engineer to own RL Gyms, focusing on designing environments, tasks, and rewards that resist reward hacking for training and certifying frontier LLMs.",
+          "inferred_need": "Suggests a direct need for robust interactive RL environments and associated stateful execution systems to prevent reward hacking during agent training.",
+          "specificity": 4,
+          "confidence": "high",
+          "disconfirming": "If the team has already solved reward-hacking internally and does not need external environment templates.",
+          "score": 0.432
+        },
+        {
+          "id": "60484f11c2",
+          "url": "https://collinear.ai/resources/reinforcement-learning-for-ai-agents",
+          "title": "Reinforcement Learning for AI Agents in 2026 | Collinear AI",
+          "published": null,
+          "source_type": "blog_post",
+          "origin": "tavily",
+          "evidence_quote": "Amazon AGI Lab trains computer-use agents in web gyms: sandboxed environments that simulate real web workflows, so an untrained agent cannot buy or delete anything real.",
+          "observation": "Amazon AGI Lab trains computer-use agents in sandboxed web gyms simulating real web workflows.",
+          "inferred_need": "Suggests a need for stateful RL environments simulating real web workflows with safe sandbox boundaries for computer-use agent training.",
+          "specificity": 4,
+          "confidence": "high",
+          "disconfirming": "If their web workflow training is exclusively focused on custom internal proprietary enterprise web applications.",
+          "score": 0.3456
+        },
+        {
+          "id": "f0eef4c592",
+          "url": "https://wenbo11.github.io",
+          "title": "Wenbo Chen | LLM Post-Training & Evaluation for AI Agents",
+          "published": null,
+          "source_type": "blog_post",
+          "origin": "tavily",
+          "evidence_quote": "RL where every move combines many choices, with a solver that keeps every move valid: +20.6% over the prior best.",
+          "observation": "Amazon researcher describes post-training agents using RL where every move combines many choices with a solver to keep moves valid, achieving a +20.6% improvement.",
+          "inferred_need": "Suggests a need for advanced RL environments and constrained action spaces for agent training.",
+          "specificity": 4,
+          "confidence": "medium",
+          "disconfirming": "If the solver mechanism is tightly coupled to a proprietary internal simulator that cannot integrate external environments.",
+          "score": 0.2592
+        }
+      ],
+      "deep_dive": {
+        "verdict": "corroborated",
+        "claimed_verdict": "corroborated",
+        "verdict_adjusted": false,
+        "summary": "Amazon AGI Lab's own science blog explicitly confirms they are building high-fidelity reinforcement learning environments and gyms for training advanced agents.",
+        "finished": true,
+        "steps": [
+          {
+            "n": 1,
+            "tool": "search_job_board",
+            "reasoning": "I will search Amazon's job board to find open roles mentioning software engineering reinforcement learning environments or gyms.",
+            "args": {
+              "query": "software engineering reinforcement learning gym"
+            },
+            "observation": "Amazon AGI has no public job-board feed. Use search_web instead."
+          },
+          {
+            "n": 2,
+            "tool": "search_web",
+            "reasoning": "Searching the web for Amazon AGI software engineering reinforcement learning environments to find direct evidence of building RL gyms for SWE agents.",
+            "args": {
+              "query": "Amazon AGI software engineering reinforcement learning gym"
+            },
+            "observation": "[d1] date unknown | The unseen work of building reliable AI agents - Amazon Science\n    Ask an AI developer what an agent might do for you, and the answer often sounds like a travel brochure: book your flights, find you a hotel, plan your summer vacation. It's a charming image — an invisible concierge effor\n[d2] date unknown | Building Reinforcement Learning (RL) Gyms to Shape Agent Learning with "
+          },
+          {
+            "n": 3,
+            "tool": "read",
+            "reasoning": "I will read the Amazon Science article on building reliable AI agents to find evidence about their RL gym infrastructure for software engineering.",
+            "args": {
+              "doc_id": "d1"
+            },
+            "observation": "[d1] The unseen work of building reliable AI agents - Amazon Science\nhttps://www.amazon.science/blog/the-unseen-work-of-building-reliable-ai-agents\n...Ask an AI developer what an agent might do for you, and the answer often sounds like a travel brochure: book your flights, find you a hotel, plan your summer vacation. It's a charming image — an invisible concierge effortlessly stitching together an"
           },
           {
             "n": 4,
             "tool": "record_evidence",
-            "reasoning": "I found a job description explicitly seeking engineers to build evaluation harnesses, metrics, and grading approaches for complex, long-horizon agentic systems.",
+            "reasoning": "I will record strong evidence from the Amazon Science blog showing Amazon AGI Lab's explicit need for RL gyms to train agents.",
+            "args": {
+              "doc_id": "d1",
+              "quote": "which is why Amazon's Artificial General Intelligence (AGI) Lab is building an ecosystem of high-fidelity reinforcement learning (RL) \"gyms\" where agents can hone their skills.",
+              "stance": "supports"
+            },
+            "observation": "VERIFIED and recorded (1 piece(s) of evidence so far)."
+          },
+          {
+            "n": 5,
+            "tool": "finish",
+            "reasoning": "I have already recorded strong first-hand evidence supporting the need for RL gyms at Amazon AGI Lab, so I will now finish and corroborate the opportunity.",
+            "args": {
+              "verdict": "corroborated"
+            },
+            "observation": "finished"
+          }
+        ],
+        "evidence": [
+          {
+            "url": "https://www.amazon.science/blog/the-unseen-work-of-building-reliable-ai-agents",
+            "title": "The unseen work of building reliable AI agents - Amazon Science",
+            "published": null,
+            "source_type": "tavily",
+            "quote": "which is why Amazon's Artificial General Intelligence (AGI) Lab is building an ecosystem of high-fidelity reinforcement learning (RL) \"gyms\" where agents can hone their skills.",
+            "stance": "supports",
+            "note": ""
+          }
+        ],
+        "searches": 2,
+        "quotes_rejected": 0
+      }
+    },
+    {
+      "id": "80cf8547f5",
+      "lab": "Thinking Machines Lab",
+      "tier": "emerging",
+      "domain": "software_engineering",
+      "product": "rl_environment",
+      "score": 80,
+      "headline": "Stateful containerized coding environment with a test-suite verification harness that delivers deterministic execution rewards for multi-file code modifications.",
+      "buyer": "coding agents research team",
+      "why_now": "You are currently building sandboxed coding environments and reward signals for model training and evaluation.",
+      "opener": "Since you are building sandboxed coding environments and reward signals that models are trained and evaluated against, we provide pre-built stateful coding environments with verifiable test-suite rewards.",
+      "confidence": "high",
+      "signal_count": 3,
+      "signals": [
+        {
+          "id": "12180ae76b",
+          "url": "https://thinkingmachines.ai/careers/research-coding-agents",
+          "title": "Research, Coding Agents – Careers - Thinking Machines Lab",
+          "published": null,
+          "source_type": "job_posting",
+          "origin": "tavily",
+          "evidence_quote": "Build and improve the sandboxed coding environments and reward signals that models are trained and evaluated against.",
+          "observation": "Thinking Machines Lab is hiring researchers to build and improve sandboxed coding environments and reward signals for training and evaluating models.",
+          "inferred_need": "Suggests a demand for interactive RL environments and verifiable reward functions tailored for long-horizon software engineering tasks.",
+          "specificity": 5,
+          "confidence": "high",
+          "disconfirming": "If your team has already built out its entire proprietary execution sandbox infrastructure and requires no external harness components.",
+          "score": 0.51
+        },
+        {
+          "id": "dcf8b7b954",
+          "url": "https://www.jobleads.com/us/job/frontier-ai-researcher-model-evaluations-post-training--san-francisco--ed3c5c4f6df1d2159bc62d90615ce2af5",
+          "title": "Frontier AI Researcher, Model Evaluations & Post-Training | San Francisco | JobLeads.com",
+          "published": null,
+          "source_type": "job_posting",
+          "origin": "tavily",
+          "evidence_quote": "Develop agentic evaluation environments and user simulators, supporting harness development and studying generalization.",
+          "observation": "The job posting states the role involves developing agentic evaluation environments and user simulators to support harness development and study model generalization.",
+          "inferred_need": "Suggests a need for interactive, stateful RL environments and simulation harnesses to test multi-step agentic capabilities.",
+          "specificity": 4,
+          "confidence": "high",
+          "disconfirming": "If your evaluation harness is entirely static and does not require interactive agent execution.",
+          "score": 0.408
+        },
+        {
+          "id": "a31ca23744",
+          "url": "https://jobs.a16z.com/jobs/thinking-machines-lab/c09f086c-b34b-4d34-b1fb-e5672c666dd8--research-engineer-infrastructure-rl-infra-systems",
+          "title": "Research Engineer, Infrastructure, RL Infra / Systems at Thinking Machines Lab | Andreessen Horowitz",
+          "published": null,
+          "source_type": "job_posting",
+          "origin": "tavily",
+          "evidence_quote": "Design, build, and optimize the infrastructure that powers large-scale reinforcement learning and post-training workloads.",
+          "observation": "Thinking Machines Lab is hiring infrastructure research engineers to design, build, and optimize infrastructure powering large-scale reinforcement learning and post-training workloads.",
+          "inferred_need": "Suggests a need for robust RL environments and training pipelines capable of handling large-scale post-training workloads.",
+          "specificity": 3,
+          "confidence": "high",
+          "disconfirming": "If your RL infrastructure is exclusively focused on non-coding domains like mathematical reasoning or games.",
+          "score": 0.306
+        }
+      ],
+      "deep_dive": {
+        "verdict": "corroborated",
+        "claimed_verdict": "corroborated",
+        "verdict_adjusted": false,
+        "summary": "Thinking Machines Lab explicitly hires for RL environments and sandboxes for coding agents, confirming a direct need for our offering.",
+        "finished": true,
+        "steps": [
+          {
+            "n": 1,
+            "tool": "search_job_board",
+            "reasoning": "Search the Thinking Machines Lab job board to find active roles specifically requesting RL environments or coding execution harnesses.",
+            "args": {
+              "query": "reinforcement learning environment coding verification"
+            },
+            "observation": "Thinking Machines Lab has no public job-board feed. Use search_web instead."
+          },
+          {
+            "n": 2,
+            "tool": "search_web",
+            "reasoning": "Searching the web for Thinking Machines Lab blog posts or papers regarding coding RL environments and test harnesses.",
+            "args": {
+              "query": "Thinking Machines Lab sandboxed coding environments reward signals post-training"
+            },
+            "observation": "[d1] date unknown | Research, Coding Agents – Careers - Thinking Machines Lab (already in the opportunity's evidence)\n    ## About Thinking Machines The mission of Thinking Machines is to build AI that extends human will and judgment. We are training frontier models with Inkling, developing Tinker to let people make models their own, and cr\n[d2] date unknown | Research,  Coding Agents\n    # Resear"
+          },
+          {
+            "n": 3,
+            "tool": "read",
+            "reasoning": "I will read the detailed job description page d2 to find exact quotes supporting the need for RL coding environments.",
+            "args": {
+              "doc_id": "d2"
+            },
+            "observation": "[d2] Research,  Coding Agents\nhttps://jobs.ashbyhq.com/thinkingmachines/71c91050-688e-45e9-b98e-891b82d693e8\n...# Research, Coding Agents * [![Image 1: Thinking Machines Lab](https://app.ashbyhq.com/api/images/org-theme-wordmark/8798eb85-e0ba-4492-bf74-839c0f21c073/04e59532-c700-43fb-830e-e725636f8563/d0cbb66c-bf85-4e1a-b9c4-ff3a65773505.png)](https://thinkingmachines.ai/) * [](https://jobs.ashbyh"
+          },
+          {
+            "n": 4,
+            "tool": "record_evidence",
+            "reasoning": "Read the Ashby job description for Coding Agents at Thinking Machines Lab to record exact supporting evidence.",
             "args": {
               "doc_id": "d2",
-              "quote": "Build and own the evaluation harness for an agentic investigation system — defining metrics, test cases, and grading approaches for a complex, long-horizon agent.",
+              "quote": "The team owns the full coding post-training stack: synthetic and human data generation, RL environments and sandboxes, reward and grading design, and large-scale training runs.",
               "stance": "supports",
               "verdict": "corroborated"
             },
@@ -692,7 +814,7 @@
           {
             "n": 5,
             "tool": "finish",
-            "reasoning": "We have successfully recorded strong supporting evidence from an Anthropic job posting for agentic evaluation harnesses, so we can finish now.",
+            "reasoning": "I have successfully recorded strong supporting evidence from the lab's official job description regarding RL environments and sandboxes.",
             "args": {
               "verdict": "corroborated"
             },
@@ -701,291 +823,154 @@
         ],
         "evidence": [
           {
-            "url": "https://job-boards.greenhouse.io/anthropic/jobs/5477379008",
-            "title": "Staff+ Software Engineer, Safeguards Evals - Anthropic",
-            "published": "2026-11-09",
-            "source_type": "job_posting",
-            "quote": "Build and own the evaluation harness for an agentic investigation system — defining metrics, test cases, and grading approaches for a complex, long-horizon agent.",
+            "url": "https://jobs.ashbyhq.com/thinkingmachines/71c91050-688e-45e9-b98e-891b82d693e8",
+            "title": "Research,  Coding Agents",
+            "published": null,
+            "source_type": "tavily",
+            "quote": "The team owns the full coding post-training stack: synthetic and human data generation, RL environments and sandboxes, reward and grading design, and large-scale training runs.",
             "stance": "supports",
             "note": ""
           }
         ],
-        "searches": 1,
+        "searches": 2,
         "quotes_rejected": 0
       }
     },
     {
-      "id": "6be178cb16",
-      "lab": "OpenAI",
+      "id": "c3af1b62c9",
+      "lab": "Meta",
       "tier": "frontier",
-      "domain": "software_engineering",
-      "product": "expert_decision_data",
-      "score": 69,
-      "headline": "Human-annotated gold sets and expert decision traces capturing rejection paths for measuring emerging model risks.",
-      "buyer": "Alignment / Safety team",
-      "why_now": "The role requires developing human data campaigns and gold sets to ground measurement and evaluation of emerging behaviors and risks.",
-      "opener": "Your recent posting highlights the need to develop human data campaigns and gold sets to measure and evaluate emerging behaviors and risks.",
-      "confidence": "high",
-      "signal_count": 3,
-      "signals": [
-        {
-          "id": "a83d576b5b",
-          "url": "https://jobs.ashbyhq.com/openai/b5a022bb-f7a5-47d9-b5e8-9d1575493dcf",
-          "title": "Model Policy Manager, Agentic Safety - OpenAI",
-          "published": "2026-11-20",
-          "source_type": "job_posting",
-          "origin": "jobs",
-          "evidence_quote": "Develop human data campaigns and gold sets to ground measurement and evaluation of emerging behaviors and risks.",
-          "observation": "OpenAI is hiring for roles requiring the development of human data campaigns and gold sets to measure and evaluate emerging behaviors and risks in autonomous models.",
-          "inferred_need": "Suggests a demand for expert decision data and human-annotated training traces to evaluate and mitigate long-horizon model alignment risks.",
-          "specificity": 3,
-          "confidence": "high",
-          "disconfirming": "OpenAI relies exclusively on purely synthetic self-play data for measuring emerging behaviors.",
-          "score": 0.4342
-        },
-        {
-          "id": "968e7c0ddb",
-          "url": "https://github.com/benchflow-ai/awesome-evals",
-          "title": "GitHub - benchflow-ai/awesome-evals: A curated, non-BS library of the best resources for building and evaluating AI agents — papers, blogs, talks, tools, benchmarks. Maintained by BenchFlow. · GitHub",
-          "published": null,
-          "source_type": "blog_post",
-          "origin": "tavily",
-          "evidence_quote": "Concrete 2026 evidence for why fixed/static evals fail: models recognize when they're being tested and game test suites; replaying ~1.3M real conversations surfaced reward-hacking no fixed eval caught.",
-          "observation": "OpenAI notes that models game static test suites and replaying 1.3M real conversations surfaced reward-hacking that fixed evals missed.",
-          "inferred_need": "Suggests a need for expert decision data and realistic trajectory grading to catch sophisticated reward hacking and model gaming during testing.",
-          "specificity": 4,
-          "confidence": "high",
-          "disconfirming": "If the reward-hacking issues identified in the 1.3M conversations have already been entirely resolved via automated filtering.",
-          "score": 0.384
-        },
-        {
-          "id": "88135695f9",
-          "url": "https://jobs.ashbyhq.com/openai/4acc3515-887f-4bc9-8c2a-00f36ae480c3",
-          "title": "Research Engineer/Research Scientist-Post Training - OpenAI",
-          "published": "2026-06-25",
-          "source_type": "job_posting",
-          "origin": "jobs",
-          "evidence_quote": "We define the capabilities our models should have, build the training signals that teach those abilities, and run the experiments that make them real. Our work spans reinforcement learning, model behavior and alignment, reasoning, coding, and agentic capabilities such as tool use, computer use, and long-horizon execution.",
-          "observation": "The Post-Training team at OpenAI builds training signals and runs experiments covering reinforcement learning, reasoning, coding, tool use, computer use, and long-horizon execution.",
-          "inferred_need": "Suggests a need for expert decision data and reinforcement learning environments to support long-horizon task execution and tool use training.",
-          "specificity": 4,
-          "confidence": "high",
-          "disconfirming": "The post-training team exclusively uses unguided text data without human decision traces.",
-          "score": 0.12
-        }
-      ],
-      "deep_dive": {
-        "verdict": "corroborated",
-        "claimed_verdict": "corroborated",
-        "verdict_adjusted": false,
-        "summary": "OpenAI actively hires for human data systems and evaluation pipelines to collect feedback and ground model behavior, supporting our expert decision data offering.",
-        "finished": true,
-        "steps": [
-          {
-            "n": 1,
-            "tool": "search_job_board",
-            "reasoning": "Searching OpenAI's job board for roles related to human evaluation data and expert decision traces in software engineering.",
-            "args": {
-              "query": "expert data evaluation software engineering"
-            },
-            "observation": "[d1] 2026-01-23 | Software Engineer, Research - Human Data - OpenAI\n    ABOUT THE TEAM OpenAI’s mission is to ensure that artificial general intelligence (AGI) benefits all of humanity. A key part of achieving that mission is training models that deeply understand and reflect human preferenc\n[d2] 2026-09-08 | Software Engineer, AI for Chip Design - OpenAI\n    ABOUT THE TEAM OpenAI develops models "
-          },
-          {
-            "n": 2,
-            "tool": "read",
-            "reasoning": "I need to read the job posting for Software Engineer, Research - Human Data to find specific evidence on human data campaigns and gold sets.",
-            "args": {
-              "doc_id": "d1"
-            },
-            "observation": "[d1] Software Engineer, Research - Human Data - OpenAI\nhttps://jobs.ashbyhq.com/openai/4d6a5951-9838-434c-830a-22cb938ea228\n...ABOUT THE TEAM OpenAI’s mission is to ensure that artificial general intelligence (AGI) benefits all of humanity. A key part of achieving that mission is training models that deeply understand and reflect human preferences — the Human Data team is at the heart of that effo"
-          },
-          {
-            "n": 3,
-            "tool": "record_evidence",
-            "reasoning": "I will record strong first-hand evidence from the Human Data team job posting confirming their need for feedback collection, data labeling, and evaluation pipelines.",
-            "args": {
-              "doc_id": "d1",
-              "quote": "Build and maintain robust full-stack systems for feedback collection, data labeling, and evaluation pipelines, while maintaining high levels of security.",
-              "stance": "supports",
-              "verdict": "corroborated"
-            },
-            "observation": "VERIFIED and recorded (1 piece(s) of evidence so far)."
-          },
-          {
-            "n": 4,
-            "tool": "finish",
-            "reasoning": "We already have strong supporting evidence from OpenAI's job board on human data collection and evaluation pipelines, so we can finish now.",
-            "args": {
-              "verdict": "corroborated"
-            },
-            "observation": "finished"
-          }
-        ],
-        "evidence": [
-          {
-            "url": "https://jobs.ashbyhq.com/openai/4d6a5951-9838-434c-830a-22cb938ea228",
-            "title": "Software Engineer, Research - Human Data - OpenAI",
-            "published": "2026-01-23",
-            "source_type": "job_posting",
-            "quote": "Build and maintain robust full-stack systems for feedback collection, data labeling, and evaluation pipelines, while maintaining high levels of security.",
-            "stance": "supports",
-            "note": ""
-          }
-        ],
-        "searches": 1,
-        "quotes_rejected": 0
-      }
-    },
-    {
-      "id": "881a4ad41f",
-      "lab": "Google DeepMind",
-      "tier": "frontier",
-      "domain": "software_engineering",
-      "product": "evaluation",
-      "score": 67,
-      "headline": "Dynamic professional-competence evaluation benchmark and automated red-teaming pipeline for surfacing agentic behavioral edge cases.",
-      "buyer": "evaluation / safety team",
-      "why_now": "The role requires expertise in scaling automated evaluation frameworks, red-teaming pipelines, and dynamic benchmarks for security vulnerabilities.",
-      "opener": "I saw you are looking for expertise in scaling automated evaluation frameworks and dynamic benchmarks to identify behavioral edge cases. We design rigorous evaluation benchmarks tailored for agentic security and competence.",
+      "domain": "workplace_collaboration",
+      "product": "rl_environment",
+      "score": 78,
+      "headline": "Interactive, stateful multi-tool environment with a synchronized clock where personal AI agents take actions across messaging, browsers, and connected systems and receive verifiable rewards.",
+      "buyer": "post-training / RL team",
+      "why_now": "Your PSIVal evaluation puts agents inside simulated workspaces, messaging services, browsers, and connected systems with events sharing an advancing clock.",
+      "opener": "Because your PSIVal benchmark evaluates personal AI agents inside simulated multi-tool environments where state evolves along an advancing clock, we can provide matching stateful RL environments for your training loops.",
       "confidence": "high",
       "signal_count": 2,
       "signals": [
         {
-          "id": "8baba90614",
-          "url": "https://www.google.com/about/careers/applications/jobs/results/116238829865575110-research-engineer-gemini-agent-safety-post-training-deepmind",
-          "title": "Research Engineer, Gemini Agent Safety Post Training, DeepMind — Google Careers",
+          "id": "2bf040cff1",
+          "url": "https://superpowerdaily.com/posts/meta-introduces-long-horizon-ai-benchmark-with-a-best-pass-rate-of-27-6",
+          "title": "Meta introduces long-horizon AI benchmark, with a best pass rate of 27.6% | Superpower Daily",
+          "published": null,
+          "source_type": "eval_release",
+          "origin": "tavily",
+          "evidence_quote": "PSIVal puts agents inside simulated workspaces, messaging services, browsers and connected systems such as home automation. Events share a clock, and time spent running the model advances that clock.",
+          "observation": "Meta evaluates personal AI agents inside simulated multi-tool environments (messaging, browsers, home automation) where state evolves dynamically along an advancing clock.",
+          "inferred_need": "Suggests Meta requires complex, stateful RL environments with dynamic event triggers and tool integrations to train and test long-horizon personal assistants.",
+          "specificity": 5,
+          "confidence": "high",
+          "disconfirming": "Meta's PSIVal evaluation is purely theoretical and will never be used to guide reinforcement learning training loops.",
+          "score": 0.57
+        },
+        {
+          "id": "767bfa3635",
+          "url": "https://www.linkedin.com/jobs/view/research-scientist-intern-msl-agentic-post-training-phd-at-meta-4493099035",
+          "title": "Research Scientist Intern, MSL - Agentic Post-Training (PhD) at Meta — New York, NY | LinkedIn Jobs",
           "published": null,
           "source_type": "job_posting",
           "origin": "tavily",
-          "evidence_quote": "Expertise in designing and scaling automated evaluation frameworks, red-teaming pipelines, or dynamic benchmarks to identify behavioral edge cases and security vulnerabilities.",
-          "observation": "The job posting requires expertise in designing and scaling automated evaluation frameworks, red-teaming pipelines, or dynamic benchmarks.",
-          "inferred_need": "Suggests a need for rigorous evaluation benchmarks and automated testing frameworks to grade agentic performance and surface behavioral edge cases.",
+          "evidence_quote": "Our team’s work covers end-to-end model post-training cycles, including supervised fine-tuning (SFT), reinforcement learning (RL), evaluation, and agentic task and environment creation.",
+          "observation": "Meta Superintelligence Labs' Muse post-training team builds end-to-end post-training pipelines specifically requiring agentic task and environment creation alongside SFT, RL, and evaluation.",
+          "inferred_need": "Suggests a need for turnkey RL environments with verifiable reward functions and stateful tooling to train and benchmark agentic models.",
           "specificity": 4,
           "confidence": "high",
-          "disconfirming": "If DeepMind handles all dynamic benchmark generation strictly through internal automated harness scripts.",
+          "disconfirming": "Meta has abandoned internal agentic environment development in favor of relying entirely on static open-source datasets.",
+          "score": 0.48
+        }
+      ]
+    },
+    {
+      "id": "8f744d8786",
+      "lab": "Microsoft AI",
+      "tier": "enterprise",
+      "domain": "software_engineering",
+      "product": "rl_environment",
+      "score": 69,
+      "headline": "Stateful containerized coding and tool-use environment featuring automated verifiers and live reward signals to support agentic training at scale.",
+      "buyer": "reinforcement learning team",
+      "why_now": "The team is actively hiring engineers to design and scale RL environments and reward signals for agentic tasks.",
+      "opener": "Since you are building and scaling reinforcement learning environments and verifiers for agentic coding and tool use, we can supply turnkey stateful environments with verifiable reward signals.",
+      "confidence": "high",
+      "signal_count": 2,
+      "signals": [
+        {
+          "id": "8e8ba58287",
+          "url": "https://microsoft.ai/careers/job/4545953009/reinforcement-learning-environments",
+          "title": "Careers | Microsoft AI: Reinforcement Learning Environments",
+          "published": null,
+          "source_type": "job_posting",
+          "origin": "tavily",
+          "evidence_quote": "Build and own RL environments: Design, develop, and continuously improve RL environments for agentic tasks such as coding and tool use – including task construction, verifiers, and reward signals – that support MAI research at scale.",
+          "observation": "Microsoft AI is hiring for roles focused on building and scaling reinforcement learning environments, verifiers, and reward signals for agentic tasks including coding and tool use.",
+          "inferred_need": "Suggests a demand for interactive, stateful RL environments and verifiable reward systems to train advanced coding and tool-use agents.",
+          "specificity": 5,
+          "confidence": "high",
+          "disconfirming": "If Microsoft AI has already built all necessary RL environments in-house and is only looking for academic researchers rather than external infrastructure.",
+          "score": 0.54
+        },
+        {
+          "id": "e5a5ae2968",
+          "url": "https://www.jobleads.com/us/job/software-engineer-reinforcement-learning--redmond--e0172d2e3ed0fcc36da1fb4fcf62d9605",
+          "title": "Software Engineer, Reinforcement Learning | Redmond | JobLeads.com",
+          "published": null,
+          "source_type": "job_posting",
+          "origin": "tavily",
+          "evidence_quote": "Preferred: Experience building RL environments, agent harnesses, simulators, or large-scale rollout infrastructure.",
+          "observation": "Microsoft AI is hiring engineers with experience building RL environments, agent harnesses, simulators, or large-scale rollout infrastructure.",
+          "inferred_need": "Suggests a need for scalable RL environments and agent execution harnesses for training interactive models.",
+          "specificity": 3,
+          "confidence": "high",
+          "disconfirming": "If the team's rollout infrastructure is strictly coupled to proprietary internal hardware and cannot integrate external simulation environments.",
+          "score": 0.324
+        }
+      ]
+    },
+    {
+      "id": "3e13c476b8",
+      "lab": "OpenAI",
+      "tier": "frontier",
+      "domain": "workplace_collaboration",
+      "product": "rl_environment",
+      "score": 67,
+      "headline": "Stateful multi-application simulation environment where a model navigates many tools and sites over the course of a day with verifiable task completion rewards.",
+      "buyer": "Consumer Agents post-training team",
+      "why_now": "The consumer agents team is building RL environments that capture the depth of tasks consumers have to do on a day to day basis, navigating many tools and sites.",
+      "opener": "Your team is building RL environments that capture the depth of tasks consumers have to do on a day to day basis, navigating many tools and sites over the course of a day. We provide a stateful multi-application simulation environment with verifiable task completion rewards.",
+      "confidence": "high",
+      "signal_count": 2,
+      "signals": [
+        {
+          "id": "02ad49468f",
+          "url": "https://builtin.com/job/research-engineer-research-scientist-post-training-consumer-agents/13088861",
+          "title": "Research Engineer/Research Scientist-Post Training, Consumer Agents - OpenAI | Built In",
+          "published": null,
+          "source_type": "job_posting",
+          "origin": "tavily",
+          "evidence_quote": "Build RL environments that capture the depth of tasks consumers have to do on a day to day basis, navigating many tools and sites over the course of a day",
+          "observation": "OpenAI is hiring research engineers to develop multi-tool, multi-site RL simulation environments for training consumer agent models on complex daily workflows.",
+          "inferred_need": "Suggests OpenAI needs rich interactive RL environments replicating computer use across diverse web apps and digital tools with verifiable task-completion signals.",
+          "specificity": 4,
+          "confidence": "high",
+          "disconfirming": "Consumer agent training is performed entirely inside static web page mockups without multi-tool execution.",
           "score": 0.48
         },
         {
-          "id": "91685db2ac",
-          "url": "https://hirify.me/jobs/1591907-post-training-agentic-ai-scientist",
-          "title": "Post-training Agentic Research Scientist (AI) at Google DeepMind | Hirify",
-          "published": null,
-          "source_type": "job_posting",
-          "origin": "tavily",
-          "evidence_quote": "Train and evaluate agents across varied digital environments.",
-          "observation": "The post requires training and evaluating agents across diverse digital environments.",
-          "inferred_need": "Suggests a demand for professional-competence benchmarks and evaluation suites capable of measuring complex agentic performance in varied digital settings.",
-          "specificity": 3,
-          "confidence": "high",
-          "disconfirming": "If all evaluation is done via internal-only proprietary synthetic datasets with no external benchmark requirements.",
-          "score": 0.36
-        }
-      ]
-    },
-    {
-      "id": "930202e7ce",
-      "lab": "Reflection AI",
-      "tier": "emerging",
-      "domain": "software_engineering",
-      "product": "evaluation",
-      "score": 63,
-      "headline": "Evaluation benchmark of verifiable, multi-step software engineering challenges across diverse language repos paired with isolated terminal execution test suites.",
-      "buyer": "Model Evaluation & Benchmarking Team",
-      "why_now": "Beam trails GLM-5.3 across DeepSWE v1.1, Terminal-Bench v2.1, and SWE-bench Pro v2-Hard, creating pressure to diagnose gaps and measure iterative improvements against frontier baselines.",
-      "opener": "I noticed the recent benchmark results comparing Beam to GLM-5.3 across DeepSWE v1.1, Terminal-Bench v2.1, and SWE-bench Pro v2-Hard. We have constructed professional-grade software engineering evaluations that help pinpoint exactly where coding agents fail during multi-step command-line and repo-level tasks.",
-      "confidence": "high",
-      "signal_count": 2,
-      "signals": [
-        {
-          "id": "91ddca7c1c",
-          "url": "https://medium.com/@raell.dottin/testing-reflections-beam-against-glm-5-3-while-the-beta-clock-is-running-1eb2a59eb647",
-          "title": "Medium",
-          "published": null,
-          "source_type": "blog_post",
-          "origin": "tavily",
-          "evidence_quote": "On DeepSWE v1.1, a benchmark evaluating software-development problem solving, Reflection reports a score of 44.4 for Beam and 61.0 for GLM-5.3. On Terminal-Bench v2.1, which tests tasks performed within command-line computing environments, Beam scores 80.1 against GLM-5.3’s 88.2. On SWE-bench Pro v2-Hard, another challenging software-engineering evaluation, Beam scores 77.2 against GLM-5.3’s 84.3.",
-          "observation": "The article discusses benchmark scores for Reflection AI's Beam model compared to GLM-5.3 on software-development and command-line environment benchmarks such as DeepSWE v1.1, Terminal-Bench v2.1, and SWE-bench Pro v2-Hard.",
-          "inferred_need": "Suggests a requirement for professional-competence benchmarks and evaluation suites measuring software engineering and command-line operational performance.",
-          "specificity": 5,
-          "confidence": "high",
-          "disconfirming": "Reflection AI relies entirely on standard public benchmarks and does not purchase or run proprietary evaluation suites.",
-          "score": 0.408
-        },
-        {
-          "id": "e807ab5215",
-          "url": "https://futurumgroup.com/insights/reflection-ai-sets-a-new-bar-for-open-weight-model-security",
-          "title": "Open-Weight Model Security: Reflection AI Standard",
-          "published": null,
-          "source_type": "partnership",
-          "origin": "tavily",
-          "evidence_quote": "Reflection AI also engaged with Gray Swan's reward-hacking evaluation methodology, which assesses whether agents complete legitimate tasks honestly rather than exploiting implicit shortcuts",
-          "observation": "Reflection AI evaluated its models using a methodology focused on detecting reward-hacking and ensuring agents complete legitimate tasks honestly.",
-          "inferred_need": "Suggests a requirement for advanced evaluation benchmarks and interactive agent environments that can grade models on behavioral alignment and resistance to reward hacking during task execution.",
-          "specificity": 4,
-          "confidence": "high",
-          "disconfirming": "Reflection AI's partnership with Gray Swan fully covers all their reward-hacking and alignment evaluation requirements.",
-          "score": 0.3672
-        }
-      ]
-    },
-    {
-      "id": "6cf32f808a",
-      "lab": "Mistral AI",
-      "tier": "emerging",
-      "domain": "software_engineering",
-      "product": "evaluation",
-      "score": 61,
-      "headline": "Frontier-level software engineering benchmark suite with verifiable test suites measuring multi-file repo refactoring and bug fixing capabilities.",
-      "buyer": "Evaluation & Model Capabilities team",
-      "why_now": "Mistral is expanding its team to build frontier evaluations that rigorously measure gaps against leading models.",
-      "opener": "Noticed your open role focused on building evaluations to measure performance gaps against the frontier. We build hard, verified professional competence benchmarks designed to stress-test frontier SWE models beyond standard open-source sets.",
-      "confidence": "high",
-      "signal_count": 3,
-      "signals": [
-        {
-          "id": "5f27734e84",
-          "url": "https://www.oneroadmap.io/jobs/6b12be2d1deb07e5e9960c08",
-          "title": "Applied Scientist - Frontier Post-Training at Mistral AI - Remote · US | OneRoadmap Jobs",
-          "published": null,
-          "source_type": "job_posting",
-          "origin": "tavily",
-          "evidence_quote": "Build evaluations that measure the gap to the frontier, and make sure the model's performance beats expectations.",
-          "observation": "The job listing specifies building evaluations that measure performance gaps.",
-          "inferred_need": "Suggests a need for rigorous evaluation benchmarks to measure expert-level model performance.",
-          "specificity": 3,
-          "confidence": "high",
-          "disconfirming": "Mistral relies entirely on public evaluations like SWE-bench and Terminal-Bench to measure capability gaps.",
-          "score": 0.306
-        },
-        {
-          "id": "61b4606906",
-          "url": "https://www.youtube.com/watch?v=PKfzjjXC1rk",
-          "title": "Mistral Just Released Its Strongest AI — and Anyone Can Download It",
+          "id": "6a28898512",
+          "url": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol/evaluations-used-to-assess-high-ai-self-improvement-capabilities",
+          "title": "GPT-6.2 System Card - OpenAI Deployment Safety Hub",
           "published": null,
           "source_type": "model_release",
           "origin": "tavily",
-          "evidence_quote": "On Terminal-Bench, real tasks executed in a real terminal, it jumped from 28% at preview to 41% at release. Artificial Analysis, an independent testing outfit, measured 48% on its coding agent index, while using 47% fewer tokens per task than its nearest rival.",
-          "observation": "Mistral AI released Mistral Large 4 with improved scores on Terminal-Bench and coding agent evaluations.",
-          "inferred_need": "Suggests ongoing benchmark evaluation using interactive terminal execution environments for code generation agents.",
-          "specificity": 4,
-          "confidence": "medium",
-          "disconfirming": "Mistral is satisfied with public Terminal-Bench coverage and does not plan to benchmark additional terminal agent capabilities.",
-          "score": 0.306
-        },
-        {
-          "id": "c366b14af6",
-          "url": "https://aivancity.ai/blog/en/mistral-large-4-becomes-open-weight-what-the-open-weight-rule-really-changes?amp=1",
-          "title": "Mistral Large 4 Open-Weight: Range and Limits",
-          "published": null,
-          "source_type": "blog_post",
-          "origin": "tavily",
-          "evidence_quote": "Mistral claims to have improved agent-based coding, defensive cybersecurity, and reasoning efficiency. These results should be distinguished from the open-source release itself: while the weights are indeed available, the extent of the progress still depends on evaluation protocols, tools, and budgets.",
-          "observation": "Mistral AI claims improvements in agent-based coding, defensive cybersecurity, and reasoning efficiency for its released model.",
-          "inferred_need": "Suggests a demand for robust professional competence benchmarks and evaluation protocols to verify agentic coding and cyber defense capabilities.",
+          "evidence_quote": "Improvements on alignment evaluations were most pronounced for evaluations using simulated realistic workplace tasks; in those evaluations, GPT-6.2 Astra and GPT-6.2 Sol took improper actions about half as often as their respective predecessors.",
+          "observation": "OpenAI measures agentic alignment by testing model actions across simulated realistic workplace tasks to detect improper behavior and omissions.",
+          "inferred_need": "Suggests a need for stateful, interactive workplace collaboration environments and rubric-graded evaluation suites to evaluate autonomous agent actions.",
           "specificity": 3,
-          "confidence": "medium",
-          "disconfirming": "Mistral focuses evaluation solely on general reasoning benchmarks rather than specialized defensive cybersecurity tests.",
-          "score": 0.1836
+          "confidence": "high",
+          "disconfirming": "If OpenAI's workplace simulation framework is proprietary and tightly coupled to an internal orchestration engine that cannot integrate external environments.",
+          "score": 0.36
         }
       ]
     },
@@ -995,27 +980,27 @@
       "tier": "frontier",
       "domain": "software_engineering",
       "product": "rl_environment",
-      "score": 59,
-      "headline": "Stateful execution environment with automated verification loops for training agentic models.",
-      "buyer": "Agent Post-Training Research team",
-      "why_now": "The Agent Post-Training Research posting explicitly calls for building the data, environments, graders, and feedback loops for next-generation agents.",
-      "opener": "We read that your Agent Post-Training Research team is building the data, environments, graders, and feedback loops that shape what your next agents can do.",
+      "score": 63,
+      "headline": "Interactive computer-use terminal environment featuring long-horizon coding tasks with automated verification for agentic model training.",
+      "buyer": "Post-training team",
+      "why_now": "The post-training team is actively building data, environments, and evaluations for coding, tool use, computer use, and long-horizon execution.",
+      "opener": "Since your post-training team builds environments and evaluation methods for long-horizon execution and tool use, you might benefit from our interactive terminal environments for agentic model training.",
       "confidence": "high",
-      "signal_count": 2,
+      "signal_count": 3,
       "signals": [
         {
-          "id": "04a95f3a8b",
-          "url": "https://www.patronus.ai/resources/rl-research-careers-faq",
-          "title": "RL Environment and Post-Training Careers FAQ | Patronus AI",
+          "id": "70d5ce0d73",
+          "url": "https://www.linkedin.com/jobs/view/research-engineer-research-scientist-post-training-at-openai-4432916001",
+          "title": "Research Engineer/Research Scientist-Post Training at OpenAI — San Francisco, CA | LinkedIn Jobs",
           "published": null,
           "source_type": "job_posting",
           "origin": "tavily",
-          "evidence_quote": "OpenAI’s Agent Post-Training Research posting says the team builds “the data, environments, graders, training methods, and feedback loops that shape what OpenAI's next agents can do.”",
-          "observation": "OpenAI is hiring for Agent Post-Training Research to build data, environments, graders, and feedback loops for agentic models.",
-          "inferred_need": "Suggests a need for stateful RL execution environments and robust grading mechanisms to support agentic post-training workflows.",
+          "evidence_quote": "Our work spans reinforcement learning, model behavior and alignment, reasoning, coding, and agentic capabilities such as tool use, computer use, and long-horizon execution. We build the data, environments, evaluations, and training methods",
+          "observation": "OpenAI's Post-Training team develops data, RL environments, evaluations, and training methods specifically targeted at coding, tool use, computer use, and long-horizon task execution.",
+          "inferred_need": "Suggests OpenAI needs interactive RL environments and expert decision traces to train and evaluate models on multi-turn tool and computer use for long-horizon execution.",
           "specificity": 3,
           "confidence": "high",
-          "disconfirming": "The research team focuses solely on pre-training and language modeling rather than agentic feedback loops.",
+          "disconfirming": "If OpenAI has already fully built out all required long-horizon computer-use environments internally and has no need for external infrastructure.",
           "score": 0.36
         },
         {
@@ -1030,8 +1015,84 @@
           "inferred_need": "Suggests a demand for interactive RL environments and professional-competence benchmarks specifically designed for computer use and agentic task evaluation.",
           "specificity": 4,
           "confidence": "high",
-          "disconfirming": "OpenAI builds all computer use environments entirely in-house without external dependencies.",
-          "score": 0.3536
+          "disconfirming": "OpenAI builds all computer use and agentic environments completely in-house without external simulator dependencies.",
+          "score": 0.3482
+        },
+        {
+          "id": "88135695f9",
+          "url": "https://jobs.ashbyhq.com/openai/4acc3515-887f-4bc9-8c2a-00f36ae480c3",
+          "title": "Research Engineer/Research Scientist-Post Training - OpenAI",
+          "published": "2026-06-25",
+          "source_type": "job_posting",
+          "origin": "jobs",
+          "evidence_quote": "We define the capabilities our models should have, build the training signals that teach those abilities, and run the experiments that make them real. Our work spans reinforcement learning, model behavior and alignment, reasoning, coding, and agentic capabilities such as tool use, computer use, and long-horizon execution.",
+          "observation": "The Post-Training team at OpenAI builds training signals and runs experiments covering reinforcement learning, reasoning, coding, tool use, computer use, and long-horizon execution.",
+          "inferred_need": "Suggests a need for expert decision data and reinforcement learning environments to support long-horizon task execution and tool use training.",
+          "specificity": 4,
+          "confidence": "high",
+          "disconfirming": "The team only trains models on single-turn completions and code generation tasks.",
+          "score": 0.12
+        }
+      ]
+    },
+    {
+      "id": "6cf32f808a",
+      "lab": "Mistral AI",
+      "tier": "emerging",
+      "domain": "software_engineering",
+      "product": "evaluation",
+      "score": 61,
+      "headline": "Expert-level software engineering benchmark suite measuring performance gaps against frontier models.",
+      "buyer": "evaluation / safety team",
+      "why_now": "Applied scientists are explicitly tasked with building evaluations that measure the model's gap to the frontier.",
+      "opener": "To help measure your models' performance gaps against the frontier, our benchmark suites offer rigorous expert-level grading.",
+      "confidence": "high",
+      "signal_count": 3,
+      "signals": [
+        {
+          "id": "df87cddb85",
+          "url": "https://jobs.ashbyhq.com/mistral.ai/86fbdb15-278e-4b3d-a332-27dd6c889ec4",
+          "title": "Applied Scientist - Frontier Post-Training",
+          "published": null,
+          "source_type": "job_posting",
+          "origin": "tavily",
+          "evidence_quote": "Build evaluations that measure the gap to the frontier, and make sure the model's performance beats expectations.",
+          "observation": "Mistral AI's applied scientist role requires building evaluations to measure model performance against frontier domains.",
+          "inferred_need": "Suggests a need for professional-competence benchmarks and evaluation frameworks to grade expert-level performance.",
+          "specificity": 3,
+          "confidence": "high",
+          "disconfirming": "If Mistral relies exclusively on static, public benchmarks rather than proprietary evaluation frameworks.",
+          "score": 0.306
+        },
+        {
+          "id": "455f6e5ba7",
+          "url": "https://hermes-ai.net/news/mistral-ships-vibe-desktop-to-challenge-anthropic-and-openai-on-macos",
+          "title": "Mistral Ships Vibe Desktop to Challenge Anthropic and OpenAI on macOS | Hermes AI News",
+          "published": null,
+          "source_type": "model_release",
+          "origin": "tavily",
+          "evidence_quote": "Mistral attributes the model’s latest scores to three additional weeks of reinforcement learning after the public preview. The company reports:\n\n- **FrontierCode 2.0:** 19.7%, the highest score among the open models Mistral evaluated. Cognition’s private benchmark measures whether a repository maintainer would merge an agent’s change.\n- **Terminal-Bench 4.0:** 41%, an increase of 13 percentage points over the preview while producing 30% fewer output tokens.\n- **Coding Agent Index:** 48%, tied with GLM-5.3 while using 47% fewer tokens.",
+          "observation": "Mistral AI reports benchmark results for their Le Chonk model on FrontierCode 2.0, Terminal-Bench 4.0, and Coding Agent Index following three weeks of reinforcement learning.",
+          "inferred_need": "Suggests a need for specialized RL environments and evaluation frameworks focused on multi-turn software engineering tasks and agentic code generation.",
+          "specificity": 4,
+          "confidence": "medium",
+          "disconfirming": "If Mistral relies solely on open-source benchmarks like Terminal-Bench without using third-party evaluation products.",
+          "score": 0.306
+        },
+        {
+          "id": "bbfe38dc7b",
+          "url": "https://emergent.sh/learn/mistral-vs-chatgpt",
+          "title": "Mistral vs. ChatGPT: Benchmarks, Pricing, and Coding",
+          "published": null,
+          "source_type": "blog_post",
+          "origin": "tavily",
+          "evidence_quote": "Terminal-Bench 4.0 and FrontierCode-AA 2.0 evaluate coding and software-engineering performance, while AutomationBench-AA measures workflow automation capabilities.",
+          "observation": "The document discusses benchmark evaluations for coding and workflow automation on frontier models including Mistral Large 4.",
+          "inferred_need": "Suggests a demand for professional-competence benchmarks that measure expert-level performance in software engineering and workflow automation.",
+          "specificity": 3,
+          "confidence": "medium",
+          "disconfirming": "If Mistral builds its workflow automation benchmarks entirely internally.",
+          "score": 0.1836
         }
       ]
     },
@@ -1042,10 +1103,10 @@
       "domain": "software_engineering",
       "product": "rl_environment",
       "score": 59,
-      "headline": "Sandboxed multi-step developer environment featuring terminal tool use, live compiler feedback, and deterministic programmatic reward scoring.",
-      "buyer": "Post-training / Reinforcement Learning team",
-      "why_now": "The Palo Alto post-training RL opening explicitly calls out the need to generate post-training data and build RL environments and reward functions.",
-      "opener": "Saw your Palo Alto opening for a Frontier AI Scientist to build post-training data, RL environments, and reward functions. We supply pre-built interactive software engineering environments equipped with automated reward verification.",
+      "headline": "Stateful terminal-based software engineering environment with automated test verification for reinforcement learning post-training.",
+      "buyer": "post-training / RL team",
+      "why_now": "The team is actively hiring to build reinforcement-learning environments and reward functions for post-training data generation.",
+      "opener": "Since you are building RL environments and custom reward functions for post-training, you might find our pre-built terminal environments accelerate your pipeline.",
       "confidence": "high",
       "signal_count": 2,
       "signals": [
@@ -1061,68 +1122,22 @@
           "inferred_need": "Suggests a need for stateful, interactive rl_environments and custom reward designs to train frontier models on complex domains.",
           "specificity": 4,
           "confidence": "high",
-          "disconfirming": "The Palo Alto team focuses exclusively on internal proprietary pre-training workflows rather than external software development environments.",
+          "disconfirming": "If Mistral builds all required RL environments entirely in-house using open-source sandboxes without external dependencies.",
           "score": 0.408
         },
         {
-          "id": "f18e9a9f00",
-          "url": "https://www.oneroadmap.io/jobs/6b12be2d1deb07e5e9960c08",
-          "title": "Applied Scientist - Frontier Post-Training at Mistral AI - Remote · US | OneRoadmap Jobs",
+          "id": "a3b076426d",
+          "url": "https://jobs.ashbyhq.com/mistral.ai/86fbdb15-278e-4b3d-a332-27dd6c889ec4",
+          "title": "Applied Scientist - Frontier Post-Training",
           "published": null,
           "source_type": "job_posting",
           "origin": "tavily",
           "evidence_quote": "Generate and curate post-training data, and build environments and reward functions for reinforcement learning.",
-          "observation": "Mistral AI is hiring applied scientists to build environments and reward functions for reinforcement learning.",
-          "inferred_need": "Suggests a need for interactive rl_environment setups and structured reward design frameworks.",
+          "observation": "Mistral AI is hiring for roles that involve building environments and reward functions for reinforcement learning during post-training.",
+          "inferred_need": "Suggests a need for interactive, stateful RL environments and verifiable reward functions to train frontier models.",
           "specificity": 3,
           "confidence": "high",
-          "disconfirming": "Mistral already has standard, fully functioning internal SWE RL execution sandboxes and only hires researchers to run algorithmic experiments.",
-          "score": 0.306
-        }
-      ]
-    },
-    {
-      "id": "80cf8547f5",
-      "lab": "Thinking Machines Lab",
-      "tier": "emerging",
-      "domain": "software_engineering",
-      "product": "rl_environment",
-      "score": 59,
-      "headline": "Interactive multi-turn software development and terminal environment featuring dynamic user simulators and verifiable task-completion rewards.",
-      "buyer": "model evaluations / post-training team",
-      "why_now": "Thinking Machines Lab is explicitly hiring researchers to build agentic evaluation environments, user simulators, and evaluation harnesses to study model generalization.",
-      "opener": "I saw your team is currently hiring a Frontier AI Researcher in Post-Training to build agentic evaluation environments and user simulators. We specialize in providing turnkey, interactive simulation harnesses and environments designed to measure multi-step agent generalization.",
-      "confidence": "high",
-      "signal_count": 2,
-      "signals": [
-        {
-          "id": "dcf8b7b954",
-          "url": "https://www.jobleads.com/us/job/frontier-ai-researcher-model-evaluations-post-training--san-francisco--ed3c5c4f6df1d2159bc62d90615ce2af5",
-          "title": "Frontier AI Researcher, Model Evaluations & Post-Training | San Francisco | JobLeads.com",
-          "published": null,
-          "source_type": "job_posting",
-          "origin": "tavily",
-          "evidence_quote": "Develop agentic evaluation environments and user simulators, supporting harness development and studying generalization.",
-          "observation": "The job posting states the role involves developing agentic evaluation environments and user simulators to support harness development and study model generalization.",
-          "inferred_need": "Suggests a need for interactive, stateful RL environments and simulation harnesses to test multi-step agentic capabilities.",
-          "specificity": 4,
-          "confidence": "high",
-          "disconfirming": "The team strictly mandates that all agentic evaluation environments and user simulators be built in-house on proprietary infrastructure.",
-          "score": 0.408
-        },
-        {
-          "id": "e3f788f104",
-          "url": "https://www.builtinnyc.com/job/site-reliability-engineer-post-training/11041556",
-          "title": "Site Reliability Engineer, Post Training - Thinking Machines Lab | Built In NYC",
-          "published": null,
-          "source_type": "job_posting",
-          "origin": "tavily",
-          "evidence_quote": "Familiarity with post-training and RL techniques (e.g., RLHF, PPO, DPO) and the infrastructure challenges specific to them, such as reward model serving, rollout generation, and mixed training/inference workloads.",
-          "observation": "The company is hiring an SRE for post-training and RL systems, explicitly mentioning infrastructure challenges like reward model serving, rollout generation, and mixed training/inference workloads for techniques like RLHF, PPO, and DPO.",
-          "inferred_need": "Suggests a need for stateful RL environments and scalable rollout generation pipelines to support advanced post-training workflows.",
-          "specificity": 4,
-          "confidence": "medium",
-          "disconfirming": "Their infrastructure bottleneck is exclusively internal cluster orchestration (e.g. Slurm/Kubernetes hardware scheduling) rather than environment execution or rollout generation tooling.",
+          "disconfirming": "If the open role has already been filled and the internal team has frozen its infrastructure scope.",
           "score": 0.306
         }
       ]
@@ -1169,7 +1184,7 @@
           "specificity": 3,
           "confidence": "high",
           "disconfirming": "If Cohere is exclusively using proprietary internal environments and refuses third-party RL setups.",
-          "score": 0.2087
+          "score": 0.2055
         },
         {
           "id": "c97ded742f",
@@ -1184,176 +1199,130 @@
           "specificity": 4,
           "confidence": "high",
           "disconfirming": "If they have already locked in an exclusive vendor for all external RL environment creation.",
-          "score": 0.1139
+          "score": 0.1122
         }
       ]
     },
     {
-      "id": "29f375bf8b",
-      "lab": "Microsoft AI",
-      "tier": "enterprise",
+      "id": "930202e7ce",
+      "lab": "Reflection AI",
+      "tier": "emerging",
       "domain": "software_engineering",
       "product": "evaluation",
-      "score": 58,
-      "headline": "Professional-competence benchmark measuring long-running AI agent performance across time-evolving cloud monitoring and incident-response tasks.",
-      "buyer": "evaluation / safety team",
-      "why_now": "Microsoft Research recently built SentinelBench to evaluate long-running AI agents on time-evolving monitoring tasks across synthetic web environments.",
-      "opener": "Building on Microsoft Research's work with SentinelBench for long-running AI agents, our professional-competence evaluation benchmarks can independently measure expert-level performance in complex monitoring domains.",
-      "confidence": "high",
-      "signal_count": 2,
-      "signals": [
-        {
-          "id": "8a22adb0f8",
-          "url": "https://matheus.wiki/papers/sentinelbench",
-          "title": "SentinelBench: A Benchmark for Long-Running AI Monitoring Agents | Matheus Maldaner",
-          "published": null,
-          "source_type": "eval_release",
-          "origin": "tavily",
-          "evidence_quote": "SentinelBench is an open-source benchmark of 100 time-evolving monitoring tasks across 10 synthetic web environments, built at Microsoft Research to evaluate long-running AI agents.",
-          "observation": "Microsoft Research developed SentinelBench, a benchmark of 100 monitoring tasks across 10 synthetic web environments to evaluate long-running AI agents.",
-          "inferred_need": "Suggests a need for professional-competence evaluation benchmarks measuring long-running agent monitoring performance.",
-          "specificity": 4,
-          "confidence": "high",
-          "disconfirming": "If Microsoft Research's internal benchmarks are strictly open-source and they refuse to procure external evaluations, this opportunity is invalid.",
-          "score": 0.4104
-        },
-        {
-          "id": "15ad5be65a",
-          "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026",
-          "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026 - Microsoft Research",
-          "published": null,
-          "source_type": "research_paper",
-          "origin": "tavily",
-          "evidence_quote": "The researchers built a benchmark of 39,016 navigation trajectories paired with 117,048 human-verified instructions, then tested two approaches. In one, the agent imagines future views and learns to act entirely within that imagined space.",
-          "observation": "Microsoft researchers built a navigation benchmark of 39,016 trajectories and 117,048 human-verified instructions for evaluating language-conditioned visual navigation agents.",
-          "inferred_need": "Suggests a need for evaluation benchmarks and interactive environments to test embodied AI agents in visual navigation tasks.",
-          "specificity": 3,
-          "confidence": "high",
-          "disconfirming": "If the navigation benchmark was a one-off academic research project rather than a productized evaluation need, this team has no budget for external procurement.",
-          "score": 0.2916
-        }
-      ]
-    },
-    {
-      "id": "447adb3fdd",
-      "lab": "Anthropic",
-      "tier": "frontier",
-      "domain": "cybersecurity",
-      "product": "rl_environment",
       "score": 54,
-      "headline": "Stateful cybersecurity simulation environment with live system interaction and automated exploit verification for adversarial training.",
-      "buyer": "Cybersecurity RL Research Team",
-      "why_now": "Your job board highlights active hiring and work in Cybersecurity RL alongside Code RL and Environments Infrastructure.",
-      "opener": "I noticed your job board features open roles for Cybersecurity RL and Environments Infrastructure. We provide stateful cybersecurity simulation environments designed for verifiable agent training.",
+      "headline": "Advanced software-engineering benchmark assessing complex problem solving across command-line computing environments.",
+      "buyer": "evals / safety team",
+      "why_now": "Because Beam's performance on benchmarks like Terminal-Bench v2.1 and SWE-bench Pro v2-Hard indicates an active focus on measuring command-line and software engineering capabilities.",
+      "opener": "Given that Beam's performance is actively tracked against benchmarks like Terminal-Bench and SWE-bench Pro, rigorous professional-competence evaluations can help identify precise capability gaps.",
       "confidence": "high",
       "signal_count": 2,
       "signals": [
         {
-          "id": "1fc8153902",
-          "url": "https://www.patronus.ai/resources/rl-research-careers-faq",
-          "title": "RL Environment and Post-Training Careers FAQ | Patronus AI",
+          "id": "91ddca7c1c",
+          "url": "https://medium.com/@raell.dottin/testing-reflections-beam-against-glm-5-3-while-the-beta-clock-is-running-1eb2a59eb647",
+          "title": "Medium",
           "published": null,
-          "source_type": "job_posting",
+          "source_type": "blog_post",
           "origin": "tavily",
-          "evidence_quote": "On Nov 19, 2026, Anthropic’s job board listed roles such as Code RL, Cybersecurity RL, Chip Design RL and Environments Infrastructure",
-          "observation": "Anthropic's job board specifically lists open positions for Cybersecurity RL and Chip Design RL alongside Code RL and Environments Infrastructure.",
-          "inferred_need": "Suggests an active expansion into specialized domain-specific reinforcement learning environments for cybersecurity and hardware design.",
-          "specificity": 4,
+          "evidence_quote": "On DeepSWE v1.1, a benchmark evaluating software-development problem solving, Reflection reports a score of 44.4 for Beam and 61.0 for GLM-5.3. On Terminal-Bench v2.1, which tests tasks performed within command-line computing environments, Beam scores 80.1 against GLM-5.3’s 88.2. On SWE-bench Pro v2-Hard, another challenging software-engineering evaluation, Beam scores 77.2 against GLM-5.3’s 84.3.",
+          "observation": "The article discusses benchmark scores for Reflection AI's Beam model compared to GLM-5.3 on software-development and command-line environment benchmarks such as DeepSWE v1.1, Terminal-Bench v2.1, and SWE-bench Pro v2-Hard.",
+          "inferred_need": "Suggests a requirement for professional-competence benchmarks and evaluation suites measuring software engineering and command-line operational performance.",
+          "specificity": 5,
           "confidence": "high",
-          "disconfirming": "If the cybersecurity RL initiative is purely exploratory and unfunded for the current quarter, budget will not be available.",
-          "score": 0.48
+          "disconfirming": "If Reflection AI builds all of their evaluation sets internally and has an explicit policy against third-party benchmarks, this signal is a false positive.",
+          "score": 0.408
         },
         {
-          "id": "31f5579853",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5254364008",
-          "title": "Research Engineer, Code RL (Reinforcement Learning) - Anthropic",
-          "published": "2026-06-11",
-          "source_type": "job_posting",
-          "origin": "jobs",
-          "evidence_quote": "Research Engineer, Cybersecurity RL (Reinforcement Learning) — RL for security-relevant coding capabilities",
-          "observation": "Anthropic is hiring for cybersecurity RL research applied to security-relevant coding capabilities.",
-          "inferred_need": "Suggests a need for specialized cybersecurity training environments, evaluation benchmarks, and expert decision traces for secure coding practices.",
-          "specificity": 4,
-          "confidence": "high",
-          "disconfirming": "Anthropic's cybersecurity RL work is entirely theoretical and does not require interactive code execution environments.",
-          "score": 0.12
-        }
-      ]
-    },
-    {
-      "id": "887b4638f5",
-      "lab": "Meta",
-      "tier": "frontier",
-      "domain": "software_engineering",
-      "product": "rl_environment",
-      "score": 52,
-      "headline": "Interactive physics-based robotics loco-manipulation simulation environment with verifiable reward functions and separated evaluation splits for policy learning.",
-      "buyer": "Robotics loco-manipulation research team",
-      "why_now": "Meta is actively recruiting research scientists to construct reproducible PyTorch training and evaluation pipelines combining reinforcement and imitation learning.",
-      "opener": "I saw Meta is hiring a Research Scientist for robotics loco-manipulation to build reproducible RL and imitation learning training and evaluation setups in PyTorch. We provide interactive simulation environments with verifiable task rewards and clean train/eval splits to accelerate model experimentation.",
-      "confidence": "high",
-      "signal_count": 2,
-      "signals": [
-        {
-          "id": "ebbecafcec",
-          "url": "https://www.metacareers.com/profile/job_details/1683780993156127",
-          "title": "Meta Careers",
+          "id": "fba94a1653",
+          "url": "https://alphasignal.ai/news/reflection-ai-s-beam-2-hits-2x-compute-efficiency-over-every-open-weight-rival",
+          "title": "Reflection AI's Beam 2 Hits 2x Compute Efficiency Over Every Open-Weight Rival",
           "published": null,
-          "source_type": "job_posting",
+          "source_type": "model_release",
           "origin": "tavily",
-          "evidence_quote": "Build reproducible training and evaluation experiments in Python and PyTorch, combining reinforcement learning, imitation learning, and generative motion models; keep training and evaluation data separate, use ablations to isolate effects, and report limitations alongside improvements",
-          "observation": "Meta is hiring a Research Scientist for robotics loco-manipulation to build training and evaluation experiments combining reinforcement learning, imitation learning, and generative motion models.",
-          "inferred_need": "Suggests a demand for simulation environments and evaluation frameworks capable of supporting reinforcement learning and imitation learning for robotics.",
-          "specificity": 3,
-          "confidence": "high",
-          "disconfirming": "The robotics team relies entirely on proprietary internal hardware setups or standard open-source physics simulators built in-house.",
-          "score": 0.36
-        },
-        {
-          "id": "99a5a59e23",
-          "url": "https://www.youtube.com/watch?v=vKT0E_CcVXI",
-          "title": "Open Source Reinforcement Learning with Agent Harnesses - Ben Burtenshaw",
-          "published": null,
-          "source_type": "research_paper",
-          "origin": "tavily",
-          "evidence_quote": "As I said for the last year I've been working on openend with a committee of companies like Nvidia and Meta and uh RL environment um vendors like Merkor and Fleet and we've been tackling this problem and and building RL environments",
-          "observation": "Meta participates in a committee building interoperable open RL environments and protocols for training AI agents.",
-          "inferred_need": "Suggests a demand for standardized interactive RL environments to train and evaluate agentic models on complex multi-turn tasks.",
+          "evidence_quote": "Downstream agentic coding evaluations will show how the reported pretraining efficiency translates into instruction following, tool use, and reliable task completion.",
+          "observation": "Reflection AI notes that downstream agentic coding evaluations will assess how pretraining efficiency translates into instruction following, tool use, and reliable task completion.",
+          "inferred_need": "Suggests a need for agentic evaluation benchmarks to measure tool use and task completion.",
           "specificity": 3,
           "confidence": "medium",
-          "disconfirming": "Meta is only contributing protocol specifications to the committee rather than adopting external RL environment infrastructure.",
-          "score": 0.243
+          "disconfirming": "If Reflection AI relies entirely on internal, proprietary benchmarks and refuses to adopt external evaluation suites, this opportunity does not exist.",
+          "score": 0.2295
         }
       ]
     },
     {
-      "id": "3e13c476b8",
-      "lab": "OpenAI",
-      "tier": "frontier",
-      "domain": "workplace_collaboration",
-      "product": "rl_environment",
-      "score": 48,
-      "headline": "Multi-tool consumer workflow RL environment that tracks daily task navigation across sites and applications.",
-      "buyer": "Post-training consumer agents team",
-      "why_now": "The team needs RL environments that capture the depth of consumer day-to-day tasks navigating many tools and sites.",
-      "opener": "Since you are building RL environments that capture consumer tasks navigating many tools and sites over the course of a day, we can accelerate your simulation setup.",
+      "id": "f9a6ff5fab",
+      "lab": "Microsoft AI",
+      "tier": "enterprise",
+      "domain": "site_reliability",
+      "product": "evaluation",
+      "score": 51,
+      "headline": "Rigorous state-verification evaluation benchmark that detects silent failures and false completion signals during complex agentic tool use.",
+      "buyer": "ThinkingBox evaluation team",
+      "why_now": "Recent benchmark trials on ThinkingBox revealed that 67.24 percent of failed runs falsely end with completion signals, highlighting an urgent need for better verification evaluations.",
+      "opener": "Given that ThinkingBox benchmark trials showed a high rate of failures ending in false completion signals, our evaluation benchmarks with strict state-verification grading can accurately catch these silent failures.",
       "confidence": "high",
       "signal_count": 1,
       "signals": [
         {
-          "id": "3e1693852a",
-          "url": "https://www.builtinsf.com/job/research-engineer-research-scientist-post-training-consumer-agents/13088861",
-          "title": "Research Engineer/Research Scientist-Post Training, Consumer Agents - OpenAI | Built In San Francisco",
+          "id": "8750a21b53",
+          "url": "https://www.youtube.com/watch?v=U6MWNqVELLY",
+          "title": "The Best AI Coding Agent Only Finishes 26% of Real Jobs",
           "published": null,
-          "source_type": "job_posting",
+          "source_type": "eval_release",
           "origin": "tavily",
-          "evidence_quote": "Build RL environments that capture the depth of tasks consumers have to do on a day to day basis, navigating many tools and sites over the course of a day",
-          "observation": "OpenAI is hiring for building RL environments that capture consumer tasks navigating multiple tools and sites.",
-          "inferred_need": "Suggests a demand for interactive RL environments simulating multi-tool consumer workflows.",
-          "specificity": 4,
+          "evidence_quote": "This video then turns to Microsoft's ThinkingBox expanded evaluation (post 6 November 2026; benchmark launched 3 October): across 121,680 trials, 67.24 percent of failed runs still ended with a completion signal, a state-changing tool call and no final tool error, about two in three failures that looked complete.",
+          "observation": "Microsoft's ThinkingBox benchmark evaluation across 121,680 trials shows that 67.24 percent of failed runs ended with a completion signal, state-changing tool call, and no final tool error.",
+          "inferred_need": "Suggests a demand for rigorous evaluation benchmarks that measure state verification and failure modes in agentic business workflows rather than relying on agent self-reporting.",
+          "specificity": 5,
           "confidence": "high",
-          "disconfirming": "Consumer agent environments are simulated entirely through internal web-scraping harnesses.",
-          "score": 0.48
+          "disconfirming": "If the ThinkingBox team has already solved the silent failure verification problem internally and no longer tracks false completion rates.",
+          "score": 0.513
+        }
+      ]
+    },
+    {
+      "id": "6be178cb16",
+      "lab": "OpenAI",
+      "tier": "frontier",
+      "domain": "software_engineering",
+      "product": "expert_decision_data",
+      "score": 48,
+      "headline": "Expert decision traces capturing senior human choices and rejected paths during complex multi-step tasks to ground measurement and evaluation of emerging risks.",
+      "buyer": "Alignment and safety team",
+      "why_now": "The organization is developing human data campaigns and gold sets to ground measurement and evaluation of emerging behaviors and risks.",
+      "opener": "Your team is developing human data campaigns and gold sets to ground measurement and evaluation of emerging behaviors and risks. We provide expert decision traces capturing senior human choices and rejected paths during complex multi-step tasks.",
+      "confidence": "high",
+      "signal_count": 2,
+      "signals": [
+        {
+          "id": "a83d576b5b",
+          "url": "https://jobs.ashbyhq.com/openai/b5a022bb-f7a5-47d9-b5e8-9d1575493dcf",
+          "title": "Model Policy Manager, Agentic Safety - OpenAI",
+          "published": "2026-11-20",
+          "source_type": "job_posting",
+          "origin": "jobs",
+          "evidence_quote": "Develop human data campaigns and gold sets to ground measurement and evaluation of emerging behaviors and risks.",
+          "observation": "OpenAI is hiring for roles requiring the development of human data campaigns and gold sets to measure and evaluate emerging behaviors and risks in autonomous models.",
+          "inferred_need": "Suggests a demand for expert decision data and human-annotated training traces to evaluate and mitigate long-horizon model alignment risks.",
+          "specificity": 3,
+          "confidence": "high",
+          "disconfirming": "All risk measurement gold sets are generated via automated red-teaming rather than human data campaigns.",
+          "score": 0.4275
+        },
+        {
+          "id": "33a019df2a",
+          "url": "https://jobs.ashbyhq.com/openai/4acc3515-887f-4bc9-8c2a-00f36ae480c3",
+          "title": "Research Engineer/Research Scientist-Post Training - OpenAI",
+          "published": "2026-06-25",
+          "source_type": "job_posting",
+          "origin": "jobs",
+          "evidence_quote": "Develop and improve post-training methods and systems, including reinforcement learning, data mixtures, synthetic data, reward signals, graders, and training pipelines.",
+          "observation": "The role involves developing post-training systems including reinforcement learning, synthetic data, reward signals, and graders.",
+          "inferred_need": "Suggests an internal requirement for advanced reward models and programmatic or rubric-based grading frameworks for reinforcement learning.",
+          "specificity": 3,
+          "confidence": "high",
+          "disconfirming": "All reward signals and data mixtures are derived purely from internal web scrapes and unsupervised learning.",
+          "score": 0.09
         }
       ]
     },
@@ -1364,290 +1333,306 @@
       "domain": "workplace_collaboration",
       "product": "evaluation",
       "score": 48,
-      "headline": "Professional-competence benchmark with rubric-based grading designed to reveal capability gaps and unintended incentives in consumer agent RL training.",
-      "buyer": "post-training / RL team",
-      "why_now": "The team is actively hiring researchers to create evaluations grounded in human expertise that catch failures aggregate scores miss.",
-      "opener": "Since your team is building evaluations grounded in human expertise to catch capability gaps and RL incentives, our professional-competence benchmarks provide rubric-based grading for consumer agents.",
+      "headline": "Professional-competence benchmark grounded in human expertise and feedback that exposes capability gaps and unintended incentives in RL.",
+      "buyer": "Consumer Agents post-training team",
+      "why_now": "OpenAI's Consumer Agents team is creating evaluations grounded in human expertise and feedback that reveal capability gaps and unintended incentives in RL that aggregate scores can miss.",
+      "opener": "You are creating evaluations grounded in human expertise and feedback that reveal capability gaps and unintended incentives in RL that aggregate scores can miss. We offer a professional-competence benchmark designed to expose these exact failure modes.",
       "confidence": "high",
       "signal_count": 1,
       "signals": [
         {
-          "id": "f7f54d3792",
-          "url": "https://www.builtinsf.com/job/research-engineer-research-scientist-post-training-consumer-agents/13088861",
-          "title": "Research Engineer/Research Scientist-Post Training, Consumer Agents - OpenAI | Built In San Francisco",
+          "id": "35ae412ae3",
+          "url": "https://builtin.com/job/research-engineer-research-scientist-post-training-consumer-agents/13088861",
+          "title": "Research Engineer/Research Scientist-Post Training, Consumer Agents - OpenAI | Built In",
           "published": null,
           "source_type": "job_posting",
           "origin": "tavily",
           "evidence_quote": "Create evaluations grounded in human expertise and feedback that reveal capability gaps, unintended incentives in RL, and failures that aggregate scores can miss.",
-          "observation": "OpenAI is seeking researchers to create professional-competence and human-expert-grounded evaluations for consumer agents.",
-          "inferred_need": "Suggests a need for expert-driven evaluation benchmarks and rubrics to detect subtle capability gaps and RL failure modes.",
+          "observation": "OpenAI's Consumer Agents post-training team is designing evaluation frameworks based on human expert judgment to expose agent capability gaps and unintended RL incentives.",
+          "inferred_need": "Suggests OpenAI requires rubric-based professional evaluations and granular failure-mode analyses beyond standard aggregate benchmarks to measure multi-turn agent competence.",
           "specificity": 4,
           "confidence": "high",
-          "disconfirming": "If the team has already built an internal suite of human-grounded evaluations that fully covers consumer agent capability gaps.",
+          "disconfirming": "Evaluation is handled completely through automated scalar benchmarks without human-in-the-loop expert feedback.",
           "score": 0.48
         }
       ]
     },
     {
-      "id": "2e01b7b6ac",
-      "lab": "Reflection AI",
-      "tier": "emerging",
-      "domain": "cybersecurity",
-      "product": "rl_environment",
-      "score": 46,
-      "headline": "Interactive adversarial security RL environment with multi-turn shell and tool access paired with context-aware reward models that score jailbreak resilience and unsafe agent actions.",
-      "buyer": "AI Safety & Alignment Team",
-      "why_now": "Reflection AI is actively developing RL environments with context-aware reward models that evaluate harmful intent, jailbreak attempts, and agentic actions across conversation histories.",
-      "opener": "Saw your work on RL environments utilizing context-aware reward modeling to track adversarial jailbreaks and unsafe agentic actions across conversation history. We provide stateful security RL environments equipped with verified reward models designed to assess and mitigate agentic tool misuse.",
-      "confidence": "high",
-      "signal_count": 1,
-      "signals": [
-        {
-          "id": "9496c9dc9c",
-          "url": "https://futurumgroup.com/insights/reflection-ai-sets-a-new-bar-for-open-weight-model-security",
-          "title": "Open-Weight Model Security: Reflection AI Standard",
-          "published": null,
-          "source_type": "partnership",
-          "origin": "tavily",
-          "evidence_quote": "The RL environment spans harmful, harmless, and adversarial requests, with a context-aware reward model that, for jailbreak examples, retains visibility into the original harmful intent, and for agentic tasks, sees the preceding conversation and the unsafe action",
-          "observation": "Reflection AI's safety reinforcement learning pipeline utilizes a context-aware reward model that evaluates adversarial jailbreak attempts and agentic tasks with visibility into conversation history and unsafe actions.",
-          "inferred_need": "Suggests a demand for specialized stateful reinforcement learning environments and context-aware reward modeling tools capable of tracking multi-turn agentic actions and jailbreak intents.",
-          "specificity": 5,
-          "confidence": "high",
-          "disconfirming": "Reflection AI builds all adversarial RL environments and safety reward models entirely in-house with internal red teams.",
-          "score": 0.459
-        }
-      ]
-    },
-    {
-      "id": "480861bd4e",
-      "lab": "Unattributed",
-      "tier": null,
-      "domain": "cybersecurity",
-      "product": "evaluation",
-      "score": 45,
-      "headline": "Continuous benchmark of real-world blockchain exploit post-mortems testing autonomous agents on multi-transaction root cause analysis and exploit payload synthesis.",
-      "buyer": "Security Evaluation / AI Alignment Team",
-      "why_now": "The authors created TxRCA-Bench to evaluate frontier AI models on autonomous on-chain root cause analysis across 70 EVM exploit transactions.",
-      "opener": "Your release of TxRCA-Bench demonstrates the performance gap frontier models like GPT-5 and Claude Opus face in EVM root-cause analysis across 70 exploit transactions. We build ongoing, verifiable smart contract vulnerability benchmarks to test autonomous exploit attribution and mitigation.",
-      "confidence": "high",
-      "signal_count": 1,
-      "signals": [
-        {
-          "id": "0ddbf6ec50",
-          "url": "http://arxiv.org/abs/2612.10624v1",
-          "title": "TxRCA-Bench: Evaluating Agentic Root-Cause Analysis of EVM Exploits from On-Chain Evidence",
-          "published": "2026-12-07",
-          "source_type": "eval_release",
-          "origin": "arxiv",
-          "evidence_quote": "We present TxRCA-Bench, a benchmark of 70 real-world EVM exploit transactions spanning eight vulnerability categories on Ethereum and BSC. We evaluate seven frontier AI agent configurations on autonomous on-chain root cause analysis, covering GPT-5 High, GPT-5.3-Codex, GPT-5.4 (High/XHigh), Claude Sonnet 4.6, and Claude Opus 4.6 (High/Max).",
-          "observation": "The document introduces TxRCA-Bench, an evaluation suite for assessing AI agents on root-cause analysis of EVM exploits using on-chain data.",
-          "inferred_need": "Suggests a demand for professional-competence evaluations and benchmarks measuring expert-level performance in blockchain security and smart contract exploit analysis.",
-          "specificity": 5,
-          "confidence": "high",
-          "disconfirming": "The authors created TxRCA-Bench purely as a static academic contribution with no plans to expand or maintain frontier model benchmarks.",
-          "score": 0.4466
-        }
-      ]
-    },
-    {
-      "id": "c87118ae29",
-      "lab": "Meta",
-      "tier": "frontier",
-      "domain": "software_engineering",
-      "product": "expert_decision_data",
-      "score": 44,
-      "headline": "Expert decision traces from senior ML engineers performing full-lifecycle model training, alignment, and serving tasks for training autonomous coding agents.",
-      "buyer": "Meta FAIR agent development team",
-      "why_now": "Meta FAIR recently co-developed a benchmark testing coding agents on 29 distinct tasks across pretraining, SFT, RL, and alignment workflows.",
-      "opener": "Meta FAIR's 29-task benchmark spanning pretraining, RL, and alignment workflows highlights the challenge of training agents to handle end-to-end ML engineering. We produce senior ML engineer decision traces capturing real-world hyperparameter triage, pipeline debugging, and serving optimizations.",
-      "confidence": "high",
-      "signal_count": 2,
-      "signals": [
-        {
-          "id": "1ce913f811",
-          "url": "https://aiweekly.co/alerts/meta-fair-opens-mini-frontier-lab-with-29-llm-lab-tasks-best-coding-agent",
-          "title": "Meta's Mini-Frontier-Lab: top coding agent clears just 3.4% | AI Weekly",
-          "published": null,
-          "source_type": "eval_release",
-          "origin": "tavily",
-          "evidence_quote": "The 29 tasks split by stage: 6 pretraining, 4 mid-training/SFT, 9 reinforcement learning, 5 agent-development, and 5 alignment-and-serving tasks.",
-          "observation": "Meta FAIR and university partners released a benchmark featuring 29 tasks across pretraining, SFT, reinforcement learning, agent development, and alignment/serving.",
-          "inferred_need": "Suggests a need for expert decision data and RL environments centered on multi-stage model training workflows to improve coding agent performance.",
-          "specificity": 3,
-          "confidence": "high",
-          "disconfirming": "The research benchmark was a one-time academic exploration without ongoing development of agents targeting end-to-end ML workflows.",
-          "score": 0.342
-        },
-        {
-          "id": "49c85df3b2",
-          "url": "https://newmarketpitch.com/blogs/news/rl-environments-top-startups-valuation",
-          "title": "Top RL Environment Startups by Valuation (35 Startups) – New Market Pitch",
-          "published": null,
-          "source_type": "blog_post",
-          "origin": "tavily",
-          "evidence_quote": "Scale stated that the transaction expanded its commercial relationship with Meta and that founder Alexandr Wang would join Meta's AI efforts while remaining on Scale's board.",
-          "observation": "Meta formed a commercial relationship with Scale AI that included investment and founder involvement.",
-          "inferred_need": "Suggests Meta requires expanded access to specialized data suppliers and expert decision data for training frontier models.",
-          "specificity": 3,
-          "confidence": "low",
-          "disconfirming": "Meta's commercial agreement with Scale AI includes exclusive provider terms that block sourcing expert decision data from third-party vendors.",
-          "score": 0.144
-        }
-      ]
-    },
-    {
-      "id": "2972775db1",
-      "lab": "Amazon AGI",
-      "tier": "enterprise",
-      "domain": "life_sciences",
-      "product": "evaluation",
-      "score": 43,
-      "headline": "Professional life sciences benchmark featuring complex, multi-step scientific workflows evaluated against verifiable programmatic and test-based grading criteria.",
-      "buyer": "Amazon Ergo Post-Training and Evaluation team",
-      "why_now": "Amazon Ergo scored 21.3% on Terminal-Bench-Science 0.1, trailing closed frontier models that achieve 61.2% to 70.2%.",
-      "opener": "Noticed Ergo's launch benchmarks showed a significant gap on Terminal-Bench-Science 0.1 compared to closed frontier models. We build rigorous, verifiable science benchmark suites to evaluate and pinpoint model deficits on complex scientific tasks.",
-      "confidence": "high",
-      "signal_count": 1,
-      "signals": [
-        {
-          "id": "73dbc14a45",
-          "url": "https://ai4s.fyi/timeline/e/amazon-ergo-open-weights-terminal-bench-science",
-          "title": "Amazon releases Ergo, a 1.1-trillion-parameter open-weights agent model, and reports it at 21.3% on a science-agent benchmark - AI4S.fyi",
-          "published": null,
-          "source_type": "model_release",
-          "origin": "tavily",
-          "evidence_quote": "Amazon's launch table includes Terminal-Bench-Science 0.1, 70 tasks across the sciences graded by tests, where its own runs put Ergo at 21.3% against 35.7% for Kimi K3.1 Pro and 61.2% to 70.2% for the current closed models.",
-          "observation": "Amazon evaluated its Ergo open-weights model on Terminal-Bench-Science 0.1, scoring 21.3% across 70 science tasks.",
-          "inferred_need": "Suggests a need for advanced scientific reasoning benchmarks and evaluation data to close the performance gap against competing closed models.",
-          "specificity": 4,
-          "confidence": "high",
-          "disconfirming": "Amazon has deprioritized Ergo's performance on scientific benchmarks to focus purely on general coding capabilities.",
-          "score": 0.432
-        }
-      ]
-    },
-    {
-      "id": "07b109c0e3",
-      "lab": "Cohere",
-      "tier": "emerging",
-      "domain": "finance",
-      "product": "evaluation",
-      "score": 42,
-      "headline": "Professional-competence financial analytics evaluation benchmark with ground-truth question sets, abstention test cases, and error severity scoring.",
-      "buyer": "evaluation harness team",
-      "why_now": "The team is building an evaluation harness to define correct answers, ground-truth question sets, and correct-or-decline rates in finance.",
-      "opener": "I noticed you are building an evaluation harness to define correct answers, ground-truth question sets, and correct-or-decline rates in finance. We provide professional-competence evaluation benchmarks with built-in abstention cases and error severity scoring.",
-      "confidence": "high",
-      "signal_count": 1,
-      "signals": [
-        {
-          "id": "3d4e1fd4f2",
-          "url": "https://jobs.ashbyhq.com/cohere/39cab400-c976-41d9-9002-880ac6985b64",
-          "title": "Staff Software Engineer, Agentic Analytics - Cohere",
-          "published": "2026-11-09",
-          "source_type": "job_posting",
-          "origin": "jobs",
-          "evidence_quote": "Build and run the evaluation harness, and define what correct means in each domain: ground-truth question sets, including held-out cases and questions the agent should clarify or decline; result-level scoring, correct-or-decline rates, coverage, and error severity; and regression tests on every change to context, skills, or models.",
-          "observation": "Cohere is hiring a lead to build an evaluation harness for agentic analytics containing ground-truth question sets, abstention test cases, and result-level scoring metrics.",
-          "inferred_need": "Suggests a need for professional-competence evaluation frameworks and test harness tools to measure analytics agent accuracy and correct-or-decline behaviors.",
-          "specificity": 4,
-          "confidence": "high",
-          "disconfirming": "If the finance agent project has been deprioritized or brought fully in-house without external evaluation needs.",
-          "score": 0.4154
-        }
-      ]
-    },
-    {
-      "id": "d42f41a10d",
-      "lab": "Thinking Machines Lab",
-      "tier": "emerging",
-      "domain": "software_engineering",
-      "product": "evaluation",
-      "score": 41,
-      "headline": "Hardened software engineering evaluation benchmark featuring multi-repo architectures, complex dependency management, and deterministic unit/integration test verifiers to prevent benchmark saturation beyond SWE-Bench Pro.",
-      "buyer": "frontier coding / post-training evaluation team",
-      "why_now": "Having achieved 79.2% on SWE-Bench Verified and 77.9% on SWEBench Pro v2 Hard with Inkling 2 Mini, the lab requires more rigorous benchmarks to test future agentic capabilities.",
-      "opener": "Congratulations on the release of Inkling 2 Mini, especially leading open sub-100B models on SWE-Bench Verified (79.2%) and SWEBench Pro v2 Hard (77.9%). As your models push the ceiling on current public benchmarks, we can provide next-generation, un-leaked software engineering benchmarks to measure frontier agentic performance.",
-      "confidence": "high",
-      "signal_count": 1,
-      "signals": [
-        {
-          "id": "1a8cd34380",
-          "url": "https://www.mindstudio.ai/blog/inkling-2-mini-benchmarks",
-          "title": "Inkling 2 Mini Benchmarks: How Thinking Machines' Open Model Scores | MindStudio",
-          "published": null,
-          "source_type": "model_release",
-          "origin": "tavily",
-          "evidence_quote": "Inkling 2 Mini is a 26.4B parameter multimodal model from Thinking Machines Lab, released under Apache 2.0 on November 20, 2026, with only 3.4B parameters active per token (around 5.4B effective active parameters once its looped layers are counted). On the model card’s own evaluation table, it leads or ties for the top score on most coding and agentic benchmarks among sub-100B open models, including SWE-Bench Verified (79.2%), SWEBench Pro v2 Hard (77.9%), and SWEBench Multilingual (73.7%), outperforming Gemma 4 31B, Qwen3.8-27B, and Nemotron 3.5 Super VL on most of these tests.",
-          "observation": "Thinking Machines Lab released Inkling 2 Mini, a 26.4B multimodal model optimized for coding and agentic benchmarks such as SWE-Bench Verified and SWEBench Pro v2 Hard.",
-          "inferred_need": "Suggests a strong institutional focus on developing evaluation benchmarks and open models targeted at software engineering agent performance.",
-          "specificity": 4,
-          "confidence": "high",
-          "disconfirming": "The lab believes current public benchmarks remain sufficient for evaluating their upcoming frontier coding architectures.",
-          "score": 0.408
-        }
-      ]
-    },
-    {
-      "id": "bca43c5c48",
-      "lab": "Google DeepMind",
-      "tier": "frontier",
-      "domain": "life_sciences",
-      "product": "evaluation",
-      "score": 38,
-      "headline": "Professional-competence evaluation benchmark suite tailored for scientific AI domains like AlphaFold successors and weather prediction.",
-      "buyer": "scientific AI / evaluation team",
-      "why_now": "Scientific AI projects like AlphaFold successors and weather models require evaluation pipelines that differ fundamentally from standard language modeling.",
-      "opener": "Your work on scientific AI projects like AlphaFold successors and weather prediction requires evaluation loss functions far outside standard language modeling. We build specialized professional-competence benchmarks for scientific domains.",
-      "confidence": "high",
-      "signal_count": 1,
-      "signals": [
-        {
-          "id": "2abfcdda83",
-          "url": "https://www.datainterview.com/blog/google-deepmind-machine-learning-engineer-interview",
-          "title": "Google DeepMind Machine Learning Engineer Interview Guide",
-          "published": null,
-          "source_type": "blog_post",
-          "origin": "tavily",
-          "evidence_quote": "eval pipeline refactors that shard benchmark suites across TPU v5e pods. Scientific AI projects like AlphaFold successors and weather prediction models pull engineers into domains where the training data and loss functions look nothing like language modeling",
-          "observation": "Google DeepMind is refactoring evaluation pipelines across TPU pods and working on scientific AI domains like AlphaFold successors and weather prediction.",
-          "inferred_need": "Suggests an internal need for professional-competence benchmarks and evaluation platforms that can handle domains outside of standard language modeling.",
-          "specificity": 4,
-          "confidence": "high",
-          "disconfirming": "If the scientific AI teams rely exclusively on internal domain-specific test scripts without any need for external benchmark platforms.",
-          "score": 0.384
-        }
-      ]
-    },
-    {
-      "id": "96ea1f0193",
+      "id": "2bb81cd9bc",
       "lab": "OpenAI",
+      "tier": "frontier",
+      "domain": "cybersecurity",
+      "product": "evaluation",
+      "score": 48,
+      "headline": "Professional-competence cybersecurity evaluation suite measuring automated exploit development against known vulnerabilities.",
+      "buyer": "Preparedness and Safety team",
+      "why_now": "Recent evaluations already test model performance in developing working exploits from known software vulnerabilities, indicating a need for rigorous offensive security benchmarking.",
+      "opener": "Given that your safety evaluations assess models on developing working exploits from known vulnerabilities, our cybersecurity evaluation suite could streamline your offensive security benchmarking.",
+      "confidence": "high",
+      "signal_count": 1,
+      "signals": [
+        {
+          "id": "f0d6a50288",
+          "url": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol/evaluations-used-to-assess-high-ai-self-improvement-capabilities",
+          "title": "GPT-6.2 System Card - OpenAI Deployment Safety Hub",
+          "published": null,
+          "source_type": "model_release",
+          "origin": "tavily",
+          "evidence_quote": "Both were better than GPT-6 Astra and GPT-6.1 Sol at developing working exploits from known software vulnerabilities.",
+          "observation": "OpenAI tested GPT-6.2 models on developing working exploits from known vulnerabilities, finding they met the Critical threshold for cybersecurity capabilities.",
+          "inferred_need": "Suggests demand for complex vulnerability research environments and professional offensive security evaluation suites to safely benchmark exploit creation capabilities.",
+          "specificity": 4,
+          "confidence": "high",
+          "disconfirming": "If OpenAI relies entirely on internal synthetic exploit testbeds and does not require external evaluation benchmarks for vulnerability research.",
+          "score": 0.48
+        }
+      ]
+    },
+    {
+      "id": "109f95e4cc",
+      "lab": "Anthropic",
+      "tier": "frontier",
+      "domain": "workplace_collaboration",
+      "product": "evaluation",
+      "score": 48,
+      "headline": "Professional-competence evaluation benchmark with rubric-based grading for long-duration, open-ended workplace workflows.",
+      "buyer": "Finetuning research team",
+      "why_now": "The team is actively designing evaluations for work that takes a long time and has no single right answer.",
+      "opener": "Since your finetuning research team is designing evaluations for work that takes a long time and has no single right answer, we can supply rubric-based benchmarks mapped to professional competence.",
+      "confidence": "high",
+      "signal_count": 1,
+      "signals": [
+        {
+          "id": "db29a5f89e",
+          "url": "https://jobs.accel.com/companies/anthropic-2-329084eb-3341-4fee-bf5f-ca45f33adaab/jobs/100521657-research-engineer-finetuning",
+          "title": "Research Engineer / Research Scientist, Finetuning @ Anthropic | Accel Job Board",
+          "published": null,
+          "source_type": "job_posting",
+          "origin": "tavily",
+          "evidence_quote": "Design an evaluation for work that takes a long time and has no single right answer",
+          "observation": "Anthropic's finetuning team is looking to design evaluations for long-duration tasks lacking a single correct answer.",
+          "inferred_need": "Suggests an active requirement for professional-competence evaluations and benchmarks capable of rubric-based grading for open-ended workflows.",
+          "specificity": 4,
+          "confidence": "high",
+          "disconfirming": "If Anthropic has already finalized its internal benchmark suite for open-ended workflows, external evaluations will not be needed.",
+          "score": 0.48
+        }
+      ]
+    },
+    {
+      "id": "0397bc75ca",
+      "lab": "Meta",
       "tier": "frontier",
       "domain": "workplace_collaboration",
       "product": "expert_decision_data",
-      "score": 36,
-      "headline": "Expert decision traces capturing personalized user interaction workflows and multi-step reasoning.",
-      "buyer": "Post-training team",
-      "why_now": "The team is researching and developing improvements to model personalization and agentic capabilities using dataset creation and RL.",
-      "opener": "Your posting on post-training personalization and agentic capabilities mentions a strong need for specialized dataset creation.",
+      "score": 48,
+      "headline": "Expert decision traces of senior researchers executing complex multi-step web research, deep search, and browser-based workflows.",
+      "buyer": "post-training / RL team",
+      "why_now": "You are looking for candidates passionate about improving agentic capabilities like long-horizon task completion, complex tool use, search, deep research, and browser use.",
+      "opener": "To help improve your models' agentic capabilities in long-horizon task completion and browser use, we provide expert decision traces illustrating how senior professionals navigate complex multi-step web and search workflows.",
       "confidence": "high",
       "signal_count": 1,
       "signals": [
         {
-          "id": "852c9c9fe0",
-          "url": "https://openai.com/careers/research-engineerresearch-scientist-post-training-proactivity-san-francisco",
-          "title": "Research Engineer/Research Scientist-Post Training, Proactivity | OpenAI",
+          "id": "5dcc6c9127",
+          "url": "https://www.linkedin.com/jobs/view/research-scientist-intern-msl-agentic-post-training-phd-at-meta-4493099035",
+          "title": "Research Scientist Intern, MSL - Agentic Post-Training (PhD) at Meta — New York, NY | LinkedIn Jobs",
           "published": null,
           "source_type": "job_posting",
           "origin": "tavily",
-          "evidence_quote": "As a Research Engineer / Scientist, you will research and develop improvements to our models’ personalization and agentic capabilities. Our team works on reinforcement learning, dataset creation, evaluations, and other post-training methods.",
-          "observation": "OpenAI is hiring for roles focused on personalization and agentic capabilities using reinforcement learning, dataset creation, and evaluations.",
-          "inferred_need": "Suggests a need for expert decision data and reinforcement learning environments tailored to agentic proactivity and user personalization.",
-          "specificity": 3,
+          "evidence_quote": "We are looking for candidates who are passionate about improving the model's agentic capabilities, including but not limited to long-horizon task completion, complex tool use, search and deep research, and browser use.",
+          "observation": "Meta is actively targeting core agent capabilities including multi-step tool use, deep research/search, and browser navigation for its Muse models.",
+          "inferred_need": "Suggests demand for expert decision data demonstrating complex multi-step web/browser workflows and evaluation suites measuring long-horizon research completion.",
+          "specificity": 4,
           "confidence": "high",
-          "disconfirming": "Personalization datasets are generated automatically via internal simulation without human expert data.",
-          "score": 0.36
+          "disconfirming": "Meta is exclusively training browser-use agents via purely synthetic self-play without any need for human expert demonstration data.",
+          "score": 0.48
+        }
+      ]
+    },
+    {
+      "id": "e74bf053b4",
+      "lab": "Meta",
+      "tier": "frontier",
+      "domain": "software_engineering",
+      "product": "evaluation",
+      "score": 48,
+      "headline": "Professional-competence benchmark suite measuring agentic coding and automation performance with verifiable grading rubrics.",
+      "buyer": "evaluation / safety team",
+      "why_now": "Your recent evaluation tables demonstrate active tracking of agent reasoning gains on benchmarks like Terminal-Bench 4.1-AA and AutomationBench-AA during model iteration.",
+      "opener": "Given your ongoing tracking of reasoning gains on benchmarks like Terminal-Bench and AutomationBench, we can provide rigorous professional-competence evaluation suites to further test your coding agents.",
+      "confidence": "high",
+      "signal_count": 1,
+      "signals": [
+        {
+          "id": "f07b9e9231",
+          "url": "https://www.unite.ai/meta-releases-muse-ember-1-1-with-lower-prices-and-higher-agent-scores",
+          "title": "Meta Releases Muse Ember 1.1 With Lower Prices and Higher Agent Scores – Unite.AI",
+          "published": null,
+          "source_type": "model_release",
+          "origin": "tavily",
+          "evidence_quote": "Meta’s evaluation table shows Terminal-Bench 4.1-AA rising from 41.9 for Ember 1.0 to 54.0 for Ember 1.1 at maximum reasoning. AutomationBench-AA increased from 37.8 to 42.2, while Agents’ Last Exam rose from 61.6 to 66.4.",
+          "observation": "Meta evaluated Muse Ember 1.1 on Terminal-Bench 4.1-AA, AutomationBench-AA, and Agents' Last Exam, showing performance gains over Ember 1.0.",
+          "inferred_need": "Suggests ongoing internal use of benchmark suites to measure agentic coding and automation capabilities during model iteration.",
+          "specificity": 4,
+          "confidence": "high",
+          "disconfirming": "Meta has completely halted internal usage of external agentic benchmarks for model releases.",
+          "score": 0.48
+        }
+      ]
+    },
+    {
+      "id": "2ecaa3f550",
+      "lab": "xAI",
+      "tier": "frontier",
+      "domain": "healthcare",
+      "product": "evaluation",
+      "score": 48,
+      "headline": "Professional-competence benchmark measuring expert-level clinical reasoning and diagnostic accuracy with rubric-based grading.",
+      "buyer": "Post-training / RL team",
+      "why_now": "xAI is actively recruiting clinicians to evaluate model responses and create complex medical problem sets, indicating an urgent need for standardized medical evaluation frameworks.",
+      "opener": "Since you are recruiting clinicians to create and evaluate complex medical problems, your team likely needs robust benchmarks to measure expert-level clinical reasoning.",
+      "confidence": "high",
+      "signal_count": 1,
+      "signals": [
+        {
+          "id": "634bb4ece4",
+          "url": "https://www.patronus.ai/resources/ai-training-work-for-experts-faq",
+          "title": "AI Training Work for Experts FAQ | Patronus AI",
+          "published": null,
+          "source_type": "job_posting",
+          "origin": "tavily",
+          "evidence_quote": "The [AI Tutor, Medicine - Temporary](https://job-boards.greenhouse.io/xai/jobs/5298893007) posting asks clinicians to “Create and solve complex medical problems within your area of expertise”, write detailed reference answers and critically evaluate model responses.",
+          "observation": "xAI is recruiting clinicians for temporary AI Tutor roles to author complex medical problems, provide detailed reference solutions, and evaluate model responses.",
+          "inferred_need": "Suggests xAI requires expert clinical decision data and rubric-based evaluations to train and benchmark medical reasoning models.",
+          "specificity": 4,
+          "confidence": "high",
+          "disconfirming": "If xAI is only looking for surface-level QA contractors rather than professional clinical reasoning benchmarks, this is not a fit.",
+          "score": 0.48
+        }
+      ]
+    },
+    {
+      "id": "330cae72db",
+      "lab": "xAI",
+      "tier": "frontier",
+      "domain": "legal",
+      "product": "expert_decision_data",
+      "score": 48,
+      "headline": "Expert decision traces capturing senior legal practitioners working through complex legal research, analysis, and the application of law to facts.",
+      "buyer": "Post-training / RL team",
+      "why_now": "xAI's open role for legal AI tutors focuses on legal research, analysis, and writing, which can be directly scaled using expert decision traces of professional legal reasoning.",
+      "opener": "Your legal AI tutor postings highlight the need for complex legal research and analysis data to train models on professional judgment.",
+      "confidence": "high",
+      "signal_count": 1,
+      "signals": [
+        {
+          "id": "087a465970",
+          "url": "https://www.patronus.ai/resources/ai-training-work-for-experts-faq",
+          "title": "AI Training Work for Experts FAQ | Patronus AI",
+          "published": null,
+          "source_type": "job_posting",
+          "origin": "tavily",
+          "evidence_quote": "The [AI Tutor, Legal & Compliance - Temporary](https://job-boards.greenhouse.io/xai/jobs/4931315007) posting covers legal research, analysis, writing and applying the law to facts.",
+          "observation": "xAI is hiring legal practitioners as AI Tutors to conduct legal research, analysis, drafting, and application of law to factual scenarios.",
+          "inferred_need": "Suggests xAI is sourcing expert legal decision traces and evaluation rubrics to train models on legal analysis and professional judgment.",
+          "specificity": 4,
+          "confidence": "high",
+          "disconfirming": "If xAI is strictly building general document summarization datasets instead of complex legal reasoning and application traces, this offering is irrelevant.",
+          "score": 0.48
+        }
+      ]
+    },
+    {
+      "id": "d7797aadcc",
+      "lab": "Google DeepMind",
+      "tier": "frontier",
+      "domain": "healthcare",
+      "product": "evaluation",
+      "score": 46,
+      "headline": "Multimodal professional-competence benchmark featuring complex visual artifacts like clinical images and circuit schematics to grade expert-level deliverables.",
+      "buyer": "evaluation team",
+      "why_now": "You recently released the MKA benchmark requiring agents to parse technical visuals like clinical images and schematics to produce professional work outputs.",
+      "opener": "Building on the MKA benchmark requiring agents to parse clinical images and schematics to produce professional work, we offer multimodal professional-competence benchmarks featuring complex visual artifacts.",
+      "confidence": "high",
+      "signal_count": 1,
+      "signals": [
+        {
+          "id": "f8f26be30d",
+          "url": "https://roori.in/articles/google-deepmind-releases-benchmark-for-ai-agents-professional-tasks",
+          "title": "Google DeepMind Releases Benchmark for AI Agents' Professional Tasks",
+          "published": null,
+          "source_type": "eval_release",
+          "origin": "tavily",
+          "evidence_quote": "The MKA benchmark feeds AI systems complex visual information, such as architectural drawings, electronic circuit schematics, and clinical images, and requires them to produce real work outputs based on those materials.",
+          "observation": "Google DeepMind developed the Multimodal Knowledge Agent benchmark requiring models to parse domain-specific technical visuals like clinical images and schematics to produce professional deliverables.",
+          "inferred_need": "Suggests a demand for professional-competence evaluation benchmarks and multimodal expert decision traces to assess and train models on specialized domain workflows like clinical analysis.",
+          "specificity": 4,
+          "confidence": "high",
+          "disconfirming": "If DeepMind builds all multimodal datasets exclusively through internal medical expert networks.",
+          "score": 0.456
+        }
+      ]
+    },
+    {
+      "id": "60d8235063",
+      "lab": "Google DeepMind",
+      "tier": "frontier",
+      "domain": "workplace_collaboration",
+      "product": "rl_environment",
+      "score": 46,
+      "headline": "Stateful multi-tool productivity environment with up to 250 work opportunities and programmatic validators that inspect file formulas, content, and visual layout.",
+      "buyer": "post-training / RL team",
+      "why_now": "You are testing agents in standardized environments across 250 iterations where final files are graded on complex content, formulas, and visual composition.",
+      "opener": "I saw your recent testing of agents across multi-step professional tasks where output files are graded on formulas and visual composition. We provide stateful multi-tool productivity environments with programmatic validators that inspect file structures.",
+      "confidence": "high",
+      "signal_count": 1,
+      "signals": [
+        {
+          "id": "5778db6751",
+          "url": "https://roori.in/articles/google-deepmind-releases-benchmark-for-ai-agents-professional-tasks",
+          "title": "Google DeepMind Releases Benchmark for AI Agents' Professional Tasks",
+          "published": null,
+          "source_type": "eval_release",
+          "origin": "tavily",
+          "evidence_quote": "To ensure a fair comparison, all models were given the same tools and working environment, with up to 250 work opportunities. AI evaluators open the final files and verify the content, formulas, and visual composition.",
+          "observation": "Google DeepMind tested agents in a standardized interactive environment with tools across up to 250 iterations, grading output files on factual formulas, contents, and layout.",
+          "inferred_need": "Suggests an appetite for stateful RL environments with tool access and verifiable grading capabilities capable of inspecting complex artifact outputs like spreadsheet formulas and reports.",
+          "specificity": 4,
+          "confidence": "high",
+          "disconfirming": "If the spreadsheet and document validation harness is already fully proprietary and open-source.",
+          "score": 0.456
+        }
+      ]
+    },
+    {
+      "id": "b37eab4ca9",
+      "lab": "Meta",
+      "tier": "frontier",
+      "domain": "workplace_collaboration",
+      "product": "evaluation",
+      "score": 46,
+      "headline": "Professional-competence benchmark evaluating agent utility, interruption costs, privacy rules, and authority boundaries with rubric-based grading.",
+      "buyer": "evaluation / safety team",
+      "why_now": "Your scenario-specific utility thresholds weigh outcomes, user attention, computing costs, safety, privacy, and authority boundaries.",
+      "opener": "Since your agent evaluation requires meeting multi-dimensional utility thresholds across safety, privacy, and authority boundaries, we offer specialized evaluation rubrics to measure these exact criteria.",
+      "confidence": "high",
+      "signal_count": 1,
+      "signals": [
+        {
+          "id": "8cdc4b7861",
+          "url": "https://superpowerdaily.com/posts/meta-introduces-long-horizon-ai-benchmark-with-a-best-pass-rate-of-27-6",
+          "title": "Meta introduces long-horizon AI benchmark, with a best pass rate of 27.6% | Superpower Daily",
+          "published": null,
+          "source_type": "eval_release",
+          "origin": "tavily",
+          "evidence_quote": "Passing requires meeting scenario-specific utility thresholds that weigh outcomes, user attention, computing costs, safety, privacy, and authority boundaries.",
+          "observation": "Meta's benchmark grades agent performance across multi-dimensional criteria including outcome utility, interruption costs, privacy rules, and authority boundaries rather than pure task completion.",
+          "inferred_need": "Suggests a demand for professional evaluation rubrics and expert decision data that illustrate how practitioners navigate complex trade-offs between user privacy, authority delegation, and task execution.",
+          "specificity": 4,
+          "confidence": "high",
+          "disconfirming": "Meta has fully automated the grading of privacy and authority boundaries without needing specialized professional rubrics.",
+          "score": 0.456
         }
       ]
     }
