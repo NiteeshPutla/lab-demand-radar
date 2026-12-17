@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-16T11:51:23+00:00",
-    "run_url": "https://github.com/NiteeshPutla/lab-demand-radar/actions/runs/49789903556",
+    "generated_at": "2026-12-17T06:19:11+00:00",
+    "run_url": "https://github.com/NiteeshPutla/lab-demand-radar/actions/runs/49990819528",
     "model": "gemini-3.8-flash",
     "labs": [
       "OpenAI",
@@ -21,17 +21,17 @@
     "sample": false,
     "counts": {
       "queries": 43,
-      "documents": 269,
-      "documents_after_filter": 84,
-      "signals_extracted": 101,
+      "documents": 388,
+      "documents_after_filter": 88,
+      "signals_extracted": 111,
       "quotes_rejected": 6,
       "attributions_corrected": 0,
       "below_specificity": 0,
-      "signals_verified": 76,
-      "signals_mapped": 76,
+      "signals_verified": 86,
+      "signals_mapped": 86,
       "opportunities": 25,
       "deep_dives": 5,
-      "agent_steps": 25,
+      "agent_steps": 26,
       "agent_searches": 7,
       "agent_evidence_verified": 4,
       "agent_quotes_rejected": 0,
@@ -39,39 +39,8 @@
       "agent_weakened": 0,
       "agent_inconclusive": 1
     },
-    "errors": [
-      {
-        "stage": "jobs",
-        "item": "Anthropic (greenhouse)",
-        "error": "HTTP 429 from https://boards-api.greenhouse.io/v1/boards/anthropic/jobs: {\"error\":\"Rate limit exceeded. To avoid this, include a job board API key in the Authorization header.\"}"
-      },
-      {
-        "stage": "arxiv",
-        "item": "abs:\"reinforcement learning\" AND abs:environment AND abs:agent",
-        "error": "HTTP 429 from https://export.arxiv.org/api/query: Rate exceeded."
-      },
-      {
-        "stage": "arxiv",
-        "item": "abs:\"software engineering\" AND abs:agent AND abs:benchmark",
-        "error": "HTTP 503 from https://export.arxiv.org/api/query: <!DOCTYPE html>\n<html>\n  <head>\n    <meta charset=\"UTF-8\">\n    <title>503</title>\n  </head>\n  <body>\n    503\n  </body>\n</html>"
-      },
-      {
-        "stage": "arxiv",
-        "item": "abs:incident AND abs:\"root cause\" AND abs:LLM",
-        "error": "HTTP 429 from https://export.arxiv.org/api/query: Rate exceeded."
-      },
-      {
-        "stage": "arxiv",
-        "item": "abs:clinical AND abs:LLM AND abs:evaluation",
-        "error": "HTTP 429 from https://export.arxiv.org/api/query: Rate exceeded."
-      },
-      {
-        "stage": "arxiv",
-        "item": "abs:financial AND abs:LLM AND abs:agent",
-        "error": "HTTP 429 from https://export.arxiv.org/api/query: Rate exceeded."
-      }
-    ],
-    "error_count": 6,
+    "errors": [],
+    "error_count": 0,
     "rejected_examples": [
       {
         "lab": "xAI",
@@ -124,13 +93,13 @@
       "tier": "frontier",
       "domain": "software_engineering",
       "product": "rl_environment",
-      "score": 89,
-      "headline": "Stateful software engineering RL environment equipped with automated test-suite verifiers and coding task distributions to train frontier models.",
+      "score": 92,
+      "headline": "Interactive coding environment seeded with verifiable reward signals and test suites to train code-generation models on complex software tasks.",
       "buyer": "Code RL research team",
-      "why_now": "Your Code RL job postings specifically emphasize designing RL environments, coding tasks, and verifier reward signals for frontier models.",
-      "opener": "Noticed your Code RL team is building reward signals and verifiers for software engineering tasks. We supply pre-built stateful coding environments with automated verification loops.",
+      "why_now": "Your posting highlights the need to design RL environments and coding tasks while building reward signals and verifiers for frontier model training.",
+      "opener": "Your Code RL team is actively designing coding tasks, verifiers, and reward signals for frontier models.",
       "confidence": "high",
-      "signal_count": 4,
+      "signal_count": 6,
       "signals": [
         {
           "id": "75c1161316",
@@ -144,7 +113,7 @@
           "inferred_need": "Suggests Anthropic requires verified coding tasks, reward models, and sandboxed RL environments to train frontier models on software engineering capabilities.",
           "specificity": 4,
           "confidence": "high",
-          "disconfirming": "Anthropic has already built all necessary code RL environments and verifiers in-house and plans no external procurement.",
+          "disconfirming": "Anthropic's internal code RL team has fully completed its environment design suite and requires no external sandboxing or task generation.",
           "score": 0.48
         },
         {
@@ -159,7 +128,7 @@
           "inferred_need": "Suggests Anthropic is scaling up stateful agent execution environments and sandboxes to support production RL post-training pipelines.",
           "specificity": 4,
           "confidence": "high",
-          "disconfirming": "The environments infrastructure team is exclusively focused on chip design or non-software execution layers.",
+          "disconfirming": "The environments infrastructure team has already finalized its custom agent runtime layer and has no need for modular execution environments.",
           "score": 0.48
         },
         {
@@ -174,7 +143,7 @@
           "inferred_need": "Suggests a demand for complex, long-horizon interactive RL environments and nuanced, rubric-based evaluation benchmarks to measure and train autonomous agents on multi-step workflows.",
           "specificity": 4,
           "confidence": "high",
-          "disconfirming": "If Anthropic's internal simulation team has already fully built out all required long-horizon software engineering environments in-house without external bottlenecks.",
+          "disconfirming": "If the team is exclusively focusing on simple code-patching tasks rather than multi-step software engineering simulations.",
           "score": 0.48
         },
         {
@@ -189,61 +158,89 @@
           "inferred_need": "Suggests massive capital allocation toward scalable, complex RL environments to support large-scale post-training of reasoning and agentic models.",
           "specificity": 3,
           "confidence": "medium",
-          "disconfirming": "If the reported $1 billion expenditure is earmarked exclusively for internal compute cluster acquisitions rather than external data and environment partnerships.",
+          "disconfirming": "If the reported billion-dollar budget is allocated strictly to internal compute cluster buildouts rather than environment licensing.",
           "score": 0.216
+        },
+        {
+          "id": "d501b65272",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5254364008",
+          "title": "Research Engineer, Code RL (Reinforcement Learning) - Anthropic",
+          "published": "2026-06-11",
+          "source_type": "job_posting",
+          "origin": "jobs",
+          "evidence_quote": "You'll design RL environments and coding tasks, build the reward signals and verifiers that capture what \"good code\" means, run training experiments on frontier models, diagnose why a model does (or doesn't) get better at a class of software-engineering work",
+          "observation": "Anthropic is hiring engineers to design RL environments, coding tasks, reward signals, and verifiers for software engineering capabilities on frontier models.",
+          "inferred_need": "Suggests a strong need for interactive RL environments, code execution sandboxes, and verification harnesses to train software engineering agents.",
+          "specificity": 5,
+          "confidence": "high",
+          "disconfirming": "Anthropic has already built all necessary software engineering RL environments in-house and plans no external vendor usage.",
+          "score": 0.15
+        },
+        {
+          "id": "7c9a26fad4",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5254364008",
+          "title": "Research Engineer, Code RL (Reinforcement Learning) - Anthropic",
+          "published": "2026-06-11",
+          "source_type": "job_posting",
+          "origin": "jobs",
+          "evidence_quote": "Research Engineer, Universes — long-horizon, ultra-realistic agentic training environments",
+          "observation": "Anthropic lists a specialized role focused on building long-horizon, ultra-realistic agentic training environments called Universes.",
+          "inferred_need": "Suggests a requirement for complex, multi-turn stateful RL environments capable of supporting long-horizon agentic workflows.",
+          "specificity": 4,
+          "confidence": "high",
+          "disconfirming": "The Universes team is solely focused on purely simulated abstract grid-worlds rather than realistic developer environments.",
+          "score": 0.12
         }
       ],
       "deep_dive": {
         "verdict": "corroborated",
         "claimed_verdict": "corroborated",
         "verdict_adjusted": false,
-        "summary": "Anthropic's open role for Research Engineer, Code RL explicitly asks for engineers to design RL environments, coding tasks, and verifiers for software engineering agents.",
+        "summary": "Anthropic's open roles for Code RL and Environments Infrastructure confirm active development and scaling of RL environments for coding tasks.",
         "finished": true,
         "steps": [
           {
             "n": 1,
             "tool": "search_job_board",
-            "reasoning": "Searching Anthropic job board to find roles related to software engineering RL environments and verifiers.",
+            "reasoning": "Search Anthropic's job board for roles requiring RL environments and coding tasks to find first-hand support for the offering.",
             "args": {
-              "query": "software engineering reinforcement learning environment"
+              "query": "RL environment coding verification"
             },
-            "observation": "[d1] 2026-06-11 | Research Engineer, Code RL (Reinforcement Learning) - Anthropic\n    About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of co\n[d2] 2026-04-09 | Anthropic Fellows Program, ML Systems & Reinforcement Learning - Anthropic\n"
+            "observation": "[d1] 2026-07-24 | Staff Software Engineer, Environments Infrastructure - Anthropic\n    About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of co\n[d2] 2026-06-11 | Research Engineer, Code RL (Reinforcement Learning) - Anthropic (already i"
           },
           {
             "n": 2,
             "tool": "read",
-            "reasoning": "I will read the job description for the Code RL Research Engineer position to find first-hand evidence supporting the need for RL environments and coding tasks.",
+            "reasoning": "I will read the job description for the Staff Software Engineer, Environments Infrastructure role to gather exact evidence supporting their need for RL environments.",
             "args": {
               "doc_id": "d1"
             },
-            "observation": "[d1] Research Engineer, Code RL (Reinforcement Learning) - Anthropic\nhttps://job-boards.greenhouse.io/anthropic/jobs/5254364008\n...About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, a"
+            "observation": "[d1] Staff Software Engineer, Environments Infrastructure - Anthropic\nhttps://job-boards.greenhouse.io/anthropic/jobs/5367436008\n...About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, "
           },
           {
             "n": 3,
             "tool": "read",
-            "reasoning": "We need to read the rest of the job description to extract an exact quote showing they are hiring for coding RL environments and verifiers.",
+            "reasoning": "I will read the description of the Staff Software Engineer, Code RL role to gather exact evidence supporting the need for RL environments and reward verification.",
             "args": {
-              "doc_id": "d1",
-              "focus": "environments"
+              "doc_id": "d3"
             },
-            "observation": "[d1] Research Engineer, Code RL (Reinforcement Learning) - Anthropic\nhttps://job-boards.greenhouse.io/anthropic/jobs/5254364008\n...RL team within the RL organization. As a Research Engineer, you'll advance our models' ability to write, edit, test, debug, and ship real software — end to end, on real codebases, with real tools — and to do it correctly, fast, and safely. This role blends research and"
+            "observation": "[d3] Staff Software Engineer, Code RL - Anthropic\nhttps://job-boards.greenhouse.io/anthropic/jobs/5370690008\n...About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders"
           },
           {
             "n": 4,
             "tool": "record_evidence",
-            "reasoning": "Read the job description for Code RL at Anthropic which explicitly mentions designing RL environments, coding tasks, verifiers, and sandboxed code execution environments.",
+            "reasoning": "I will record evidence from the job description for Staff Software Engineer, Code RL which explicitly mentions creating and scaling agentic coding environments and building frameworks for RL.",
             "args": {
-              "doc_id": "d1",
-              "quote": "You'll design RL environments and coding tasks, build the reward signals and verifiers that capture what \"good code\" means, run training experiments on frontier models",
-              "stance": "supports",
-              "verdict": "corroborated"
+              "doc_id": "d3",
+              "quote": "Code RL at Anthropic drives reinforcement learning efforts behind Claude's coding capabilities, creating and scaling agentic coding environments.",
+              "stance": "supports"
             },
             "observation": "VERIFIED and recorded (1 piece(s) of evidence so far)."
           },
           {
             "n": 5,
             "tool": "finish",
-            "reasoning": "I have successfully recorded strong first-hand supporting evidence from Anthropic's own job board for code RL environments, so I will now finish and corroborate the opportunity.",
+            "reasoning": "We have strong first-hand evidence from Anthropic's job board supporting the need for RL environments for code generation, so we can now finish and corroborate.",
             "args": {
               "verdict": "corroborated"
             },
@@ -252,11 +249,11 @@
         ],
         "evidence": [
           {
-            "url": "https://job-boards.greenhouse.io/anthropic/jobs/5254364008",
-            "title": "Research Engineer, Code RL (Reinforcement Learning) - Anthropic",
-            "published": "2026-06-11",
+            "url": "https://job-boards.greenhouse.io/anthropic/jobs/5370690008",
+            "title": "Staff Software Engineer, Code RL - Anthropic",
+            "published": "2026-07-24",
             "source_type": "job_posting",
-            "quote": "You'll design RL environments and coding tasks, build the reward signals and verifiers that capture what \"good code\" means, run training experiments on frontier models",
+            "quote": "Code RL at Anthropic drives reinforcement learning efforts behind Claude's coding capabilities, creating and scaling agentic coding environments.",
             "stance": "supports",
             "note": ""
           }
@@ -403,13 +400,13 @@
       "tier": "frontier",
       "domain": "workplace_collaboration",
       "product": "rl_environment",
-      "score": 83,
-      "headline": "Stateful multi-stage enterprise simulation environment where early agent actions produce delayed consequences and verifiable rewards.",
+      "score": 86,
+      "headline": "Stateful enterprise simulation environment where early agent actions trigger delayed consequences across multi-step workflows with verifiable rewards.",
       "buyer": "Finetuning team",
-      "why_now": "Your research engineering role descriptions explicitly task the team with building simulations where early decisions have delayed consequences.",
-      "opener": "Your team is building simulations where early decisions have delayed consequences to train long-horizon models. We provide stateful simulation environments pre-configured with delayed-reward mechanics.",
+      "why_now": "Your finetuning research requires building simulations where early decisions have delayed consequences to train models on long-horizon behavior.",
+      "opener": "Your research group is building simulations where early decisions have delayed consequences to train models on long-horizon behavior.",
       "confidence": "high",
-      "signal_count": 3,
+      "signal_count": 5,
       "signals": [
         {
           "id": "67b1b5c789",
@@ -423,7 +420,7 @@
           "inferred_need": "Suggests a need for stateful, interactive RL environments that simulate complex enterprise environments with delayed feedback and sparse rewards.",
           "specificity": 4,
           "confidence": "high",
-          "disconfirming": "The research team has already completed development of their proprietary multi-stage simulation platform.",
+          "disconfirming": "Anthropic has already built all required delayed-consequence simulation systems in-house.",
           "score": 0.48
         },
         {
@@ -438,7 +435,7 @@
           "inferred_need": "Suggests a direct requirement for stateful computer-use RL environments (GUI, OS, and web interaction) with verifiable feedback and specialized benchmarks to evaluate desktop agent competence.",
           "specificity": 4,
           "confidence": "high",
-          "disconfirming": "If the computer-use RL environments currently being developed are strictly limited to proprietary internal synthetic web simulators rather than general OS and desktop tasks.",
+          "disconfirming": "If Anthropic has restricted its computer-use training entirely to internal synthetic simulators without external environment vendors.",
           "score": 0.48
         },
         {
@@ -453,50 +450,92 @@
           "inferred_need": "Suggests a need for stateful RL simulation environments and agent benchmark evaluations that can measure and train models on long-horizon, multi-step problem solving.",
           "specificity": 3,
           "confidence": "high",
-          "disconfirming": "The finetuning team is only optimizing models via static preference tuning rather than interactive simulations.",
+          "disconfirming": "The finetuning team is focusing entirely on single-turn instruction tuning rather than long-horizon simulation training.",
           "score": 0.36
+        },
+        {
+          "id": "440dbd7bfd",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5074217008",
+          "title": "Research Engineer, Visual Knowledge Work - Anthropic",
+          "published": "2026-01-16",
+          "source_type": "job_posting",
+          "origin": "jobs",
+          "evidence_quote": "On the Vision team, you'll own the end-to-end process of creating training data and RL environments targeting visual knowledge work: identifying long-horizon and vision-heavy tasks, building evals, designing rewards, and scaling data.",
+          "observation": "Anthropic is hiring a research engineer to build training data, RL environments, and evaluations targeting long-horizon visual knowledge work tasks.",
+          "inferred_need": "Suggests a demand for interactive RL environments and evaluation frameworks tailored to complex visual reasoning and computer use tasks.",
+          "specificity": 4,
+          "confidence": "high",
+          "disconfirming": "The Vision team's scope is strictly limited to static image understanding rather than interactive visual agent tasks.",
+          "score": 0.12
+        },
+        {
+          "id": "52bebdb6ed",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5074217008",
+          "title": "Research Engineer, Visual Knowledge Work - Anthropic",
+          "published": "2026-01-16",
+          "source_type": "job_posting",
+          "origin": "jobs",
+          "evidence_quote": "Develop and improve QA frameworks that catch reward hacking and ensure environment quality at scale",
+          "observation": "The company is building quality assurance frameworks to detect reward hacking and guarantee environment reliability at scale.",
+          "inferred_need": "Suggests a need for automated or semi-automated verification frameworks to validate stateful RL environment correctness and robustness.",
+          "specificity": 3,
+          "confidence": "high",
+          "disconfirming": "Anthropic has already solved reward hacking detection internally and is not looking for external environment verification tooling.",
+          "score": 0.09
         }
       ],
       "deep_dive": {
         "verdict": "corroborated",
         "claimed_verdict": "corroborated",
         "verdict_adjusted": false,
-        "summary": "",
+        "summary": "Anthropic actively hires for RL environments and reward design, perfectly matching the offered rl_environment capability.",
         "finished": true,
         "steps": [
           {
             "n": 1,
             "tool": "search_job_board",
-            "reasoning": "I will search Anthropic's job board to find official roles related to reinforcement learning environments or simulations.",
+            "reasoning": "Searching Anthropic's job board directly to find specific engineering roles mentioning enterprise simulation or RL environments.",
             "args": {
-              "query": "reinforcement learning simulation environment"
+              "query": "simulation environment reinforcement learning"
             },
             "observation": "[d1] 2026-06-11 | Research Engineer, Code RL (Reinforcement Learning) - Anthropic\n    About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of co\n[d2] 2026-04-09 | Anthropic Fellows Program, ML Systems & Reinforcement Learning - Anthropic\n"
           },
           {
             "n": 2,
             "tool": "read",
-            "reasoning": "I will read the job posting for Research Engineer, Machine Learning (Reinforcement Learning) to check for simulation environment requirements.",
+            "reasoning": "I need to read the job posting for Code RL or Cybersecurity RL to find explicit mention of simulation environments or long-horizon workflows.",
             "args": {
-              "doc_id": "d3"
+              "doc_id": "d1",
+              "focus": "simulation"
             },
-            "observation": "[d3] Research Engineer, Machine Learning (Reinforcement Learning) - Anthropic\nhttps://job-boards.greenhouse.io/anthropic/jobs/5115935008\n...About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy e"
+            "observation": "[d1] Research Engineer, Code RL (Reinforcement Learning) - Anthropic\nhttps://job-boards.greenhouse.io/anthropic/jobs/5254364008\n...About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, a"
           },
           {
             "n": 3,
-            "tool": "record_evidence",
-            "reasoning": "I will record direct evidence from the Anthropic job description showing they are building training environments and infrastructure for RL agents.",
+            "tool": "read",
+            "reasoning": "Read d1 fully to find an exact supporting quote about building RL environments for code workflows.",
             "args": {
-              "doc_id": "d3",
-              "quote": "Design, implement, and test novel training environments, evaluations, and methodologies for reinforcement learning agents which push the state of the art for the next generation of models.",
-              "stance": "supports"
+              "doc_id": "d1",
+              "focus": "design RL environments"
+            },
+            "observation": "[d1] Research Engineer, Code RL (Reinforcement Learning) - Anthropic\nhttps://job-boards.greenhouse.io/anthropic/jobs/5254364008\n... the Code RL team within the RL organization. As a Research Engineer, you'll advance our models' ability to write, edit, test, debug, and ship real software — end to end, on real codebases, with real tools — and to do it correctly, fast, and safely. This role blends re"
+          },
+          {
+            "n": 4,
+            "tool": "record_evidence",
+            "reasoning": "I found direct evidence from Anthropic's Code RL and Universes job postings showing they actively build RL environments and long-horizon training environments.",
+            "args": {
+              "doc_id": "d1",
+              "quote": "You'll design RL environments and coding tasks, build the reward signals and verifiers that capture what \"good code\" means",
+              "stance": "supports",
+              "verdict": "corroborated"
             },
             "observation": "VERIFIED and recorded (1 piece(s) of evidence so far)."
           },
           {
-            "n": 4,
+            "n": 5,
             "tool": "finish",
-            "reasoning": "We have sufficient direct support from Anthropic's own job board for RL environments, so we can now finish with a corroborated verdict.",
+            "reasoning": "I have successfully recorded strong supporting evidence from an Anthropic job posting regarding RL environments and reward signals.",
             "args": {
               "verdict": "corroborated"
             },
@@ -505,11 +544,11 @@
         ],
         "evidence": [
           {
-            "url": "https://job-boards.greenhouse.io/anthropic/jobs/5115935008",
-            "title": "Research Engineer, Machine Learning (Reinforcement Learning) - Anthropic",
-            "published": "2026-02-11",
+            "url": "https://job-boards.greenhouse.io/anthropic/jobs/5254364008",
+            "title": "Research Engineer, Code RL (Reinforcement Learning) - Anthropic",
+            "published": "2026-06-11",
             "source_type": "job_posting",
-            "quote": "Design, implement, and test novel training environments, evaluations, and methodologies for reinforcement learning agents which push the state of the art for the next generation of models.",
+            "quote": "You'll design RL environments and coding tasks, build the reward signals and verifiers that capture what \"good code\" means",
             "stance": "supports",
             "note": ""
           }
@@ -789,10 +828,10 @@
       "domain": "software_engineering",
       "product": "evaluation",
       "score": 79,
-      "headline": "Standardized SWE-bench evaluation harness designed to isolate frontier model coding capabilities from scaffolding variance.",
-      "buyer": "evaluations / model safety team",
-      "why_now": "OpenAI measured a 10x gap on SWE-bench Lite created entirely by harness configurations.",
-      "opener": "Given that OpenAI measured a 10x performance gap on SWE-bench Lite created entirely by harness configurations, standardizing your testbeds is critical. We provide robust evaluation harnesses designed to reliably isolate model capabilities from scaffolding variance.",
+      "headline": "Standardized software engineering evaluation harness that isolates model performance from scaffolding variance.",
+      "buyer": "evals team",
+      "why_now": "Because OpenAI documented a 10x performance gap on SWE-bench Lite driven entirely by the harness, there is an urgent need for standardized evaluation frameworks.",
+      "opener": "You noted a 10x gap on SWE-bench Lite created entirely by the harness; we provide standardized evaluation frameworks that isolate true model capabilities from scaffolding variance.",
       "confidence": "high",
       "signal_count": 4,
       "signals": [
@@ -808,7 +847,7 @@
           "inferred_need": "Suggests demand for robust, standardized evaluation frameworks and reproducible execution testbeds to accurately isolate model capabilities from scaffolding variance.",
           "specificity": 4,
           "confidence": "high",
-          "disconfirming": "OpenAI has already built and standardized its own internal evaluation harness across all teams.",
+          "disconfirming": "If OpenAI has already built an internal standardized harness that resolves all variance issues.",
           "score": 0.384
         },
         {
@@ -823,7 +862,7 @@
           "inferred_need": "Suggests OpenAI requires rigorously verified, high-fidelity software engineering evaluation suites with vetted tests and problem specifications to prevent false negatives in model assessment.",
           "specificity": 4,
           "confidence": "high",
-          "disconfirming": "OpenAI has resolved its benchmark data quality issues via an internal crowdsourcing annotation pipeline.",
+          "disconfirming": "If OpenAI has established an internal verification pipeline that cleans public benchmarks instantly.",
           "score": 0.384
         },
         {
@@ -838,7 +877,7 @@
           "inferred_need": "Suggests OpenAI needs fresh, uncontaminated private software engineering evaluation sets and environments to reliably measure genuine coding and reasoning abilities.",
           "specificity": 4,
           "confidence": "high",
-          "disconfirming": "OpenAI is shifting away from benchmark scores entirely to rely purely on customer deployment metrics.",
+          "disconfirming": "If OpenAI relies entirely on proprietary synthetic tasks that cannot be contaminated by web text.",
           "score": 0.384
         },
         {
@@ -1038,7 +1077,7 @@
           "specificity": 3,
           "confidence": "high",
           "disconfirming": "OpenAI handles all human data campaigns and gold set generation entirely via internal crowdworkers.",
-          "score": 0.402
+          "score": 0.3959
         },
         {
           "id": "a9ba3bec2f",
@@ -1171,10 +1210,10 @@
       "domain": "workplace_collaboration",
       "product": "evaluation",
       "score": 64,
-      "headline": "Long-horizon web browsing evaluation benchmark featuring hard-to-find facts and verifiable short answers.",
-      "buyer": "evaluations / model safety team",
-      "why_now": "OpenAI created BrowseComp, a benchmark of 1,266 difficult search and information-retrieval questions with short verifiable answers.",
-      "opener": "Following your development of BrowseComp for hard-to-find facts and verifiable answers, scaling up deep research evaluations is likely top of mind. We provide long-horizon web browsing evaluation suites designed to benchmark deep information retrieval.",
+      "headline": "Verifiable long-horizon web browsing evaluation suite with difficult information-retrieval questions and programmatic reward verification.",
+      "buyer": "evals team",
+      "why_now": "Because OpenAI developed BrowseComp to measure difficult information retrieval where human trainers struggle, expanding deep research evaluation suites is a clear priority.",
+      "opener": "Following your work on BrowseComp with its 1,266 difficult search questions, we offer verifiable long-horizon web browsing evaluation suites.",
       "confidence": "high",
       "signal_count": 2,
       "signals": [
@@ -1190,7 +1229,7 @@
           "inferred_need": "Suggests OpenAI needs verifiable, long-horizon web browsing evaluation suites and interactive environments to evaluate and train deep research agents on hard-to-find facts.",
           "specificity": 4,
           "confidence": "high",
-          "disconfirming": "OpenAI has completely finished scaling its BrowseComp evaluation suite internally.",
+          "disconfirming": "If OpenAI's internal research team has completely automated the generation of hard web-search evaluations.",
           "score": 0.432
         },
         {
@@ -1217,10 +1256,10 @@
       "domain": "software_engineering",
       "product": "rl_environment",
       "score": 62,
-      "headline": "Stateful virtual computer environment combining GUI browsing, text browsing, and terminal execution with verifiable reward signals for multi-modal agents.",
+      "headline": "Stateful virtual computer environment combining GUI browser, text browser, file system, and CLI terminal with automated verifiable task completion rewards.",
       "buyer": "post-training / RL team",
-      "why_now": "OpenAI's agent operates across a virtual computer environment combining GUI browsing, text browsing, file manipulation, and CLI terminal execution.",
-      "opener": "We saw that your agent operates across a virtual computer environment combining GUI browsing, text browsing, file system manipulation, and CLI terminal execution. We build stateful RL environments with verifiable reward mechanisms tailored for multi-modal agent training.",
+      "why_now": "Because OpenAI is actively deploying agents across multi-modal virtual computers involving GUI browsing and terminal execution, they require stateful execution environments for RL training.",
+      "opener": "Since your agent operates across a virtual computer combining GUI browsing, text browsing, and terminal execution, you likely need robust testbeds for agentic RL.",
       "confidence": "high",
       "signal_count": 3,
       "signals": [
@@ -1236,7 +1275,7 @@
           "inferred_need": "Suggests OpenAI is actively developing and utilizing multi-modal, stateful RL environments capable of coordinating terminal execution, browser interactions, and file manipulation with verifiable rewards.",
           "specificity": 4,
           "confidence": "high",
-          "disconfirming": "OpenAI is deprecating multi-modal computer use agents in favor of pure text APIs.",
+          "disconfirming": "If OpenAI has fully internalized all virtual computer environments in-house and no longer externalizes environment design.",
           "score": 0.384
         },
         {
@@ -1252,7 +1291,7 @@
           "specificity": 4,
           "confidence": "high",
           "disconfirming": "OpenAI is exclusively building its computer-use environments in-house without external vendor dependency.",
-          "score": 0.3274
+          "score": 0.3224
         },
         {
           "id": "33a019df2a",
@@ -1313,7 +1352,7 @@
           "specificity": 3,
           "confidence": "high",
           "disconfirming": "If Cohere relies exclusively on self-play or synthetic math problems for RL rather than real software engineering environments.",
-          "score": 0.1933
+          "score": 0.1903
         },
         {
           "id": "c97ded742f",
@@ -1328,7 +1367,7 @@
           "specificity": 4,
           "confidence": "high",
           "disconfirming": "If they have zero budget for external data vendors and plan to build all environments entirely in-house.",
-          "score": 0.1055
+          "score": 0.1038
         }
       ]
     },
@@ -1401,10 +1440,10 @@
       "domain": "workplace_collaboration",
       "product": "evaluation",
       "score": 48,
-      "headline": "Expert-graded professional competence evaluation benchmark featuring rubrics for open-ended, long-horizon workflows without single right answers.",
-      "buyer": "Evaluation / Post-training team",
-      "why_now": "Your job postings state an active requirement to design evaluations for work that takes a long time and has no single right answer.",
-      "opener": "We saw you are designing evaluations for long-horizon work that lacks a single right answer. We build rubric-based professional-competence benchmarks calibrated for complex, open-ended tasks.",
+      "headline": "A professional-competence benchmark measuring long-horizon workplace collaboration tasks with no single right answer, using rubric-based expert grading.",
+      "buyer": "post-training / RL team",
+      "why_now": "The job posting explicitly calls for designing evaluations for work that takes a long time and has no single right answer.",
+      "opener": "I saw your opening on designing evaluations for work that takes a long time and has no single right answer. We build professional-competence benchmarks that measure expert-level performance on these exact open-ended workflows.",
       "confidence": "high",
       "signal_count": 1,
       "signals": [
@@ -1420,7 +1459,7 @@
           "inferred_need": "Suggests a need for rubric-based professional competence evaluations and expert-graded benchmarks to assess agent performance on ambiguous, extended workflows.",
           "specificity": 4,
           "confidence": "high",
-          "disconfirming": "Anthropic's evaluation framework is strictly automated and rejects human rubric-based grading entirely.",
+          "disconfirming": "If Anthropic has already fully staffed and built this evaluation framework internally without third-party data needs.",
           "score": 0.48
         }
       ]
@@ -1550,95 +1589,125 @@
       ]
     },
     {
-      "id": "75d8a25865",
-      "lab": "Google DeepMind",
+      "id": "17077d4c0e",
+      "lab": "Anthropic",
       "tier": "frontier",
       "domain": "software_engineering",
-      "product": "rl_environment",
-      "score": 43,
-      "headline": "Stateful software-engineering sandboxed environment seeded with senior developer decision traces where reward comes from verified task completion resisting reward gaming.",
-      "buyer": "post-training / RL team",
-      "why_now": "Your post-training pipeline relies on hardened sandboxes and rubric-based grading to source hard tasks and preserve reinforcement learning signal.",
-      "opener": "I saw your research analyzing the four-stage pipeline for Gemini 4 featuring rubric-based grading within hardened sandboxes. We build stateful RL environments designed to prevent reward gaming while providing verifiable rewards.",
+      "product": "evaluation",
+      "score": 44,
+      "headline": "Professional-competence coding benchmark measuring agent performance with rigorous execution harnesses and verifiable test grading.",
+      "buyer": "Post-training evaluation team",
+      "why_now": "Claude 3.5 Sonnet's evaluation on SWE-bench Verified demonstrates your reliance on standardized benchmarks to measure autonomous tool-use capabilities.",
+      "opener": "As you continue pushing frontier models like Claude on benchmarks like SWE-bench Verified, robust evaluation harnesses are essential.",
       "confidence": "high",
-      "signal_count": 1,
+      "signal_count": 2,
       "signals": [
         {
-          "id": "0c8f460b39",
-          "url": "https://www.sean-weldon.com/blog/2026-11-26-post-training-gemini-4-for-real-engineering-work-melvin-johnson-google-deepmind",
-          "title": "Post-Training Gemini 4 for Real Engineering Work - Melvin Johnson, Google DeepMind",
-          "published": null,
-          "source_type": "research_paper",
-          "origin": "tavily",
-          "evidence_quote": "The pipeline analyzed here comprises four coupled stages: sourcing increasingly hard tasks to preserve reinforcement learning (RL) signal, rubric-based grading within hardened sandboxes resistant to reward gaming, targeted suppression of model fabrication, and continuous internal dogfooding across more than 100,000 engineers.",
-          "observation": "Google DeepMind uses a post-training pipeline with reinforcement learning, hard task sourcing, rubric-based grading in hardened sandboxes, fabrication suppression, and internal dogfooding.",
-          "inferred_need": "Suggests a need for advanced RL environments and expert decision data to train models on professional judgment and resist reward gaming.",
-          "specificity": 4,
-          "confidence": "high",
-          "disconfirming": "If Google DeepMind has already fully internally sourced all necessary hard RL task environments and requires no external data or infrastructure.",
-          "score": 0.432
-        }
-      ]
-    },
-    {
-      "id": "28c2351ea9",
-      "lab": "Microsoft AI",
-      "tier": "enterprise",
-      "domain": "finance",
-      "product": "rl_environment",
-      "score": 43,
-      "headline": "Stateful financial account analysis environment seeded with planted errors and verified reward signals for training account-planning agents.",
-      "buyer": "post-training / RL team",
-      "why_now": "Microsoft AI constructed simulated work environments populated with fictional accounts containing planted errors to test and train agentic workflows.",
-      "opener": "Since you are building simulated work environments with planted errors for financial account planning agents, we provide stateful financial simulation environments with verifiable reward signals.",
-      "confidence": "high",
-      "signal_count": 1,
-      "signals": [
-        {
-          "id": "63fb130741",
-          "url": "https://commandline.microsoft.com/owning-the-learning-loop-continuous-improvement-down-to-the-weights",
-          "title": "Owning the learning loop: Continuous improvement down to the weights",
+          "id": "b253e059f4",
+          "url": "https://www.kimi.com/en/resources/agent-harness",
+          "title": "What Is an Agent Harness? Latest Research, Open-Source Projects & Big Tech Practices (2026)",
           "published": null,
           "source_type": "blog_post",
           "origin": "tavily",
-          "evidence_quote": "For account plans, we seeded errors we wanted the agent to catch, like stale figures, rumors, wrong-company numbers, and currency mistakes. We built a fictional account around each, so we knew the right answers.",
-          "observation": "Microsoft AI constructed simulated work environments populated with fictional accounts containing planted errors to test and train agentic workflows.",
-          "inferred_need": "Suggests a demand for interactive RL environments and domain-specific stateful simulation data for training agents on business tasks.",
-          "specificity": 5,
+          "evidence_quote": "Their upgraded Claude 3.5 Sonnet reached 49% on SWE-bench Verified not with a complex framework, but with a minimal harness of one prompt and two general-purpose tools (a Bash tool and an Edit tool).",
+          "observation": "Anthropic evaluated Claude 3.5 Sonnet on SWE-bench Verified using an agent scaffold consisting of a single prompt and two general-purpose tools (Bash and Edit), scoring 49%.",
+          "inferred_need": "Suggests need for standardized coding evaluation benchmarks and reliable execution environments to validate autonomous tool-use capabilities.",
+          "specificity": 4,
           "confidence": "high",
-          "disconfirming": "If Microsoft AI has already fully automated its financial simulation pipeline internally and refuses external data vendors.",
-          "score": 0.432
+          "disconfirming": "Anthropic relies exclusively on internally authored code benchmarks and never procures external evaluation suites.",
+          "score": 0.384
+        },
+        {
+          "id": "3263a8dfcf",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5198255008",
+          "title": "Research Engineer, Post-Training Model Evaluations - Anthropic",
+          "published": "2026-04-28",
+          "source_type": "job_posting",
+          "origin": "jobs",
+          "evidence_quote": "You'll partner with research teams across every RL domain, bringing their priorities into what we measure and setting the standard for what makes an eval trustworthy across post-training.",
+          "observation": "Anthropic is hiring for post-training evaluations to partner with research teams across every reinforcement learning domain.",
+          "inferred_need": "Suggests a continuous requirement for robust evaluation frameworks and professional-competence benchmarks across diverse RL domains.",
+          "specificity": 3,
+          "confidence": "high",
+          "disconfirming": "Anthropic relies exclusively on internal red-teaming and prompt injection suites for post-training validation.",
+          "score": 0.09
         }
       ]
     },
     {
-      "id": "984fd06f06",
+      "id": "4d5ce0584d",
+      "lab": "Anthropic",
+      "tier": "frontier",
+      "domain": "workplace_collaboration",
+      "product": "expert_decision_data",
+      "score": 44,
+      "headline": "Expert decision traces capturing senior practitioner choices, rejected alternatives, and subsequent outcomes across multi-stage organizational workflows.",
+      "buyer": "Finetuning team",
+      "why_now": "Your finetuning work focuses on making AI systems capable of operating in real organizations through multi-stage tasks with complex dependencies.",
+      "opener": "Training models to handle multi-stage tasks and complex dependencies in real organizations requires deep procedural data.",
+      "confidence": "high",
+      "signal_count": 2,
+      "signals": [
+        {
+          "id": "46cd591e5b",
+          "url": "https://m.economictimes.com/news/new-updates/anthropic-announces-rs-7-6-crore-salary-for-python-machine-learning-experts-claude-maker-is-hiring-for-research-roles-and-willing-to-sponsor-work-visas-too-check-details/amp_articleshow/136566318.cms",
+          "title": "Anthropic announces Rs 7.6 crore salary for Python, machine learning experts: Claude maker is hiring for research roles and willing to sponsor work visas too; check details - The Economic Times",
+          "published": null,
+          "source_type": "job_posting",
+          "origin": "tavily",
+          "evidence_quote": "The work is focused on making AI systems more capable of operating in real organisations, where a task may involve several stages, decisions and dependencies.",
+          "observation": "Anthropic's finetuning team is developing Claude's capability to execute multi-stage tasks with complex decisions and dependencies in organizational environments over extended periods.",
+          "inferred_need": "Suggests a need for expert decision traces from real organizational workflows to train models via SFT/RL on navigating complex organizational dependencies.",
+          "specificity": 3,
+          "confidence": "high",
+          "disconfirming": "Anthropic is generating all necessary organizational workflow data via synthetic self-play rather than expert traces.",
+          "score": 0.36
+        },
+        {
+          "id": "e25072091f",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5074217008",
+          "title": "Research Engineer, Visual Knowledge Work - Anthropic",
+          "published": "2026-01-16",
+          "source_type": "job_posting",
+          "origin": "jobs",
+          "evidence_quote": "Writing a vendor-facing specification for a new family of visual RL training tasks, then iterating with the vendor on coverage, quality, and reward design",
+          "observation": "The role involves specifying and scaling vendor-produced visual reinforcement learning training tasks and designing associated rewards.",
+          "inferred_need": "Suggests a requirement for external data scaling solutions and expert-in-the-loop reward design methodologies for multimodal RL.",
+          "specificity": 4,
+          "confidence": "high",
+          "disconfirming": "Anthropic creates all visual RL tasks entirely in-house without engaging external vendors or specification data.",
+          "score": 0.12
+        }
+      ]
+    },
+    {
+      "id": "e8ce7e32bb",
       "lab": "Unattributed",
       "tier": null,
-      "domain": "legal",
+      "domain": "software_engineering",
       "product": "evaluation",
-      "score": 42,
-      "headline": "Legal work forecasting evaluation benchmark built from thousands of matters and timecard entries to measure information-conditional human-effort prediction.",
-      "buyer": "evals / red-teaming team",
-      "why_now": "The introduction of EFFORT-Bench highlights a clear push to evaluate information-conditional human-effort forecasting in legal workflows.",
-      "opener": "Your introduction of EFFORT-Bench highlights the need to measure information-conditional human-effort forecasting. We supply professional-competence benchmarks that test expert-level legal reasoning and estimation workflows.",
+      "score": 44,
+      "headline": "Professional-competence evaluation benchmark featuring Linux desktop applications and historical GUI bugs to measure long-horizon autonomous testing.",
+      "buyer": "evaluation / safety team",
+      "why_now": "The introduction of the SWE-sweep-GUI benchmark underscores an immediate need to measure long-horizon autonomous testing on desktop applications.",
+      "opener": "I saw your introduction of SWE-sweep-GUI to evaluate long-horizon autonomous testing on Linux desktop applications. We design professional-competence benchmarks that measure expert-level performance in complex software domains.",
       "confidence": "high",
       "signal_count": 1,
       "signals": [
         {
-          "id": "e345009806",
-          "url": "http://arxiv.org/abs/2612.19590v1",
-          "title": "Beyond Task Completion: Measuring AI's Ability to Anticipate Human Work",
-          "published": "2026-12-12",
+          "id": "4ea31eaa2a",
+          "url": "http://arxiv.org/abs/2612.23840v1",
+          "title": "SWE-sweep-GUI: Long-Horizon GUI Software Testing for Coding Agents",
+          "published": "2026-12-15",
           "source_type": "research_paper",
           "origin": "arxiv",
-          "evidence_quote": "We introduce EFFORT-Bench, a benchmark for information-conditional human-effort forecasting, built from 39,522 legal matters, 2.58 million timecard entries, and 3.11 million recorded team person-hours.",
-          "observation": "The paper introduces EFFORT-Bench, an evaluation dataset derived from 39,522 legal matters and millions of timecard entries to measure AI forecasting capabilities.",
-          "inferred_need": "Suggests a demand for professional-competence evaluations and benchmarks measuring expert-level decision-making and forecasting within the legal domain.",
+          "evidence_quote": "We propose SWE-sweep-GUI, a benchmark for evaluating the long-horizon autonomous testing ability of coding agents on real Linux desktop applications. The benchmark comprises 110 applications and 2,312 historical bugs. The agent receives only the software and its user manual, has no access to source code, and must complete testing within 6 hours.",
+          "observation": "The paper introduces SWE-sweep-GUI, a benchmark containing 110 Linux desktop applications and 2,312 historical bugs to evaluate long-horizon autonomous testing agents under a 6-hour time limit without source code access.",
+          "inferred_need": "Suggests a demand for professional-competence evaluations measuring long-horizon GUI software testing and bug discovery capabilities in software engineering domains.",
           "specificity": 5,
           "confidence": "high",
-          "disconfirming": "If the lab is exclusively focused on code generation and avoids domain-specific legal benchmarks.",
-          "score": 0.4231
+          "disconfirming": "If the lab builds its own internal evaluation suites and has a strict policy against external benchmarks.",
+          "score": 0.4363
         }
       ]
     }
