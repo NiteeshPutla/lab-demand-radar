@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-19T05:32:26+00:00",
-    "run_url": "https://github.com/NiteeshPutla/lab-demand-radar/actions/runs/50449315840",
+    "generated_at": "2026-12-20T05:26:58+00:00",
+    "run_url": "https://github.com/NiteeshPutla/lab-demand-radar/actions/runs/50585935631",
     "model": "gemini-3.8-flash",
     "labs": [
       "OpenAI",
@@ -168,7 +168,7 @@
       "tier": null,
       "domain": "healthcare",
       "product": "evaluation",
-      "score": 60,
+      "score": 59,
       "headline": "Professional-competence clinical benchmark spanning multiple risk tiers with automated binary safety gates for compliance and risk management.",
       "buyer": "AI safety and alignment team",
       "why_now": "The establishment of PACE-Bench Track 2 demonstrates that labs are actively building multi-tier clinical risk evaluations with strict safety gates.",
@@ -189,7 +189,7 @@
           "specificity": 5,
           "confidence": "high",
           "disconfirming": "If the lab builds its own internal clinical benchmarks and has a strict policy against purchasing external evaluation data.",
-          "score": 0.4606
+          "score": 0.4535
         },
         {
           "id": "8b195b0522",
@@ -204,7 +204,7 @@
           "specificity": 4,
           "confidence": "medium",
           "disconfirming": "If MedDialogRubrics is maintained entirely in-house with no intention of licensing or integrating external benchmarks.",
-          "score": 0.2578
+          "score": 0.2539
         }
       ],
       "deep_dive": {
@@ -284,7 +284,7 @@
       "tier": "frontier",
       "domain": "software_engineering",
       "product": "expert_decision_data",
-      "score": 46,
+      "score": 45,
       "headline": "Gold-standard decision traces curated by senior practitioners capturing complex tradeoff evaluations and risk-identification steps in multi-turn autonomous tasks.",
       "buyer": "Human Data and Alignment Team",
       "why_now": "OpenAI is recruiting specifically to develop human data campaigns and gold sets that ground the measurement and evaluation of emerging behaviors and risks.",
@@ -305,7 +305,7 @@
           "specificity": 3,
           "confidence": "high",
           "disconfirming": "OpenAI conducts all human data campaigns and gold set generation through in-house staff or existing exclusive workforce partnerships.",
-          "score": 0.3838
+          "score": 0.378
         },
         {
           "id": "88135695f9",
@@ -440,7 +440,7 @@
           "specificity": 4,
           "confidence": "high",
           "disconfirming": "OpenAI only builds failure-inducing simulation environments internally on top of their proprietary desktop runtime.",
-          "score": 0.3126
+          "score": 0.3078
         },
         {
           "id": "33a019df2a",
@@ -526,7 +526,7 @@
       "tier": "emerging",
       "domain": "finance",
       "product": "evaluation",
-      "score": 37,
+      "score": 36,
       "headline": "Professional-competence evaluation benchmark for financial analytics agents featuring ground-truth question sets, abstention cases, and result-level scoring.",
       "buyer": "evaluation / safety team",
       "why_now": "The team is building an evaluation harness to define correct behavior, correct-or-decline rates, and regression testing for analytics agents.",
@@ -547,7 +547,7 @@
           "specificity": 4,
           "confidence": "high",
           "disconfirming": "If their financial agent evaluation harness is already fully scoped and populated with proprietary internal test cases, they will not need external evaluation data.",
-          "score": 0.3672
+          "score": 0.3616
         }
       ],
       "deep_dive": {
@@ -643,7 +643,7 @@
       "tier": null,
       "domain": "software_engineering",
       "product": "rl_environment",
-      "score": 35,
+      "score": 34,
       "headline": "Stateful software development environment with terminal and compiler access where reward comes from verified test execution, designed for training long-horizon tool-calling agents.",
       "buyer": "post-training / RL team",
       "why_now": "The paper demonstrates that REINFORCE-K achieves top performance on long-horizon software agents, directly validating the need for scalable interactive execution environments.",
@@ -664,7 +664,7 @@
           "specificity": 4,
           "confidence": "high",
           "disconfirming": "If the lab only evaluates models offline and never trains agents via reinforcement learning on live software environments.",
-          "score": 0.3491
+          "score": 0.3437
         }
       ],
       "deep_dive": {
@@ -753,7 +753,7 @@
       "tier": null,
       "domain": "healthcare",
       "product": "expert_decision_data",
-      "score": 35,
+      "score": 34,
       "headline": "Longitudinal clinical reasoning traces capturing what senior physicians observed, weighed, and rejected prior to subsequent findings being revealed.",
       "buyer": "healthcare AI research team",
       "why_now": "The introduction of ClinTRACE proves there is active demand for longitudinal clinical reasoning data that captures expert decision-making before outcomes are known.",
@@ -774,7 +774,7 @@
           "specificity": 4,
           "confidence": "high",
           "disconfirming": "If the lab is exclusively focused on retrospective administrative data and does not train models on prospective clinical judgment.",
-          "score": 0.3491
+          "score": 0.3437
         }
       ]
     },
@@ -805,7 +805,7 @@
           "specificity": 4,
           "confidence": "high",
           "disconfirming": "If the lab only trains models on single-shot code generation datasets without multi-turn interactive workflows.",
-          "score": 0.3437
+          "score": 0.3385
         }
       ]
     },
@@ -836,7 +836,7 @@
           "specificity": 3,
           "confidence": "high",
           "disconfirming": "If Cohere is only running preference-based RLHF without verifiable rewards, this environment type is unneeded.",
-          "score": 0.1845
+          "score": 0.1817
         },
         {
           "id": "c97ded742f",
@@ -928,7 +928,7 @@
           "specificity": 3,
           "confidence": "low",
           "disconfirming": "OpenAI does not consider site reliability or microservice troubleshooting a relevant target domain for model capability benchmarks.",
-          "score": 0.2539
+          "score": 0.25
         }
       ]
     },
@@ -1005,7 +1005,7 @@
           "specificity": 3,
           "confidence": "high",
           "disconfirming": "If they have already built an internal evaluation framework that fully covers generalization and reward hacking detection, they will not buy external benchmarks.",
-          "score": 0.1845
+          "score": 0.1817
         }
       ]
     },
