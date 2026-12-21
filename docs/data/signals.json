@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-20T05:26:58+00:00",
-    "run_url": "https://github.com/NiteeshPutla/lab-demand-radar/actions/runs/50585935631",
+    "generated_at": "2026-12-21T05:59:34+00:00",
+    "run_url": "https://github.com/NiteeshPutla/lab-demand-radar/actions/runs/50739327220",
     "model": "gemini-3.8-flash",
     "labs": [
       "OpenAI",
@@ -23,15 +23,15 @@
       "queries": 43,
       "documents": 233,
       "documents_after_filter": 22,
-      "signals_extracted": 24,
+      "signals_extracted": 29,
       "quotes_rejected": 0,
       "attributions_corrected": 0,
       "below_specificity": 0,
-      "signals_verified": 24,
-      "signals_mapped": 24,
+      "signals_verified": 29,
+      "signals_mapped": 29,
       "opportunities": 18,
       "deep_dives": 5,
-      "agent_steps": 32,
+      "agent_steps": 27,
       "agent_searches": 12,
       "agent_evidence_verified": 2,
       "agent_quotes_rejected": 0,
@@ -163,47 +163,77 @@
   },
   "opportunities": [
     {
-      "id": "0415d3011b",
+      "id": "6f80a62c72",
       "lab": "Unattributed",
       "tier": null,
       "domain": "healthcare",
-      "product": "evaluation",
-      "score": 59,
-      "headline": "Professional-competence clinical benchmark spanning multiple risk tiers with automated binary safety gates for compliance and risk management.",
-      "buyer": "AI safety and alignment team",
-      "why_now": "The establishment of PACE-Bench Track 2 demonstrates that labs are actively building multi-tier clinical risk evaluations with strict safety gates.",
-      "opener": "Your work on PACE-Bench Track 2 highlights the vital role of binary safety and compliance gates in clinical exercise prescription. We build rigorous professional-competence evaluations with verifiable grading across diverse risk tiers.",
-      "confidence": "high",
-      "signal_count": 2,
+      "product": "expert_decision_data",
+      "score": 73,
+      "headline": "Multi-turn clinical deliberation traces capturing senior physicians identifying, challenging, and correcting erroneous clinical hypotheses while maintaining professional collaborative alignment.",
+      "buyer": "clinical alignment / post-training team",
+      "why_now": "Frontier clinical models exhibit critical collaborative failure modes during interactions, specifically sycophancy toward incorrect clinician hypotheses or obstruction of correct ones.",
+      "opener": "Evaluations via MedCOBE demonstrate that LLMs frequently succumb to sycophancy when clinicians pose incorrect hypotheses or obstruct correct clinical deductions. We provide expert decision traces of physicians constructively challenging and resolving incorrect clinical hypotheses in multi-turn discussions.",
+      "confidence": "medium",
+      "signal_count": 4,
       "signals": [
         {
-          "id": "a577c31a64",
-          "url": "http://arxiv.org/abs/2612.28470v1",
-          "title": "PACE-Bench: Evaluating Large Language Models on Exercise Science Reasoning and Safe Clinical Exercise Prescription",
-          "published": "2026-12-17",
+          "id": "b897e1ce25",
+          "url": "http://arxiv.org/abs/2612.30989v1",
+          "title": "MedCOBE: Diagnosing LLMs' Collaboration Failures before Clinical Deployment",
+          "published": "2026-12-18",
           "source_type": "eval_release",
           "origin": "arxiv",
-          "evidence_quote": "Track 2 covers 100 consultations across four clinical risk tiers, from routine and adapted plans to medical-clearance deferral and immediate refusal. A binary safety and compliance gate zeros responses with hard safety breaches or missing required single-turn actions.",
-          "observation": "The document introduces PACE-Bench Track 2, which evaluates clinical exercise prescription across four risk tiers with a binary safety and compliance gate.",
-          "inferred_need": "Suggests a demand for professional-competence evaluation benchmarks with rigorous safety gates and rubric-based grading for healthcare domains.",
+          "evidence_quote": "MedCOBE produces behavioral profiles that reveal each LLM's interaction tendencies associated with failed collaboration, i.e., frequent sycophancy towards incorrect clinician hypotheses or obstruction of correct ones.",
+          "observation": "Researchers developed an evaluation framework showing that LLMs suffer collaboration failures during interactive clinical decision-making, specifically exhibiting sycophancy toward wrong clinician hypotheses or obstruction of correct ones.",
+          "inferred_need": "Suggests a need for expert clinical decision data capturing realistic doctor-AI deliberation to train models to respectfully challenge erroneous physician hypotheses, as well as interactive clinical RL environments to mitigate sycophancy.",
           "specificity": 5,
-          "confidence": "high",
-          "disconfirming": "If the lab builds its own internal clinical benchmarks and has a strict policy against purchasing external evaluation data.",
-          "score": 0.4535
+          "confidence": "medium",
+          "disconfirming": "The lab intends to fix sycophancy purely through system prompting rather than fine-tuning on expert interaction traces.",
+          "score": 0.3402
         },
         {
-          "id": "8b195b0522",
-          "url": "http://arxiv.org/abs/2612.27408v1",
-          "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
-          "published": "2026-12-16",
+          "id": "99d792fcee",
+          "url": "http://arxiv.org/abs/2612.29148v1",
+          "title": "ClinTRACE: Benchmarking Clinical Reasoning as Evidence Accumulates",
+          "published": "2026-12-17",
           "source_type": "research_paper",
           "origin": "arxiv",
-          "evidence_quote": "On MedDialogRubrics, EviMem achieves a diagnostic Accuracy of 61.87%, outperforming Raw Experience by 5.80 percentage points.",
-          "observation": "The paper uses MedDialogRubrics to evaluate clinical diagnostic agents and measures performance via diagnostic Accuracy.",
-          "inferred_need": "Suggests a need for rigorous professional-competence evaluation benchmarks in the healthcare domain with rubric-based or verifiable grading.",
+          "evidence_quote": "To address this gap, we introduce ClinTRACE, a longitudinal clinical reasoning benchmark built from live, multi-expert discussions of real-world cases. Unlike retrospective rationales, these discussions capture physicians' reasoning before subsequent findings are revealed",
+          "observation": "The paper introduces ClinTRACE, a longitudinal clinical reasoning benchmark capturing multi-expert discussions of real-world cases before findings are revealed.",
+          "inferred_need": "Suggests a demand for expert decision data representing time-aligned clinical reasoning traces to train and evaluate models on professional judgment.",
           "specificity": 4,
           "confidence": "medium",
-          "disconfirming": "If MedDialogRubrics is maintained entirely in-house with no intention of licensing or integrating external benchmarks.",
+          "disconfirming": "The team finds synthetic multi-turn chain-of-thought distillation sufficient and is unwilling to purchase human expert clinical traces.",
+          "score": 0.2539
+        },
+        {
+          "id": "47077ef2c4",
+          "url": "http://arxiv.org/abs/2612.28470v2",
+          "title": "PACE-Bench: Evaluating Large Language Models on Exercise Science Reasoning and Safe Clinical Exercise Prescription",
+          "published": "2026-12-17",
+          "source_type": "research_paper",
+          "origin": "arxiv",
+          "evidence_quote": "Executable dosing and follow-up monitoring remain bottlenecks for all six models.",
+          "observation": "State-of-the-art models from multiple model families consistently struggle with executable physical activity dosing calculations and longitudinal follow-up monitoring.",
+          "inferred_need": "Suggests frontier labs training clinical and wellness models need expert decision data demonstrating how clinical exercise specialists calculate precise physiological doses and plan follow-up monitoring.",
+          "specificity": 4,
+          "confidence": "medium",
+          "disconfirming": "The lab addresses clinical dosing exclusively through external calculator APIs and hard-coded protocol tools rather than model reasoning.",
+          "score": 0.2539
+        },
+        {
+          "id": "2f47fb5f12",
+          "url": "http://arxiv.org/abs/2612.28470v2",
+          "title": "PACE-Bench: Evaluating Large Language Models on Exercise Science Reasoning and Safe Clinical Exercise Prescription",
+          "published": "2026-12-17",
+          "source_type": "research_paper",
+          "origin": "arxiv",
+          "evidence_quote": "DeepSeek-V4.1-Flash (89.22) and GPT-5.5 (88.56) earn the highest raw prescription scores and attach unauthorized exercise plans in high-risk scenarios.",
+          "observation": "Top-performing LLMs generate unauthorized exercise plans in clinically high-risk scenarios that warrant medical refusal or deferral.",
+          "inferred_need": "Suggests AI developers require expert decision traces capturing clinical contraindication triage and refusal protocols to prevent harmful over-generation in medical contexts.",
+          "specificity": 4,
+          "confidence": "medium",
+          "disconfirming": "The lab relies solely on heuristic keyword filters and safety guardrails to block unauthorized outputs rather than training clinical judgment into model weights.",
           "score": 0.2539
         }
       ],
@@ -216,57 +246,44 @@
         "steps": [
           {
             "n": 1,
-            "tool": "search_web",
-            "reasoning": "Searching the web for clinical benchmarks and safety gates to find independent evidence.",
+            "tool": "search_arxiv",
+            "reasoning": "Search arxiv for MedCOBE to identify the authors and lab context.",
             "args": {
-              "query": "clinical benchmark risk tiers safety gates healthcare evaluation"
+              "query": "MedCOBE clinical collaboration"
             },
-            "observation": "error: search_web failed (HTTP 432 from https://api.tavily.com/search: {\"detail\":{\"error\":\"This request exceeds your plan's set usage limit. Pleas). Try a different action."
+            "observation": "[d1] 2026-12-18 | MedCOBE: Diagnosing LLMs' Collaboration Failures before Clinical Deployment (already in the opportunity's evidence)\n    MedCOBE: Diagnosing LLMs' Collaboration Failures before Clinical Deployment Large language models are increasingly deployed as collaborative partners in the clinical domain, supporting clinicians through interaction. Yet"
           },
           {
             "n": 2,
             "tool": "search_arxiv",
-            "reasoning": "Searching the arXiv for recent clinical benchmark papers from the lab.",
+            "reasoning": "Search arXiv for ClinTRACE to see who authored it and find related papers or read ClinTRACE to see its context.",
             "args": {
-              "query": "clinical benchmark risk tiers safety gates healthcare evaluation"
+              "query": "ClinTRACE clinical reasoning benchmark"
             },
-            "observation": "[d1] 2025-11-25 | InvisibleBench: A Deployment Gate for Caregiving Relationship AI\n    InvisibleBench: A Deployment Gate for Caregiving Relationship AI InvisibleBench is a deployment gate for caregiving-relationship AI, evaluating 3-20+ turn interactions across five dimensions: Safety, Compliance, Trauma-I"
+            "observation": "[d2] 2026-12-17 | ClinTRACE: Benchmarking Clinical Reasoning as Evidence Accumulates (already in the opportunity's evidence)\n    ClinTRACE: Benchmarking Clinical Reasoning as Evidence Accumulates AI-assisted clinical decision support requires large language models (LLMs) to reason and make decisions as evidence accumulates, rather than merely pred"
           },
           {
             "n": 3,
-            "tool": "read",
-            "reasoning": "Read the arXiv paper to find direct evidence of the lab using clinical risk tiers and safety gates for evaluation.",
-            "args": {
-              "doc_id": "d1",
-              "focus": "Safety, Compliance, Trauma"
-            },
-            "observation": "[d1] InvisibleBench: A Deployment Gate for Caregiving Relationship AI\nhttp://arxiv.org/abs/2511.20733v1\n...InvisibleBench: A Deployment Gate for Caregiving Relationship AI InvisibleBench is a deployment gate for caregiving-relationship AI, evaluating 3-20+ turn interactions across five dimensions: Safety, Compliance, Trauma-Informed Design, Belonging/Cultural Fitness, and Memory. The benchmark inc"
-          },
-          {
-            "n": 4,
-            "tool": "record_evidence",
-            "reasoning": "Recording exact quote showing the lab's need for a clinical deployment gate and safety benchmark.",
-            "args": {
-              "doc_id": "d1",
-              "quote": "InvisibleBench is a deployment gate for caregiving-relationship AI, evaluating 3-20+ turn interactions across five dimensions: Safety, Compliance, Trauma-Informed Design, Belonging/Cultural Fitness, and Memory.",
-              "stance": "supports",
-              "verdict": "corroborated"
-            },
-            "observation": "REJECTED: this page never names Unattributed, so it isn't evidence about them."
-          },
-          {
-            "n": 5,
             "tool": "search_arxiv",
-            "reasoning": "We need to search arxiv specifically for papers mentioning the lab or author affiliations connected to the previous evidence to confirm the lab's need.",
+            "reasoning": "Search arxiv for recent research on clinical sycophancy, deliberation, or multi-turn clinical reasoning to find strong independent evidence.",
             "args": {
-              "query": "EviMem clinical risk tiers safety gates healthcare evaluation"
+              "query": "clinical sycophancy multi-turn physician hypothesis"
             },
             "observation": "no results."
           },
           {
-            "n": 6,
+            "n": 4,
+            "tool": "search_web",
+            "reasoning": "Searching the web for papers and lab initiatives on multi-turn clinical deliberation traces and physician hypothesis correction.",
+            "args": {
+              "query": "clinical reasoning sycophancy multi-turn physician collaboration benchmark dataset"
+            },
+            "observation": "error: search_web failed (HTTP 432 from https://api.tavily.com/search: {\"detail\":{\"error\":\"This request exceeds your plan's set usage limit. Pleas). Try a different action."
+          },
+          {
+            "n": 5,
             "tool": "finish",
-            "reasoning": "Since search web failed and arxiv searches are not yielding specific lab evidence, I will conclude the search as inconclusive.",
+            "reasoning": "Search budget is exhausted and no independent evidence could be retrieved beyond existing citations.",
             "args": {
               "verdict": "inconclusive"
             },
@@ -274,142 +291,272 @@
           }
         ],
         "evidence": [],
-        "searches": 3,
+        "searches": 4,
         "quotes_rejected": 0
       }
     },
     {
-      "id": "6be178cb16",
-      "lab": "OpenAI",
-      "tier": "frontier",
-      "domain": "software_engineering",
-      "product": "expert_decision_data",
-      "score": 45,
-      "headline": "Gold-standard decision traces curated by senior practitioners capturing complex tradeoff evaluations and risk-identification steps in multi-turn autonomous tasks.",
-      "buyer": "Human Data and Alignment Team",
-      "why_now": "OpenAI is recruiting specifically to develop human data campaigns and gold sets that ground the measurement and evaluation of emerging behaviors and risks.",
-      "opener": "I saw OpenAI is hiring to develop human data campaigns and gold sets for measuring emerging behaviors and risks. We supply expert-generated decision traces and curated gold sets designed to ground rigorous capability and risk evaluations.",
-      "confidence": "high",
-      "signal_count": 2,
+      "id": "0415d3011b",
+      "lab": "Unattributed",
+      "tier": null,
+      "domain": "healthcare",
+      "product": "evaluation",
+      "score": 60,
+      "headline": "Interactive clinical collaboration evaluation sandbox that assesses multi-turn clinician-AI diagnostic interaction and reaction to clinician input against expert-graded clinical rubrics.",
+      "buyer": "clinical AI evaluation team",
+      "why_now": "Static medical QA benchmarks fail to capture behavioral failure modes that occur in deployment-like interactive clinician-AI collaborations.",
+      "opener": "Static medical question answering does not surface the behavioral degradation that occurs during live clinician-AI interactions. We offer an interactive clinical simulation sandbox designed to evaluate how models react to clinician input throughout multi-turn workflows.",
+      "confidence": "medium",
+      "signal_count": 3,
       "signals": [
         {
-          "id": "a83d576b5b",
-          "url": "https://jobs.ashbyhq.com/openai/b5a022bb-f7a5-47d9-b5e8-9d1575493dcf",
-          "title": "Model Policy Manager, Agentic Safety - OpenAI",
-          "published": "2026-11-20",
-          "source_type": "job_posting",
-          "origin": "jobs",
-          "evidence_quote": "Develop human data campaigns and gold sets to ground measurement and evaluation of emerging behaviors and risks.",
-          "observation": "OpenAI is hiring for roles requiring the development of human data campaigns and gold sets to measure and evaluate emerging behaviors and risks in autonomous models.",
-          "inferred_need": "Suggests a demand for expert decision data and human-annotated training traces to evaluate and mitigate long-horizon model alignment risks.",
-          "specificity": 3,
-          "confidence": "high",
-          "disconfirming": "OpenAI conducts all human data campaigns and gold set generation through in-house staff or existing exclusive workforce partnerships.",
-          "score": 0.378
+          "id": "82e35dca3c",
+          "url": "http://arxiv.org/abs/2612.30989v1",
+          "title": "MedCOBE: Diagnosing LLMs' Collaboration Failures before Clinical Deployment",
+          "published": "2026-12-18",
+          "source_type": "eval_release",
+          "origin": "arxiv",
+          "evidence_quote": "MedCOBE, a simulation sandbox that evaluates LLMs via deployment-like clinician-AI interactions. MedCOBE quantifies LLMs' interaction behavior: ability to properly react to clinician input in interaction",
+          "observation": "Researchers built MedCOBE, a simulation sandbox that assesses model interaction behavior and multi-turn decision accuracy during clinician-AI collaboration rather than relying on static MedQA-style benchmarks.",
+          "inferred_need": "Suggests an industry need for interactive clinical evaluation environments and simulation benchmarks to assess human-AI clinical workflow performance prior to real-world deployment.",
+          "specificity": 4,
+          "confidence": "medium",
+          "disconfirming": "The lab focuses purely on back-office medical coding and documentation without deploying conversational clinical decision support.",
+          "score": 0.2721
         },
         {
-          "id": "88135695f9",
-          "url": "https://jobs.ashbyhq.com/openai/4acc3515-887f-4bc9-8c2a-00f36ae480c3",
-          "title": "Research Engineer/Research Scientist-Post Training - OpenAI",
-          "published": "2026-06-25",
-          "source_type": "job_posting",
-          "origin": "jobs",
-          "evidence_quote": "We define the capabilities our models should have, build the training signals that teach those abilities, and run the experiments that make them real. Our work spans reinforcement learning, model behavior and alignment, reasoning, coding, and agentic capabilities such as tool use, computer use, and long-horizon execution.",
-          "observation": "The Post-Training team at OpenAI builds training signals and runs experiments covering reinforcement learning, reasoning, coding, tool use, computer use, and long-horizon execution.",
-          "inferred_need": "Suggests a need for expert decision data and reinforcement learning environments to support long-horizon task execution and tool use training.",
+          "id": "b9153f3d4e",
+          "url": "http://arxiv.org/abs/2612.28470v2",
+          "title": "PACE-Bench: Evaluating Large Language Models on Exercise Science Reasoning and Safe Clinical Exercise Prescription",
+          "published": "2026-12-17",
+          "source_type": "eval_release",
+          "origin": "arxiv",
+          "evidence_quote": "Track 2 covers 100 consultations across four clinical risk tiers, from routine and adapted plans to medical-clearance deferral and immediate refusal. A binary safety and compliance gate zeros responses with hard safety breaches or missing required single-turn actions.",
+          "observation": "PACE-Bench introduces an evaluation framework covering four clinical risk tiers with binary gating that zeros scores for hard safety violations or omitted mandatory clinical triage actions.",
+          "inferred_need": "Suggests labs building healthcare agents need professional-competence evaluations with strict safety gates to detect when models inappropriately prescribe intervention instead of deferring or refusing.",
           "specificity": 4,
-          "confidence": "high",
-          "disconfirming": "The team is prioritizing purely synthetic self-play trajectories rather than expert human decision traces for training long-horizon tool and computer use.",
-          "score": 0.12
+          "confidence": "medium",
+          "disconfirming": "The target lab builds purely informational health search assistants rather than conversational clinical consultation agents subject to triage gating.",
+          "score": 0.268
+        },
+        {
+          "id": "632c377cb2",
+          "url": "http://arxiv.org/abs/2612.30413v1",
+          "title": "Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents",
+          "published": "2026-12-18",
+          "source_type": "research_paper",
+          "origin": "arxiv",
+          "evidence_quote": "On MedQA, single-agent frameworks drop from $85.0\\%$ to $39.8\\%$, multi-agents drop from $84.6\\%$ to $46.4\\%$. This reduction in deterioration is backed by the higher fraction of patient facts uncovered through conversations.",
+          "observation": "Clinical LLMs experience a performance collapse when moving from static exam MCQs to multi-turn conversational history taking and free-text diagnosis across 1,389 cases.",
+          "inferred_need": "Suggests a demand for multi-turn interactive clinical evaluation benchmarks and expert decision traces that capture how physicians probe patient history and reach differential diagnoses.",
+          "specificity": 4,
+          "confidence": "medium",
+          "disconfirming": "The model team only evaluates clinical competency using multiple-choice medical board examination benchmarks.",
+          "score": 0.2578
         }
       ],
       "deep_dive": {
-        "verdict": "corroborated",
-        "claimed_verdict": "corroborated",
+        "verdict": "inconclusive",
+        "claimed_verdict": "inconclusive",
         "verdict_adjusted": false,
         "summary": "",
         "finished": true,
         "steps": [
           {
             "n": 1,
-            "tool": "search_job_board",
-            "reasoning": "Search OpenAI job board for software engineering roles focused on expert data or human data collection.",
+            "tool": "search_arxiv",
+            "reasoning": "Search for MedCOBE to identify the lab or authors behind this healthcare evaluation work.",
             "args": {
-              "query": "software engineering human data expert"
+              "query": "MedCOBE clinician-AI simulation sandbox"
             },
-            "observation": "[d1] 2026-01-23 | Software Engineer, Research - Human Data - OpenAI\n    ABOUT THE TEAM OpenAI’s mission is to ensure that artificial general intelligence (AGI) benefits all of humanity. A key part of achieving that mission is training models that deeply understand and reflect human preferenc\n[d2] 2026-10-02 | Strategic Sourcing Lead, Professional Services – Human Data - OpenAI\n    ABOUT THE TEAM O"
+            "observation": "[d1] 2026-12-18 | MedCOBE: Diagnosing LLMs' Collaboration Failures before Clinical Deployment (already in the opportunity's evidence)\n    MedCOBE: Diagnosing LLMs' Collaboration Failures before Clinical Deployment Large language models are increasingly deployed as collaborative partners in the clinical domain, supporting clinicians through interaction. Yet"
           },
           {
             "n": 2,
-            "tool": "read",
-            "reasoning": "Read the Strategic Sourcing Lead job description to see how OpenAI sources external human data.",
+            "tool": "search_arxiv",
+            "reasoning": "Search arxiv for recent benchmarks on multi-turn clinician-AI interactive evaluation to see which labs are working on or already built this.",
             "args": {
-              "doc_id": "d2"
+              "query": "clinical multi-turn interactive evaluation rubric benchmark"
             },
-            "observation": "[d2] Strategic Sourcing Lead, Professional Services – Human Data - OpenAI\nhttps://jobs.ashbyhq.com/openai/ba36fd95-2474-4986-98a6-5280c4e41bd3\n...ABOUT THE TEAM OpenAI Finance helps ensure the organization is positioned for long-term success as we pursue our mission. The Strategic Sourcing & Procurement team enables OpenAI to scale responsibly, securely, and at speed by helping teams choose the ri"
+            "observation": "[d2] 2026-12-11 | Beyond Single-Turn Safety: Evaluating Privacy and Documentation Boundaries in Multi-Turn Clinical AI Interacti\n    Beyond Single-Turn Safety: Evaluating Privacy and Documentation Boundaries in Multi-Turn Clinical AI Interactions Language models are increasingly considered for internal healthcare work such as documentation, care coord\n[d3] 2026-10-15 | MindEval2: Clinically Ground"
           },
           {
             "n": 3,
             "tool": "read",
-            "reasoning": "Read d1 to see the research and training signal focus for the Human Data software engineering role.",
+            "reasoning": "Let's inspect ClinDEF to see whether it provides independent evidence regarding interactive clinical evaluation rubrics and dynamic multi-turn benchmarks.",
             "args": {
-              "doc_id": "d1"
+              "doc_id": "d4",
+              "focus": "dynamic"
             },
-            "observation": "[d1] Software Engineer, Research - Human Data - OpenAI\nhttps://jobs.ashbyhq.com/openai/4d6a5951-9838-434c-830a-22cb938ea228\n...ABOUT THE TEAM OpenAI’s mission is to ensure that artificial general intelligence (AGI) benefits all of humanity. A key part of achieving that mission is training models that deeply understand and reflect human preferences — the Human Data team is at the heart of that effo"
+            "observation": "[d4] ClinDEF: A Dynamic Evaluation Framework for Large Language Models in Clinical Reasoning\nhttp://arxiv.org/abs/2512.23440v1\n...ClinDEF: A Dynamic Evaluation Framework for Large Language Models in Clinical Reasoning Clinical diagnosis begins with doctor-patient interaction, during which physicians iteratively gather information, determine examination and refine differential diagnosis through pat"
           },
           {
             "n": 4,
-            "tool": "read",
-            "reasoning": "Read d2 to see how OpenAI sources human data vendors and services.",
+            "tool": "record_evidence",
+            "reasoning": "Record evidence from ClinDEF highlighting that static question-answering benchmarks poorly represent clinical reasoning compared to dynamic interactive dialogue evaluation.",
             "args": {
-              "doc_id": "d2",
-              "focus": "Sourcing"
+              "doc_id": "d4",
+              "quote": "This dynamic clinical-reasoning process is poorly represented by existing LLM benchmarks that focus on static question-answering.",
+              "stance": "supports",
+              "verdict": "corroborated"
             },
-            "observation": "[d2] Strategic Sourcing Lead, Professional Services – Human Data - OpenAI\nhttps://jobs.ashbyhq.com/openai/ba36fd95-2474-4986-98a6-5280c4e41bd3\n...ABOUT THE TEAM OpenAI Finance helps ensure the organization is positioned for long-term success as we pursue our mission. The Strategic Sourcing & Procurement team enables OpenAI to scale responsibly, securely, and at speed by helping teams choose the ri"
+            "observation": "REJECTED: this page never names Unattributed, so it isn't evidence about them."
           },
           {
             "n": 5,
-            "tool": "read",
-            "reasoning": "Read d3 to see specific requirements and responsibilities around expert human data programs.",
+            "tool": "search_job_board",
+            "reasoning": "Since the evidence was rejected because it doesn't mention the lab name, I will search for the lab's specific hiring or research pages.",
             "args": {
-              "doc_id": "d3",
-              "focus": "About the Team"
+              "query": "clinical evaluation sandbox"
             },
-            "observation": "[d3] Data Program Manager, Human Data - OpenAI\nhttps://jobs.ashbyhq.com/openai/932c9cc1-c542-4f67-8d0d-443de87b8213\n...About the Team The Human Data team turns human feedback into reliable signals for training and evaluation. We design and run end-to-end programs that capture the depth of human intent behind everyday and high-stakes uses of our models. Our remit spans bespoke data campaigns, scala"
+            "observation": "Unattributed has no public job-board feed. Use search_web instead."
           },
           {
             "n": 6,
-            "tool": "record_evidence",
-            "reasoning": "Record evidence from the Data Program Manager role showing OpenAI actively partners with external vendors for human data collection campaigns.",
+            "tool": "search_web",
+            "reasoning": "Since job board is unavailable, we search the web for independent evidence about the lab's interest in clinical evaluation sandboxes.",
             "args": {
-              "doc_id": "d3",
-              "quote": "You will be a key interface between our external vendors and AI trainers, ensuring human data campaigns are successfully completed.",
-              "stance": "supports"
+              "query": "clinical evaluation sandbox LLM interactive simulation benchmark"
             },
-            "observation": "VERIFIED and recorded (1 piece(s) of evidence so far)."
+            "observation": "error: search_web failed (HTTP 432 from https://api.tavily.com/search: {\"detail\":{\"error\":\"This request exceeds your plan's set usage limit. Pleas). Try a different action."
           },
           {
             "n": 7,
             "tool": "finish",
-            "reasoning": "We have corroborated OpenAI's active procurement and scaling of vendor-provided human data campaigns for training and evaluation.",
+            "reasoning": "Since searches and budget are exhausted and previous evidence could not be linked directly to a specific named lab, we conclude with an inconclusive verdict.",
             "args": {
-              "verdict": "corroborated"
+              "verdict": "inconclusive"
             },
             "observation": "finished"
           }
         ],
-        "evidence": [
+        "evidence": [],
+        "searches": 4,
+        "quotes_rejected": 0
+      }
+    },
+    {
+      "id": "0fc59cc5a8",
+      "lab": "Unattributed",
+      "tier": null,
+      "domain": "software_engineering",
+      "product": "rl_environment",
+      "score": 44,
+      "headline": "Multi-language software engineering RL environment featuring multi-level difficulty expansions and isolated execution sandboxes with verifiable unit-test rewards calibrated to maximize nonzero reward variance.",
+      "buyer": "RL / post-training coding team",
+      "why_now": "Standard coding seeds suffer from zero reward variance during RL rollouts, whereas expanding verified seeds into multi-level difficulty tasks increases trainable instances by 102%.",
+      "opener": "Recent research reveals that expanding coding seeds into multi-level tasks increases trainable instances with nonzero reward variance from 108 to 218 across complete rollouts. We offer pre-built, stateful RL environments designed to maintain non-zero reward variance across seven languages.",
+      "confidence": "medium",
+      "signal_count": 2,
+      "signals": [
+        {
+          "id": "3219254d59",
+          "url": "http://arxiv.org/abs/2612.30583v1",
+          "title": "DeeperSWE: Same Repository, Deeper Tasks for Coding Agents",
+          "published": "2026-12-18",
+          "source_type": "research_paper",
+          "origin": "arxiv",
+          "evidence_quote": "For RL training, expanding 4,504 verified seeds from three open datasets yields 20,433 multi-level instances across seven languages (4.5$\\times$). On 363 sampled seeds with complete rollouts, trainable instances with nonzero reward variance rise from 108 to 218 (+102%).",
+          "observation": "Existing software engineering RL training sets suffer from lack of reward variance on localized tasks, requiring expansion into multi-difficulty environments with missing helper logic to double the number of trainable instances.",
+          "inferred_need": "Suggests teams training coding models require RL environments with calibrated difficulty curves and verifiable unit tests to prevent reward saturation and reward hacking.",
+          "specificity": 4,
+          "confidence": "medium",
+          "disconfirming": "The team relies entirely on synthetic self-play coding environments rather than real-world multi-language codebases for RL.",
+          "score": 0.2578
+        },
+        {
+          "id": "03cc5a2ec7",
+          "url": "http://arxiv.org/abs/2612.26814v1",
+          "title": "Ask2Solve: Teaching Coding Agents to Ask in Multi-Turn Conversations",
+          "published": "2026-12-16",
+          "source_type": "research_paper",
+          "origin": "arxiv",
+          "evidence_quote": "We present Ask2Solve, a pipeline that automatically converts SWE tasks into verified multi-turn conversations by moving the original requirement to a simulated user while preserving the original verification tests.",
+          "observation": "Researchers created an automated pipeline to synthesize 9,006 multi-turn software engineering dialogues with simulated user feedback and verification test harnesses.",
+          "inferred_need": "Suggests a demand for multi-turn expert decision data and interactive RL environments where coding agents practice active clarification, requirement elicitation, and step-by-step verification.",
+          "specificity": 4,
+          "confidence": "medium",
+          "disconfirming": "The team only trains single-turn code generation models and does not pursue multi-turn, interactive autonomous software engineering agents.",
+          "score": 0.25
+        }
+      ],
+      "deep_dive": {
+        "verdict": "inconclusive",
+        "claimed_verdict": "inconclusive",
+        "verdict_adjusted": false,
+        "summary": "",
+        "finished": true,
+        "steps": [
           {
-            "url": "https://jobs.ashbyhq.com/openai/932c9cc1-c542-4f67-8d0d-443de87b8213",
-            "title": "Data Program Manager, Human Data - OpenAI",
-            "published": "2026-08-19",
-            "source_type": "job_posting",
-            "quote": "You will be a key interface between our external vendors and AI trainers, ensuring human data campaigns are successfully completed.",
-            "stance": "supports",
-            "note": ""
+            "n": 1,
+            "tool": "search_web",
+            "reasoning": "Searching the web for the lab's recent software engineering RL environment papers or technical reports to confirm the need for multi-language sandbox environments.",
+            "args": {
+              "query": "multi-language software engineering RL environment isolated execution sandboxes verified unit-test rewards"
+            },
+            "observation": "error: search_web failed (HTTP 432 from https://api.tavily.com/search: {\"detail\":{\"error\":\"This request exceeds your plan's set usage limit. Pleas). Try a different action."
+          },
+          {
+            "n": 2,
+            "tool": "search_arxiv",
+            "reasoning": "Since search_web is unavailable due to plan limits, I will search arXiv directly to find evidence related to multi-language software engineering RL environments and verifiable rewards.",
+            "args": {
+              "query": "multi-language software engineering RL environment verified unit-test rewards"
+            },
+            "observation": "[d1] 2026-04-06 | Synthetic Sandbox for Training Machine Learning Engineering Agents\n    Synthetic Sandbox for Training Machine Learning Engineering Agents As large language model agents advance beyond software engineering (SWE) tasks toward machine learning engineering (MLE), verifying agent behavior become\n[d2] 2025-06-13 | Agent-RLVR: Training Software Engineering Agents via Guidance and Enviro"
+          },
+          {
+            "n": 3,
+            "tool": "read",
+            "reasoning": "I will read the abstract of the arXiv paper discussing synthetic sandboxes for training agents to find evidence supporting the need for isolated execution sandboxes and verifiable rewards.",
+            "args": {
+              "doc_id": "d1"
+            },
+            "observation": "[d1] Synthetic Sandbox for Training Machine Learning Engineering Agents\nhttp://arxiv.org/abs/2604.04872v1\n...Synthetic Sandbox for Training Machine Learning Engineering Agents As large language model agents advance beyond software engineering (SWE) tasks toward machine learning engineering (MLE), verifying agent behavior becomes orders of magnitude more expensive: while SWE tasks can be verified v"
+          },
+          {
+            "n": 4,
+            "tool": "read",
+            "reasoning": "I will read the abstract of d2 to find more evidence about RL environments and verifiable rewards for software engineering.",
+            "args": {
+              "doc_id": "d2"
+            },
+            "observation": "[d2] Agent-RLVR: Training Software Engineering Agents via Guidance and Environment Rewards\nhttp://arxiv.org/abs/2506.11425v2\n...Agent-RLVR: Training Software Engineering Agents via Guidance and Environment Rewards Reinforcement Learning from Verifiable Rewards (RLVR) has been widely adopted as the de facto method for enhancing the reasoning capabilities of large language models and has demonstrate"
+          },
+          {
+            "n": 5,
+            "tool": "read",
+            "reasoning": "I will read d2 fully and record the exact quote about training software engineering agents via environment rewards and unit tests.",
+            "args": {
+              "doc_id": "d2",
+              "focus": "unit tests"
+            },
+            "observation": "[d2] Agent-RLVR: Training Software Engineering Agents via Guidance and Environment Rewards\nhttp://arxiv.org/abs/2506.11425v2\n...ions, emulate a teacher's guidance, enabling the agent to navigate difficult solution spaces and promotes active self-improvement via additional environment exploration. In the Agent-RLVR training loop, agents first attempt to solve tasks to produce initial trajectories, "
+          },
+          {
+            "n": 6,
+            "tool": "record_evidence",
+            "reasoning": "Record evidence supporting the use of unit tests and RL environments for software engineering agents.",
+            "args": {
+              "doc_id": "d2",
+              "quote": "In the Agent-RLVR training loop, agents first attempt to solve tasks to produce initial trajectories, which are then validated by unit tests and supplemented with agent guidance.",
+              "stance": "supports",
+              "verdict": "corroborated"
+            },
+            "observation": "REJECTED: this page never names Unattributed, so it isn't evidence about them."
+          },
+          {
+            "n": 7,
+            "tool": "finish",
+            "reasoning": "Since external papers do not name the specific lab, we will finish with inconclusive as we lack direct first-hand evidence for Unattributed.",
+            "args": {
+              "verdict": "inconclusive"
+            },
+            "observation": "finished"
           }
         ],
-        "searches": 1,
+        "evidence": [],
+        "searches": 2,
         "quotes_rejected": 0
       }
     },
@@ -419,11 +566,11 @@
       "tier": "frontier",
       "domain": "software_engineering",
       "product": "rl_environment",
-      "score": 37,
-      "headline": "Interactive desktop and CLI agent environment simulating real-world software workflows with automated failure-mode telemetry and verifiable execution rewards.",
-      "buyer": "Agent Environments and Evaluations Team",
-      "why_now": "OpenAI is actively hiring engineers to build environments and evals specifically designed to expose model failures and convert them into training data.",
-      "opener": "OpenAI's job posting highlights a focus on building evals and environments that expose model failures to drive training data and product fixes. We provide interactive agent environments that systematically stress-test agent execution and surface failure modes for downstream training.",
+      "score": 39,
+      "headline": "Interactive desktop OS and browser sandbox environment designed to surface edge-case failures across multi-step agent workflows with automated state verification rewards.",
+      "buyer": "Agent evals and environments team",
+      "why_now": "OpenAI is actively hiring to build evals and environments that expose agentic model failures to feed directly into training pipelines.",
+      "opener": "Noticed you are hiring to build environments and evals that expose the next set of agent model failures. We build stateful desktop and web execution environments designed specifically to uncover agent failure modes with verifiable programmatic rewards.",
       "confidence": "high",
       "signal_count": 2,
       "signals": [
@@ -439,23 +586,23 @@
           "inferred_need": "Suggests a demand for interactive RL environments and professional-competence benchmarks specifically designed for computer use and agentic task evaluation.",
           "specificity": 4,
           "confidence": "high",
-          "disconfirming": "OpenAI only builds failure-inducing simulation environments internally on top of their proprietary desktop runtime.",
-          "score": 0.3078
+          "disconfirming": "OpenAI already has end-to-end proprietary infrastructure for computer use simulation and chooses strictly not to use external execution sandboxes.",
+          "score": 0.3031
         },
         {
-          "id": "33a019df2a",
+          "id": "88135695f9",
           "url": "https://jobs.ashbyhq.com/openai/4acc3515-887f-4bc9-8c2a-00f36ae480c3",
           "title": "Research Engineer/Research Scientist-Post Training - OpenAI",
           "published": "2026-06-25",
           "source_type": "job_posting",
           "origin": "jobs",
-          "evidence_quote": "Develop and improve post-training methods and systems, including reinforcement learning, data mixtures, synthetic data, reward signals, graders, and training pipelines.",
-          "observation": "The role involves developing post-training systems including reinforcement learning, synthetic data, reward signals, and graders.",
-          "inferred_need": "Suggests an internal requirement for advanced reward models and programmatic or rubric-based grading frameworks for reinforcement learning.",
-          "specificity": 3,
+          "evidence_quote": "We define the capabilities our models should have, build the training signals that teach those abilities, and run the experiments that make them real. Our work spans reinforcement learning, model behavior and alignment, reasoning, coding, and agentic capabilities such as tool use, computer use, and long-horizon execution.",
+          "observation": "The Post-Training team at OpenAI builds training signals and runs experiments covering reinforcement learning, reasoning, coding, tool use, computer use, and long-horizon execution.",
+          "inferred_need": "Suggests a need for expert decision data and reinforcement learning environments to support long-horizon task execution and tool use training.",
+          "specificity": 4,
           "confidence": "high",
-          "disconfirming": "OpenAI relies entirely on learned reward models rather than programmatic or environment-based reward signals for post-training RL.",
-          "score": 0.09
+          "disconfirming": "OpenAI relies entirely on internally generated synthetic environments for all long-horizon RL workflows.",
+          "score": 0.12
         }
       ],
       "deep_dive": {
@@ -468,37 +615,36 @@
           {
             "n": 1,
             "tool": "search_job_board",
-            "reasoning": "Search OpenAI job board for agent environments or software engineering RL environments.",
+            "reasoning": "I will search OpenAI's job board for roles related to interactive environments and browser agents to find more first-hand evidence.",
             "args": {
-              "query": "software engineering environment reinforcement learning agent"
+              "query": "browser sandbox environment agent"
             },
-            "observation": "[d1] 2026-08-13 | Machine Learning Engineer, API Multicloud - OpenAI\n    ABOUT THE TEAM OpenAI’s API Multicloud team is responsible for extending OpenAI’s API platform into strategic cloud environments, starting with AWS https://openai.com/index/openai-on-aws/. The team’s mission is to distri\n[d2] 2026-10-19 | Agent Post-Training, Computer Use Research - OpenAI (already in the opportunity's eviden"
+            "observation": "[d1] 2026-10-19 | Agent Post-Training, Computer Use Research - OpenAI (already in the opportunity's evidence)\n    ABOUT THE TEAM The Agent Post-Training team creates the frontier agents OpenAI ships to the world. We are training the models behind our agents in Codex, ChatGPT, the API, and other frontier products: persistent, proacti\n[d2] 2026-05-15 | AI Systems Engineer, Codex Agents - OpenAI\n    "
           },
           {
             "n": 2,
             "tool": "read",
-            "reasoning": "Read d5 which directly discusses sandboxed compute environments for models running code and learning from results.",
+            "reasoning": "I will read job document d2 to find details about building agent harnesses and environments.",
             "args": {
-              "doc_id": "d5"
+              "doc_id": "d2"
             },
-            "observation": "[d5] Software Engineer, Research Sandboxing - OpenAI\nhttps://jobs.ashbyhq.com/openai/c1316397-25bb-4add-9e9d-0e3ea8ba929a\n...About the Team AI models need more than training compute: they need environments where they can run code, use tools, interact with software, and learn from the results. Our team builds the sandboxed compute platform that makes this possible across OpenAI’s research. We work "
+            "observation": "[d2] AI Systems Engineer, Codex Agents - OpenAI\nhttps://jobs.ashbyhq.com/openai/de06790a-7243-4e33-a6f1-e7bd34009588\n...AI Systems Engineer - Codex Core Agents About The Team The Codex Core Agents team builds the agent harness that turns model capability into real-world action. We own the systems around the model: prompting and interpreting model outputs, executing actions safely in real environme"
           },
           {
             "n": 3,
             "tool": "record_evidence",
-            "reasoning": "OpenAI's Research Sandboxing role explicitly states the need to build execution environments where models can run code, use tools, and learn via reinforcement learning.",
+            "reasoning": "Record evidence from d2 showing OpenAI builds sandboxing, orchestration, and execution loops for agents in development environments.",
             "args": {
-              "doc_id": "d5",
-              "quote": "We work closely with researchers to build and scale the execution environments behind reinforcement learning, evaluations, and synthetic data generation. These environments range from a single code execution sandbox to complex sessions spanning multiple VMs across different hardware platforms.",
-              "stance": "supports",
-              "verdict": "corroborated"
+              "doc_id": "d2",
+              "quote": "Build sandboxing, isolation, orchestration, state, and workflow infrastructure for agents operating in real development environments.",
+              "stance": "supports"
             },
             "observation": "VERIFIED and recorded (1 piece(s) of evidence so far)."
           },
           {
             "n": 4,
             "tool": "finish",
-            "reasoning": "We have verified independent first-hand evidence from OpenAI's Research Sandboxing job posting confirming their need and active development of RL execution environments.",
+            "reasoning": "I have successfully recorded a strong piece of evidence supporting the offering from an OpenAI job description.",
             "args": {
               "verdict": "corroborated"
             },
@@ -507,11 +653,103 @@
         ],
         "evidence": [
           {
-            "url": "https://jobs.ashbyhq.com/openai/c1316397-25bb-4add-9e9d-0e3ea8ba929a",
-            "title": "Software Engineer, Research Sandboxing - OpenAI",
-            "published": "2025-05-30",
+            "url": "https://jobs.ashbyhq.com/openai/de06790a-7243-4e33-a6f1-e7bd34009588",
+            "title": "AI Systems Engineer, Codex Agents - OpenAI",
+            "published": "2026-05-15",
             "source_type": "job_posting",
-            "quote": "We work closely with researchers to build and scale the execution environments behind reinforcement learning, evaluations, and synthetic data generation. These environments range from a single code execution sandbox to complex sessions spanning multiple VMs across different hardware platforms.",
+            "quote": "Build sandboxing, isolation, orchestration, state, and workflow infrastructure for agents operating in real development environments.",
+            "stance": "supports",
+            "note": ""
+          }
+        ],
+        "searches": 1,
+        "quotes_rejected": 0
+      }
+    },
+    {
+      "id": "6be178cb16",
+      "lab": "OpenAI",
+      "tier": "frontier",
+      "domain": "software_engineering",
+      "product": "expert_decision_data",
+      "score": 37,
+      "headline": "Curated gold-set decision traces of senior engineers navigating ambiguous software security vulnerabilities and complex system failures to identify emerging autonomous risks.",
+      "buyer": "Model alignment and safety evaluation team",
+      "why_now": "OpenAI is hiring specialists to build human data campaigns and gold sets measuring emerging behaviors and autonomous risks.",
+      "opener": "I saw your team is spinning up human data campaigns to establish gold sets for measuring emerging behaviors and risks. We produce senior practitioner decision traces covering counterfactual actions and risk trade-offs to serve as high-signal evaluation baselines.",
+      "confidence": "high",
+      "signal_count": 1,
+      "signals": [
+        {
+          "id": "a83d576b5b",
+          "url": "https://jobs.ashbyhq.com/openai/b5a022bb-f7a5-47d9-b5e8-9d1575493dcf",
+          "title": "Model Policy Manager, Agentic Safety - OpenAI",
+          "published": "2026-11-20",
+          "source_type": "job_posting",
+          "origin": "jobs",
+          "evidence_quote": "Develop human data campaigns and gold sets to ground measurement and evaluation of emerging behaviors and risks.",
+          "observation": "OpenAI is hiring for roles requiring the development of human data campaigns and gold sets to measure and evaluate emerging behaviors and risks in autonomous models.",
+          "inferred_need": "Suggests a demand for expert decision data and human-annotated training traces to evaluate and mitigate long-horizon model alignment risks.",
+          "specificity": 3,
+          "confidence": "high",
+          "disconfirming": "The human data campaigns are strictly operationalized internally using their own dedicated in-house annotation pipelines.",
+          "score": 0.3722
+        }
+      ],
+      "deep_dive": {
+        "verdict": "corroborated",
+        "claimed_verdict": "corroborated",
+        "verdict_adjusted": false,
+        "summary": "OpenAI actively hires for building evaluation pipelines and human data campaigns, corroborating the need for expert decision data and gold sets.",
+        "finished": true,
+        "steps": [
+          {
+            "n": 1,
+            "tool": "search_job_board",
+            "reasoning": "Search OpenAI job board for roles related to software engineering evaluation and expert decision traces to find direct evidence of their need.",
+            "args": {
+              "query": "software engineer evaluation gold set risk"
+            },
+            "observation": "[d1] 2025-05-30 | Software Engineer, Research Sandboxing - OpenAI\n    About the Team AI models need more than training compute: they need environments where they can run code, use tools, interact with software, and learn from the results. Our team builds the sandboxed compute platform that\n[d2] 2026-01-23 | Software Engineer, Research - Human Data - OpenAI\n    ABOUT THE TEAM OpenAI’s mission is to"
+          },
+          {
+            "n": 2,
+            "tool": "read",
+            "reasoning": "I will read the job description for the Research Human Data team to find specific evidence about human data campaigns and gold sets for evaluation.",
+            "args": {
+              "doc_id": "d2"
+            },
+            "observation": "[d2] Software Engineer, Research - Human Data - OpenAI\nhttps://jobs.ashbyhq.com/openai/4d6a5951-9838-434c-830a-22cb938ea228\n...ABOUT THE TEAM OpenAI’s mission is to ensure that artificial general intelligence (AGI) benefits all of humanity. A key part of achieving that mission is training models that deeply understand and reflect human preferences — the Human Data team is at the heart of that effo"
+          },
+          {
+            "n": 3,
+            "tool": "record_evidence",
+            "reasoning": "Record evidence from the Human Data job listing showing OpenAI builds feedback and evaluation pipelines for advanced models.",
+            "args": {
+              "doc_id": "d2",
+              "quote": "Build and maintain robust full-stack systems for feedback collection, data labeling, and evaluation pipelines, while maintaining high levels of security.",
+              "stance": "supports",
+              "verdict": "corroborated"
+            },
+            "observation": "VERIFIED and recorded (1 piece(s) of evidence so far)."
+          },
+          {
+            "n": 4,
+            "tool": "finish",
+            "reasoning": "We have recorded strong supporting evidence from OpenAI's job posting regarding data labeling and evaluation pipelines, so we can now finish and corroborate the opportunity.",
+            "args": {
+              "verdict": "corroborated"
+            },
+            "observation": "finished"
+          }
+        ],
+        "evidence": [
+          {
+            "url": "https://jobs.ashbyhq.com/openai/4d6a5951-9838-434c-830a-22cb938ea228",
+            "title": "Software Engineer, Research - Human Data - OpenAI",
+            "published": "2026-01-23",
+            "source_type": "job_posting",
+            "quote": "Build and maintain robust full-stack systems for feedback collection, data labeling, and evaluation pipelines, while maintaining high levels of security.",
             "stance": "supports",
             "note": ""
           }
@@ -547,265 +785,38 @@
           "specificity": 4,
           "confidence": "high",
           "disconfirming": "If their financial agent evaluation harness is already fully scoped and populated with proprietary internal test cases, they will not need external evaluation data.",
-          "score": 0.3616
-        }
-      ],
-      "deep_dive": {
-        "verdict": "inconclusive",
-        "claimed_verdict": "corroborated",
-        "verdict_adjusted": true,
-        "summary": "",
-        "finished": true,
-        "steps": [
-          {
-            "n": 1,
-            "tool": "search_job_board",
-            "reasoning": "Check Cohere's job board for roles focused on finance evaluation or domain-specific benchmark engineering.",
-            "args": {
-              "query": "evaluation finance"
-            },
-            "observation": "[d1] 2025-10-22 | Senior Research Scientist, Model Evaluation - Cohere\n    WHO ARE WE? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems. We’re training and deplo\n[d2] 2026-11-09 | Staff Software Engineer, Agentic Analytics - Cohere (already in the opportunity's evid"
-          },
-          {
-            "n": 2,
-            "tool": "read",
-            "reasoning": "Read d1 to see if the model evaluation role mentions finance or domain-specific benchmarks.",
-            "args": {
-              "doc_id": "d1"
-            },
-            "observation": "[d1] Senior Research Scientist, Model Evaluation - Cohere\nhttps://jobs.ashbyhq.com/cohere/830c613b-d4bf-4673-ab33-46ccc12cc415\n...WHO ARE WE? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems. We’re training and deploying frontier models for enterprises who are build"
-          },
-          {
-            "n": 3,
-            "tool": "search_job_board",
-            "reasoning": "Search Cohere's job board or web for financial evaluation benchmarks and agentic analytics specifically.",
-            "args": {
-              "query": "financial analytics"
-            },
-            "observation": "[d2] 2026-11-09 | Staff Software Engineer, Agentic Analytics - Cohere (already in the opportunity's evidence)\n    WHO ARE WE? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems. We’re training and deplo"
-          },
-          {
-            "n": 4,
-            "tool": "read",
-            "reasoning": "Read d1 to see details of the Senior Research Scientist, Model Evaluation role.",
-            "args": {
-              "doc_id": "d1",
-              "focus": "evaluation"
-            },
-            "observation": "[d1] Senior Research Scientist, Model Evaluation - Cohere\nhttps://jobs.ashbyhq.com/cohere/830c613b-d4bf-4673-ab33-46ccc12cc415\n... our customers. Cohere is a team of researchers, engineers, designers, and more, who are all passionate about their craft. We are a global technology company headquartered in Toronto with key offices in London, New York City, San Francisco, Montreal, Paris, Berlin and S"
-          },
-          {
-            "n": 5,
-            "tool": "search_web",
-            "reasoning": "Search for independent evidence of Cohere's work or benchmarks in financial analytics evaluation.",
-            "args": {
-              "query": "Cohere finance evaluation benchmark agent"
-            },
-            "observation": "error: search_web failed (HTTP 432 from https://api.tavily.com/search: {\"detail\":{\"error\":\"This request exceeds your plan's set usage limit. Pleas). Try a different action."
-          },
-          {
-            "n": 6,
-            "tool": "search_arxiv",
-            "reasoning": "Search arXiv to see if Cohere has published research or benchmarks on financial or agentic evaluation.",
-            "args": {
-              "query": "Cohere agent evaluation finance"
-            },
-            "observation": "[d6] 2026-09-30 | Minara Agent: A Finance-Native Runtime with Outcome-Gated Self-Improvement\n    Minara Agent: A Finance-Native Runtime with Outcome-Gated Self-Improvement Financial agents connect research, artifact production, and execution across sessions. These workflows require coherent authorization, persistent\n[d7] 2026-09-07 | An Indirect Behavioral-Level Examination of Brain Entanglement a"
-          },
-          {
-            "n": 7,
-            "tool": "read",
-            "reasoning": "Read the role responsibilities of Senior Research Scientist, Model Evaluation to see if domain evaluation benchmarks are mentioned.",
-            "args": {
-              "doc_id": "d1",
-              "focus": "responsibilities"
-            },
-            "observation": "[d1] Senior Research Scientist, Model Evaluation - Cohere\nhttps://jobs.ashbyhq.com/cohere/830c613b-d4bf-4673-ab33-46ccc12cc415\n...evelop new evaluation techniques that accurately reflect what models are already capable of, as well as set the agenda for what future models should be capable of. In this role, you are responsible for creating these next-generation evaluation methods and infrastructure"
-          },
-          {
-            "n": 8,
-            "tool": "finish",
-            "reasoning": "We have sufficient evidence from job descriptions showing active work on model evaluation and benchmarks.",
-            "args": {
-              "verdict": "corroborated"
-            },
-            "observation": "finished"
-          }
-        ],
-        "evidence": [],
-        "searches": 4,
-        "quotes_rejected": 0
-      }
-    },
-    {
-      "id": "0fc59cc5a8",
-      "lab": "Unattributed",
-      "tier": null,
-      "domain": "software_engineering",
-      "product": "rl_environment",
-      "score": 34,
-      "headline": "Stateful software development environment with terminal and compiler access where reward comes from verified test execution, designed for training long-horizon tool-calling agents.",
-      "buyer": "post-training / RL team",
-      "why_now": "The paper demonstrates that REINFORCE-K achieves top performance on long-horizon software agents, directly validating the need for scalable interactive execution environments.",
-      "opener": "Your research on REINFORCE-K highlights the exact scaling limits of long-horizon software agents in real tool environments. We build stateful software engineering RL environments with verifiable test harnesses that supply the reward signals needed for stable training.",
-      "confidence": "high",
-      "signal_count": 1,
-      "signals": [
-        {
-          "id": "2106123a49",
-          "url": "http://arxiv.org/abs/2612.27713v1",
-          "title": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling",
-          "published": "2026-12-17",
-          "source_type": "research_paper",
-          "origin": "arxiv",
-          "evidence_quote": "On long-horizon tool-calling agents in real software environments, a far harder task than reasoning, REINFORCE-K gives the best held-out result on a 35B mixture-of-experts model, and it keeps a weaker, dense 9B model training where a sample mask collapses.",
-          "observation": "The paper tests asynchronous reinforcement learning on long-horizon tool-calling agents operating in real software environments using 35B and 9B models.",
-          "inferred_need": "Suggests a demand for robust RL environments featuring interactive tools and software execution to train and evaluate long-horizon agentic capabilities.",
-          "specificity": 4,
-          "confidence": "high",
-          "disconfirming": "If the lab only evaluates models offline and never trains agents via reinforcement learning on live software environments.",
-          "score": 0.3437
-        }
-      ],
-      "deep_dive": {
-        "verdict": "inconclusive",
-        "claimed_verdict": "inconclusive",
-        "verdict_adjusted": false,
-        "summary": "While long-horizon software environments are actively researched, lack of direct lab attribution prevents firm corroboration.",
-        "finished": true,
-        "steps": [
-          {
-            "n": 1,
-            "tool": "search_web",
-            "reasoning": "Searching the web for the lab's technical blog posts or papers on long-horizon software agents and RL environments.",
-            "args": {
-              "query": "long-horizon tool-calling agents software development environment RL reward"
-            },
-            "observation": "error: search_web failed (HTTP 432 from https://api.tavily.com/search: {\"detail\":{\"error\":\"This request exceeds your plan's set usage limit. Pleas). Try a different action."
-          },
-          {
-            "n": 2,
-            "tool": "search_job_board",
-            "reasoning": "Since web search is unavailable due to an API limit, I will search the lab's open jobs directly for mentions of tool-calling and RL environments.",
-            "args": {
-              "query": "reinforcement learning tool calling environment"
-            },
-            "observation": "Unattributed has no public job-board feed. Use search_web instead."
-          },
-          {
-            "n": 3,
-            "tool": "search_arxiv",
-            "reasoning": "Since web and job searches are unavailable or failing, I will search arXiv for relevant papers by this lab on long-horizon software agents.",
-            "args": {
-              "query": "long-horizon software development environment RL"
-            },
-            "observation": "[d1] 2026-12-02 | ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents\n    ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents Coding agents are moving from issue-level fixes to long-horizon development, but training environments with real-project complexity, clear goal\n[d2] 2026-11-25 | EvoLink-Bench: A Benchmark for Evaluating Self-Evolving Agents"
-          },
-          {
-            "n": 4,
-            "tool": "read",
-            "reasoning": "Since search_web is unavailable due to rate limits and job board is empty, I will read the first arXiv paper to find relevant evidence.",
-            "args": {
-              "doc_id": "d1"
-            },
-            "observation": "[d1] ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents\nhttp://arxiv.org/abs/2612.03336v1\n...ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents Coding agents are moving from issue-level fixes to long-horizon development, but training environments with real-project complexity, clear goals, runnable workspaces, and reliable evaluation remain scarce"
-          },
-          {
-            "n": 5,
-            "tool": "read",
-            "reasoning": "I will read doc d1 to extract an exact quote supporting the need for stateful software development environments with test-based reward for coding agents.",
-            "args": {
-              "doc_id": "d1",
-              "focus": "training environments with real-project complexity"
-            },
-            "observation": "[d1] ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents\nhttp://arxiv.org/abs/2612.03336v1\n...ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents Coding agents are moving from issue-level fixes to long-horizon development, but training environments with real-project complexity, clear goals, runnable workspaces, and reliable evaluation remain scarce"
-          },
-          {
-            "n": 6,
-            "tool": "record_evidence",
-            "reasoning": "Record evidence from the paper showing the lab actively builds and uses stateful software development environments with test execution rewards for training coding agents.",
-            "args": {
-              "doc_id": "d1",
-              "quote": "training environments with real-project complexity, clear goals, runnable workspaces, and reliable evaluation remain scarce. We introduce ProgramGen, a scalable and efficient pipeline that turns real repositories into such environments",
-              "stance": "supports",
-              "verdict": "corroborated"
-            },
-            "observation": "REJECTED: this page never names Unattributed, so it isn't evidence about them."
-          },
-          {
-            "n": 7,
-            "tool": "finish",
-            "reasoning": "Since web search is exhausted and job boards failed, I will finish with an inconclusive verdict due to lack of direct lab attribution.",
-            "args": {
-              "verdict": "inconclusive"
-            },
-            "observation": "finished"
-          }
-        ],
-        "evidence": [],
-        "searches": 3,
-        "quotes_rejected": 0
-      }
-    },
-    {
-      "id": "6f80a62c72",
-      "lab": "Unattributed",
-      "tier": null,
-      "domain": "healthcare",
-      "product": "expert_decision_data",
-      "score": 34,
-      "headline": "Longitudinal clinical reasoning traces capturing what senior physicians observed, weighed, and rejected prior to subsequent findings being revealed.",
-      "buyer": "healthcare AI research team",
-      "why_now": "The introduction of ClinTRACE proves there is active demand for longitudinal clinical reasoning data that captures expert decision-making before outcomes are known.",
-      "opener": "The release of ClinTRACE underscores the critical need for pre-disclosure clinical reasoning traces in medical AI. We provide expert decision datasets capturing how senior practitioners weigh and discard differential diagnoses before new findings emerge.",
-      "confidence": "high",
-      "signal_count": 1,
-      "signals": [
-        {
-          "id": "99d792fcee",
-          "url": "http://arxiv.org/abs/2612.29148v1",
-          "title": "ClinTRACE: Benchmarking Clinical Reasoning as Evidence Accumulates",
-          "published": "2026-12-17",
-          "source_type": "research_paper",
-          "origin": "arxiv",
-          "evidence_quote": "To address this gap, we introduce ClinTRACE, a longitudinal clinical reasoning benchmark built from live, multi-expert discussions of real-world cases. Unlike retrospective rationales, these discussions capture physicians' reasoning before subsequent findings are revealed",
-          "observation": "The paper introduces ClinTRACE, a longitudinal clinical reasoning benchmark capturing multi-expert discussions of real-world cases before findings are revealed.",
-          "inferred_need": "Suggests a demand for expert decision data representing time-aligned clinical reasoning traces to train and evaluate models on professional judgment.",
-          "specificity": 4,
-          "confidence": "high",
-          "disconfirming": "If the lab is exclusively focused on retrospective administrative data and does not train models on prospective clinical judgment.",
-          "score": 0.3437
+          "score": 0.3561
         }
       ]
     },
     {
-      "id": "88e2a8c412",
+      "id": "e8ce7e32bb",
       "lab": "Unattributed",
       "tier": null,
       "domain": "software_engineering",
-      "product": "expert_decision_data",
-      "score": 34,
-      "headline": "Multi-turn software engineering expert decision traces capturing active requirements elicitation, ambiguity resolution, and step-by-step verification.",
-      "buyer": "post-training / RL team",
-      "why_now": "The Ask2Solve pipeline proves that labs are investing in multi-turn software tasks that move beyond single-prompt coding to interactive requirement clarification.",
-      "opener": "Your Ask2Solve pipeline demonstrates the power of converting SWE tasks into verified multi-turn dialogues with simulated users. We supply expert decision data capturing how senior engineers navigate ambiguous requirements and iterative verification.",
-      "confidence": "high",
+      "product": "evaluation",
+      "score": 32,
+      "headline": "Multi-file software engineering evaluation benchmark comprising verified code repositories across seven languages requiring coordinated edits across at least three files and 150 removed lines with automated test execution.",
+      "buyer": "eval / benchmark team",
+      "why_now": "Frontier models experience a 17.2 to 32.8 point drop in Pass@1 when evaluated on multi-file tasks modifying three or more files compared to standard benchmarks.",
+      "opener": "Recent benchmark results show frontier models dropping 17.2 to 32.8 points in Pass@1 on multi-file tasks that modify three or more files across seven languages. We provide a standardized multi-file evaluation suite specifically built to measure this multi-file code editing bottleneck.",
+      "confidence": "medium",
       "signal_count": 1,
       "signals": [
         {
-          "id": "03cc5a2ec7",
-          "url": "http://arxiv.org/abs/2612.26814v1",
-          "title": "Ask2Solve: Teaching Coding Agents to Ask in Multi-Turn Conversations",
-          "published": "2026-12-16",
+          "id": "a8361e6a7e",
+          "url": "http://arxiv.org/abs/2612.30583v1",
+          "title": "DeeperSWE: Same Repository, Deeper Tasks for Coding Agents",
+          "published": "2026-12-18",
           "source_type": "research_paper",
           "origin": "arxiv",
-          "evidence_quote": "We present Ask2Solve, a pipeline that automatically converts SWE tasks into verified multi-turn conversations by moving the original requirement to a simulated user while preserving the original verification tests.",
-          "observation": "Researchers created an automated pipeline to synthesize 9,006 multi-turn software engineering dialogues with simulated user feedback and verification test harnesses.",
-          "inferred_need": "Suggests a demand for multi-turn expert decision data and interactive RL environments where coding agents practice active clarification, requirement elicitation, and step-by-step verification.",
-          "specificity": 4,
-          "confidence": "high",
-          "disconfirming": "If the lab only trains models on single-shot code generation datasets without multi-turn interactive workflows.",
-          "score": 0.3385
+          "evidence_quote": "For evaluation, we construct DeeperSWE, a multi-file benchmark of 64 tasks ($\\geq$ 3 modified files and $\\geq$ 150 removed lines across seven languages) expanded from challenging tasks across four benchmarks: all five frontier models drop by 17.2-32.8 points in Pass@1",
+          "observation": "Frontier models experience a 17.2 to 32.8 point drop in Pass@1 when evaluated on deeper, multi-file software engineering tasks modifying >= 3 files across 7 programming languages.",
+          "inferred_need": "Suggests frontier labs need more rigorous multi-file coding evaluations because existing repository-level benchmarks have become saturated with localized single-function fixes.",
+          "specificity": 5,
+          "confidence": "medium",
+          "disconfirming": "The lab already possesses private internal multi-file benchmarks and does not prioritize public or commercial SWE evaluations.",
+          "score": 0.3223
         }
       ]
     },
@@ -815,7 +826,7 @@
       "tier": "emerging",
       "domain": "software_engineering",
       "product": "rl_environment",
-      "score": 27,
+      "score": 26,
       "headline": "Stateful software engineering coding environment with automated test suites providing verifiable rewards for iterative code generation.",
       "buyer": "post-training / RL team",
       "why_now": "The team is actively designing and running large-scale RL post-training experiments including RL from verifiable rewards.",
@@ -836,7 +847,7 @@
           "specificity": 3,
           "confidence": "high",
           "disconfirming": "If Cohere is only running preference-based RLHF without verifiable rewards, this environment type is unneeded.",
-          "score": 0.1817
+          "score": 0.1789
         },
         {
           "id": "c97ded742f",
@@ -852,6 +863,37 @@
           "confidence": "high",
           "disconfirming": "If Cohere relies entirely on internally generated environments and refuses external vendor solutions, this opportunity is closed.",
           "score": 0.102
+        }
+      ]
+    },
+    {
+      "id": "e8c3303a64",
+      "lab": "Unattributed",
+      "tier": null,
+      "domain": "healthcare",
+      "product": "rl_environment",
+      "score": 26,
+      "headline": "Interactive patient history-taking RL environment with verifiable fact-uncovering rewards and simulated dynamic patient state transitions designed for GRPO and RLVR training.",
+      "buyer": "healthcare RL / post-training team",
+      "why_now": "Post-training teams are seeking to apply GRPO-RLVR to improve medical models' multi-turn question-asking and history-taking abilities.",
+      "opener": "With GRPO-RLVR identified as a key method to improve clinical question-asking during history taking, training requires environments with verifiable rewards. We provide stateful simulated patient environments specifically instrumented for RLVR reward verification based on uncovered diagnostic facts.",
+      "confidence": "medium",
+      "signal_count": 1,
+      "signals": [
+        {
+          "id": "c1d5179efb",
+          "url": "http://arxiv.org/abs/2612.30413v1",
+          "title": "Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents",
+          "published": "2026-12-18",
+          "source_type": "research_paper",
+          "origin": "arxiv",
+          "evidence_quote": "To this end, we propose techniques including better architectures (the hub) and applying post-training techniques through GRPO-RLVR (left for future work) to improve the doctor's question asking abilities.",
+          "observation": "Researchers note that medical agents struggle with multi-turn history taking and propose applying GRPO-RLVR post-training to train clinical models on question asking.",
+          "inferred_need": "Suggests a need for interactive clinical RL environments with verifiable reward functions to train agents on multi-turn diagnostic patient interviews.",
+          "specificity": 4,
+          "confidence": "medium",
+          "disconfirming": "The post-training team trains medical dialogue agents exclusively with SFT transcripts rather than reinforcement learning with verifiable rewards.",
+          "score": 0.2578
         }
       ]
     },
@@ -902,33 +944,48 @@
       ]
     },
     {
-      "id": "f77886a42d",
+      "id": "60bf7a83a8",
       "lab": "OpenAI",
       "tier": "frontier",
-      "domain": "site_reliability",
+      "domain": "software_engineering",
       "product": "evaluation",
-      "score": 25,
-      "headline": "Microservice site reliability evaluation suite measuring root cause analysis, diagnostic tool use, and code execution across live simulated incidents.",
-      "buyer": "Applied AI / Post-Training Alignment Team",
-      "why_now": "Recent academic research evaluated 13 hosted OpenAI models specifically on trajectory-level tool use, code execution, and root-cause analysis decisions during microservice troubleshooting.",
-      "opener": "A recent comparative paper evaluated 13 hosted OpenAI models on trajectory-level tool use, code execution, and model decisions during troubleshooting. We build specialized site reliability evaluation benchmarks designed to rigorously measure agentic diagnostic and code execution trajectories.",
-      "confidence": "low",
-      "signal_count": 1,
+      "score": 20,
+      "headline": "Multi-turn software engineering benchmark featuring full-repo codebases with verifiable execution test harnesses and rubric-graded intermediate reasoning steps.",
+      "buyer": "Post-training evaluations team",
+      "why_now": "The post-training team is seeking to build robust evaluations that measure capability progress and convert exposed failure modes into actionable training signals.",
+      "opener": "Saw your post-training team is actively hiring to build robust evaluations and environments that expose model failures and guide better training data. We provide professional-grade software engineering benchmarks that evaluate end-to-end execution and isolate exact points of multi-turn failure.",
+      "confidence": "high",
+      "signal_count": 2,
       "signals": [
         {
-          "id": "23b4245ead",
-          "url": "http://arxiv.org/abs/2612.24182v1",
-          "title": "Harness Matters: Code Execution versus Analytical Tools for Agentic Root Cause Analysis",
-          "published": "2026-12-15",
-          "source_type": "research_paper",
-          "origin": "arxiv",
-          "evidence_quote": "We evaluate 17 local models from seven families and 13 hosted models from OpenAI and Mistral, complementing accuracy with trajectory-level analyses of tool use, code execution, and model decisions.",
-          "observation": "The paper evaluates 13 hosted models from OpenAI alongside other systems on root cause analysis tasks involving tool use and code execution.",
-          "inferred_need": "Suggests a need for agentic benchmarks and evaluation environments to assess tool use and code execution capabilities in microservice troubleshooting.",
+          "id": "32b3b97117",
+          "url": "https://jobs.ashbyhq.com/openai/4acc3515-887f-4bc9-8c2a-00f36ae480c3",
+          "title": "Research Engineer/Research Scientist-Post Training - OpenAI",
+          "published": "2026-06-25",
+          "source_type": "job_posting",
+          "origin": "jobs",
+          "evidence_quote": "Build robust evaluations and environments that measure progress, expose model failures, and turn those findings into better training data, methods, and product experiences.",
+          "observation": "OpenAI is hiring for post-training roles tasked with building robust evaluations and environments to measure progress and expose model failures.",
+          "inferred_need": "Suggests a demand for professional-competence evaluations and interactive environments to measure and grade agentic capabilities.",
+          "specificity": 4,
+          "confidence": "high",
+          "disconfirming": "OpenAI is exclusively focused on custom internal benchmarks generated solely from their real-world product telemetry.",
+          "score": 0.12
+        },
+        {
+          "id": "33a019df2a",
+          "url": "https://jobs.ashbyhq.com/openai/4acc3515-887f-4bc9-8c2a-00f36ae480c3",
+          "title": "Research Engineer/Research Scientist-Post Training - OpenAI",
+          "published": "2026-06-25",
+          "source_type": "job_posting",
+          "origin": "jobs",
+          "evidence_quote": "Develop and improve post-training methods and systems, including reinforcement learning, data mixtures, synthetic data, reward signals, graders, and training pipelines.",
+          "observation": "The role involves developing post-training systems including reinforcement learning, synthetic data, reward signals, and graders.",
+          "inferred_need": "Suggests an internal requirement for advanced reward models and programmatic or rubric-based grading frameworks for reinforcement learning.",
           "specificity": 3,
-          "confidence": "low",
-          "disconfirming": "OpenAI does not consider site reliability or microservice troubleshooting a relevant target domain for model capability benchmarks.",
-          "score": 0.25
+          "confidence": "high",
+          "disconfirming": "The team only requires algorithmic reward modeling researchers and has no need for third-party evaluation harnesses or external grading logic.",
+          "score": 0.09
         }
       ]
     },
@@ -1005,7 +1062,7 @@
           "specificity": 3,
           "confidence": "high",
           "disconfirming": "If they have already built an internal evaluation framework that fully covers generalization and reward hacking detection, they will not buy external benchmarks.",
-          "score": 0.1817
+          "score": 0.1789
         }
       ]
     },
@@ -1037,37 +1094,6 @@
           "confidence": "high",
           "disconfirming": "Anthropic has already secured proprietary datasets from academic medical centers covering all biology tasks.",
           "score": 0.15
-        }
-      ]
-    },
-    {
-      "id": "60bf7a83a8",
-      "lab": "OpenAI",
-      "tier": "frontier",
-      "domain": "software_engineering",
-      "product": "evaluation",
-      "score": 12,
-      "headline": "Verifiable software engineering capability benchmark designed to expose multi-step tool-use and coding failure modes with programmatic environment state grading.",
-      "buyer": "Post-Training Evaluations Team",
-      "why_now": "OpenAI is hiring for post-training roles to build robust evaluations and environments that measure progress, expose model failures, and feed training pipelines.",
-      "opener": "Noticed that OpenAI is hiring to build robust evaluations and environments that expose model failures and turn findings into better training data. We develop verifiable, multi-step engineering benchmarks that systematically pinpoint failure modes in tool use and execution.",
-      "confidence": "high",
-      "signal_count": 1,
-      "signals": [
-        {
-          "id": "32b3b97117",
-          "url": "https://jobs.ashbyhq.com/openai/4acc3515-887f-4bc9-8c2a-00f36ae480c3",
-          "title": "Research Engineer/Research Scientist-Post Training - OpenAI",
-          "published": "2026-06-25",
-          "source_type": "job_posting",
-          "origin": "jobs",
-          "evidence_quote": "Build robust evaluations and environments that measure progress, expose model failures, and turn those findings into better training data, methods, and product experiences.",
-          "observation": "OpenAI is hiring for post-training roles tasked with building robust evaluations and environments to measure progress and expose model failures.",
-          "inferred_need": "Suggests a demand for professional-competence evaluations and interactive environments to measure and grade agentic capabilities.",
-          "specificity": 4,
-          "confidence": "high",
-          "disconfirming": "OpenAI's evaluation harness is deeply coupled with proprietary internal infrastructure that cannot incorporate externally authored benchmarks.",
-          "score": 0.12
         }
       ]
     },
