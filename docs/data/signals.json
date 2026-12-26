@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-25T06:39:37+00:00",
-    "run_url": "https://github.com/NiteeshPutla/lab-demand-radar/actions/runs/51741114526",
+    "generated_at": "2026-12-26T06:23:50+00:00",
+    "run_url": "https://github.com/NiteeshPutla/lab-demand-radar/actions/runs/51908729260",
     "model": "gemini-3.8-flash",
     "labs": [
       "OpenAI",
@@ -189,7 +189,7 @@
           "specificity": 4,
           "confidence": "high",
           "disconfirming": "OpenAI already has end-to-end proprietary infrastructure for computer use simulation and chooses strictly not to use external execution sandboxes.",
-          "score": 0.285
+          "score": 0.2807
         },
         {
           "id": "88135695f9",
@@ -269,98 +269,6 @@
       }
     },
     {
-      "id": "6be178cb16",
-      "lab": "OpenAI",
-      "tier": "frontier",
-      "domain": "software_engineering",
-      "product": "expert_decision_data",
-      "score": 35,
-      "headline": "Curated gold-set decision traces of senior engineers navigating ambiguous software security vulnerabilities and complex system failures to identify emerging autonomous risks.",
-      "buyer": "Model alignment and safety evaluation team",
-      "why_now": "OpenAI is hiring specialists to build human data campaigns and gold sets measuring emerging behaviors and autonomous risks.",
-      "opener": "I saw your team is spinning up human data campaigns to establish gold sets for measuring emerging behaviors and risks. We produce senior practitioner decision traces covering counterfactual actions and risk trade-offs to serve as high-signal evaluation baselines.",
-      "confidence": "high",
-      "signal_count": 1,
-      "signals": [
-        {
-          "id": "a83d576b5b",
-          "url": "https://jobs.ashbyhq.com/openai/b5a022bb-f7a5-47d9-b5e8-9d1575493dcf",
-          "title": "Model Policy Manager, Agentic Safety - OpenAI",
-          "published": "2026-11-20",
-          "source_type": "job_posting",
-          "origin": "jobs",
-          "evidence_quote": "Develop human data campaigns and gold sets to ground measurement and evaluation of emerging behaviors and risks.",
-          "observation": "OpenAI is hiring for roles requiring the development of human data campaigns and gold sets to measure and evaluate emerging behaviors and risks in autonomous models.",
-          "inferred_need": "Suggests a demand for expert decision data and human-annotated training traces to evaluate and mitigate long-horizon model alignment risks.",
-          "specificity": 3,
-          "confidence": "high",
-          "disconfirming": "The human data campaigns are strictly operationalized internally using their own dedicated in-house annotation pipelines.",
-          "score": 0.35
-        }
-      ],
-      "deep_dive": {
-        "verdict": "corroborated",
-        "claimed_verdict": "corroborated",
-        "verdict_adjusted": false,
-        "summary": "OpenAI actively hires for building evaluation pipelines and human data campaigns, corroborating the need for expert decision data and gold sets.",
-        "finished": true,
-        "steps": [
-          {
-            "n": 1,
-            "tool": "search_job_board",
-            "reasoning": "Search OpenAI job board for roles related to software engineering evaluation and expert decision traces to find direct evidence of their need.",
-            "args": {
-              "query": "software engineer evaluation gold set risk"
-            },
-            "observation": "[d1] 2025-05-30 | Software Engineer, Research Sandboxing - OpenAI\n    About the Team AI models need more than training compute: they need environments where they can run code, use tools, interact with software, and learn from the results. Our team builds the sandboxed compute platform that\n[d2] 2026-01-23 | Software Engineer, Research - Human Data - OpenAI\n    ABOUT THE TEAM OpenAI’s mission is to"
-          },
-          {
-            "n": 2,
-            "tool": "read",
-            "reasoning": "I will read the job description for the Research Human Data team to find specific evidence about human data campaigns and gold sets for evaluation.",
-            "args": {
-              "doc_id": "d2"
-            },
-            "observation": "[d2] Software Engineer, Research - Human Data - OpenAI\nhttps://jobs.ashbyhq.com/openai/4d6a5951-9838-434c-830a-22cb938ea228\n...ABOUT THE TEAM OpenAI’s mission is to ensure that artificial general intelligence (AGI) benefits all of humanity. A key part of achieving that mission is training models that deeply understand and reflect human preferences — the Human Data team is at the heart of that effo"
-          },
-          {
-            "n": 3,
-            "tool": "record_evidence",
-            "reasoning": "Record evidence from the Human Data job listing showing OpenAI builds feedback and evaluation pipelines for advanced models.",
-            "args": {
-              "doc_id": "d2",
-              "quote": "Build and maintain robust full-stack systems for feedback collection, data labeling, and evaluation pipelines, while maintaining high levels of security.",
-              "stance": "supports",
-              "verdict": "corroborated"
-            },
-            "observation": "VERIFIED and recorded (1 piece(s) of evidence so far)."
-          },
-          {
-            "n": 4,
-            "tool": "finish",
-            "reasoning": "We have recorded strong supporting evidence from OpenAI's job posting regarding data labeling and evaluation pipelines, so we can now finish and corroborate the opportunity.",
-            "args": {
-              "verdict": "corroborated"
-            },
-            "observation": "finished"
-          }
-        ],
-        "evidence": [
-          {
-            "url": "https://jobs.ashbyhq.com/openai/4d6a5951-9838-434c-830a-22cb938ea228",
-            "title": "Software Engineer, Research - Human Data - OpenAI",
-            "published": "2026-01-23",
-            "source_type": "job_posting",
-            "quote": "Build and maintain robust full-stack systems for feedback collection, data labeling, and evaluation pipelines, while maintaining high levels of security.",
-            "stance": "supports",
-            "note": ""
-          }
-        ],
-        "searches": 1,
-        "quotes_rejected": 0
-      }
-    },
-    {
       "id": "0fc59cc5a8",
       "lab": "Unattributed",
       "tier": null,
@@ -387,7 +295,7 @@
           "specificity": 4,
           "confidence": "high",
           "disconfirming": "If the researchers are entirely satisfied with self-generated synthetic environments and do not require expert hardware-stack debugging traces or verified reward setups.",
-          "score": 0.3545
+          "score": 0.3491
         }
       ],
       "deep_dive": {
@@ -457,7 +365,7 @@
           "specificity": 4,
           "confidence": "high",
           "disconfirming": "If the insight generation task is intended to be solved purely through unsupervised statistical pattern matching without clinical reasoning priors.",
-          "score": 0.3545
+          "score": 0.3491
         }
       ],
       "deep_dive": {
@@ -510,12 +418,104 @@
       }
     },
     {
+      "id": "6be178cb16",
+      "lab": "OpenAI",
+      "tier": "frontier",
+      "domain": "software_engineering",
+      "product": "expert_decision_data",
+      "score": 34,
+      "headline": "Curated gold-set decision traces of senior engineers navigating ambiguous software security vulnerabilities and complex system failures to identify emerging autonomous risks.",
+      "buyer": "Model alignment and safety evaluation team",
+      "why_now": "OpenAI is hiring specialists to build human data campaigns and gold sets measuring emerging behaviors and autonomous risks.",
+      "opener": "I saw your team is spinning up human data campaigns to establish gold sets for measuring emerging behaviors and risks. We produce senior practitioner decision traces covering counterfactual actions and risk trade-offs to serve as high-signal evaluation baselines.",
+      "confidence": "high",
+      "signal_count": 1,
+      "signals": [
+        {
+          "id": "a83d576b5b",
+          "url": "https://jobs.ashbyhq.com/openai/b5a022bb-f7a5-47d9-b5e8-9d1575493dcf",
+          "title": "Model Policy Manager, Agentic Safety - OpenAI",
+          "published": "2026-11-20",
+          "source_type": "job_posting",
+          "origin": "jobs",
+          "evidence_quote": "Develop human data campaigns and gold sets to ground measurement and evaluation of emerging behaviors and risks.",
+          "observation": "OpenAI is hiring for roles requiring the development of human data campaigns and gold sets to measure and evaluate emerging behaviors and risks in autonomous models.",
+          "inferred_need": "Suggests a demand for expert decision data and human-annotated training traces to evaluate and mitigate long-horizon model alignment risks.",
+          "specificity": 3,
+          "confidence": "high",
+          "disconfirming": "The human data campaigns are strictly operationalized internally using their own dedicated in-house annotation pipelines.",
+          "score": 0.3446
+        }
+      ],
+      "deep_dive": {
+        "verdict": "corroborated",
+        "claimed_verdict": "corroborated",
+        "verdict_adjusted": false,
+        "summary": "OpenAI actively hires for building evaluation pipelines and human data campaigns, corroborating the need for expert decision data and gold sets.",
+        "finished": true,
+        "steps": [
+          {
+            "n": 1,
+            "tool": "search_job_board",
+            "reasoning": "Search OpenAI job board for roles related to software engineering evaluation and expert decision traces to find direct evidence of their need.",
+            "args": {
+              "query": "software engineer evaluation gold set risk"
+            },
+            "observation": "[d1] 2025-05-30 | Software Engineer, Research Sandboxing - OpenAI\n    About the Team AI models need more than training compute: they need environments where they can run code, use tools, interact with software, and learn from the results. Our team builds the sandboxed compute platform that\n[d2] 2026-01-23 | Software Engineer, Research - Human Data - OpenAI\n    ABOUT THE TEAM OpenAI’s mission is to"
+          },
+          {
+            "n": 2,
+            "tool": "read",
+            "reasoning": "I will read the job description for the Research Human Data team to find specific evidence about human data campaigns and gold sets for evaluation.",
+            "args": {
+              "doc_id": "d2"
+            },
+            "observation": "[d2] Software Engineer, Research - Human Data - OpenAI\nhttps://jobs.ashbyhq.com/openai/4d6a5951-9838-434c-830a-22cb938ea228\n...ABOUT THE TEAM OpenAI’s mission is to ensure that artificial general intelligence (AGI) benefits all of humanity. A key part of achieving that mission is training models that deeply understand and reflect human preferences — the Human Data team is at the heart of that effo"
+          },
+          {
+            "n": 3,
+            "tool": "record_evidence",
+            "reasoning": "Record evidence from the Human Data job listing showing OpenAI builds feedback and evaluation pipelines for advanced models.",
+            "args": {
+              "doc_id": "d2",
+              "quote": "Build and maintain robust full-stack systems for feedback collection, data labeling, and evaluation pipelines, while maintaining high levels of security.",
+              "stance": "supports",
+              "verdict": "corroborated"
+            },
+            "observation": "VERIFIED and recorded (1 piece(s) of evidence so far)."
+          },
+          {
+            "n": 4,
+            "tool": "finish",
+            "reasoning": "We have recorded strong supporting evidence from OpenAI's job posting regarding data labeling and evaluation pipelines, so we can now finish and corroborate the opportunity.",
+            "args": {
+              "verdict": "corroborated"
+            },
+            "observation": "finished"
+          }
+        ],
+        "evidence": [
+          {
+            "url": "https://jobs.ashbyhq.com/openai/4d6a5951-9838-434c-830a-22cb938ea228",
+            "title": "Software Engineer, Research - Human Data - OpenAI",
+            "published": "2026-01-23",
+            "source_type": "job_posting",
+            "quote": "Build and maintain robust full-stack systems for feedback collection, data labeling, and evaluation pipelines, while maintaining high levels of security.",
+            "stance": "supports",
+            "note": ""
+          }
+        ],
+        "searches": 1,
+        "quotes_rejected": 0
+      }
+    },
+    {
       "id": "984fd06f06",
       "lab": "Unattributed",
       "tier": null,
       "domain": "legal",
       "product": "evaluation",
-      "score": 35,
+      "score": 34,
       "headline": "Professional-competence legal benchmark of contract allocation problems with solver-certified optima and complex constraint checking.",
       "buyer": "legal AI team",
       "why_now": "Your construction of a benchmark of 270 legal allocation problems with solver-certified optima proves the value of rigorous constraint-following evaluation.",
@@ -536,7 +536,7 @@
           "specificity": 4,
           "confidence": "high",
           "disconfirming": "If the legal allocation benchmark is treated as a one-off academic artifact rather than an ongoing evaluation requirement.",
-          "score": 0.3491
+          "score": 0.3437
         }
       ],
       "deep_dive": {
@@ -615,7 +615,7 @@
           "specificity": 4,
           "confidence": "high",
           "disconfirming": "If their financial agent evaluation harness is already fully scoped and populated with proprietary internal test cases, they will not need external evaluation data.",
-          "score": 0.3348
+          "score": 0.3297
         }
       ]
     },
@@ -625,7 +625,7 @@
       "tier": null,
       "domain": "software_engineering",
       "product": "expert_decision_data",
-      "score": 27,
+      "score": 26,
       "headline": "Expert decision traces of senior engineers optimizing agent harnesses and multi-turn tool use across held-out tasks.",
       "buyer": "scaling / post-training team",
       "why_now": "Your evaluation of Claude Opus 5 shows notable RSI lift across held-out tasks, indicating an active focus on improving multi-turn agent harnesses.",
@@ -646,7 +646,7 @@
           "specificity": 3,
           "confidence": "high",
           "disconfirming": "If the model's recursive self-improvement loop relies exclusively on fully automated online self-play without any human expert traces.",
-          "score": 0.2659
+          "score": 0.2618
         }
       ]
     },
@@ -656,7 +656,7 @@
       "tier": null,
       "domain": "software_engineering",
       "product": "evaluation",
-      "score": 27,
+      "score": 26,
       "headline": "Professional-competence benchmark measuring generalization and recursive self-improvement performance across terminal, environment learning, and software engineering tasks.",
       "buyer": "evaluation / safety team",
       "why_now": "Your findings reveal uneven generalization for GPT-5.5 on held-out tasks during recursive self-improvement, highlighting a need for rigorous evaluation frameworks.",
@@ -677,7 +677,7 @@
           "specificity": 3,
           "confidence": "high",
           "disconfirming": "If the lab already maintains an internal proprietary benchmark suite covering all held-out RSI task domains.",
-          "score": 0.2659
+          "score": 0.2618
         }
       ]
     },
@@ -708,7 +708,7 @@
           "specificity": 3,
           "confidence": "high",
           "disconfirming": "If the lab's internal evaluation pipeline already covers all required enterprise domains with proprietary test sets.",
-          "score": 0.2618
+          "score": 0.2578
         }
       ]
     },
@@ -785,7 +785,7 @@
           "specificity": 3,
           "confidence": "high",
           "disconfirming": "If Cohere is only running preference-based RLHF without verifiable rewards, this environment type is unneeded.",
-          "score": 0.1682
+          "score": 0.1657
         },
         {
           "id": "c97ded742f",
@@ -923,7 +923,7 @@
           "specificity": 3,
           "confidence": "high",
           "disconfirming": "If they have already built an internal evaluation framework that fully covers generalization and reward hacking detection, they will not buy external benchmarks.",
-          "score": 0.1682
+          "score": 0.1657
         }
       ]
     },
