@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T06:23:50+00:00",
-    "run_url": "https://github.com/NiteeshPutla/lab-demand-radar/actions/runs/51908729260",
+    "generated_at": "2026-12-27T06:13:16+00:00",
+    "run_url": "https://github.com/NiteeshPutla/lab-demand-radar/actions/runs/52067326246",
     "model": "gemini-3.8-flash",
     "labs": [
       "OpenAI",
@@ -168,7 +168,7 @@
       "tier": "frontier",
       "domain": "software_engineering",
       "product": "rl_environment",
-      "score": 37,
+      "score": 36,
       "headline": "Interactive desktop OS and browser sandbox environment designed to surface edge-case failures across multi-step agent workflows with automated state verification rewards.",
       "buyer": "Agent evals and environments team",
       "why_now": "OpenAI is actively hiring to build evals and environments that expose agentic model failures to feed directly into training pipelines.",
@@ -189,7 +189,7 @@
           "specificity": 4,
           "confidence": "high",
           "disconfirming": "OpenAI already has end-to-end proprietary infrastructure for computer use simulation and chooses strictly not to use external execution sandboxes.",
-          "score": 0.2807
+          "score": 0.2764
         },
         {
           "id": "88135695f9",
@@ -269,155 +269,6 @@
       }
     },
     {
-      "id": "0fc59cc5a8",
-      "lab": "Unattributed",
-      "tier": null,
-      "domain": "software_engineering",
-      "product": "rl_environment",
-      "score": 35,
-      "headline": "Stateful GPU and NPU execution environment where reward comes from verified numerical discrepancy resolution across stacks, seeded with senior hardware debugging decision traces.",
-      "buyer": "post-training / RL team",
-      "why_now": "Your research demonstrates agents autonomously adapting environments and fixing cross-stack numerical discrepancies, signaling a direct need for interactive RL environments to train such workflows.",
-      "opener": "I saw your recent paper on agents autonomously diagnosing and fixing numerical discrepancy issues across GPU and NPU stacks. We build stateful RL environments seeded with senior debugging traces that provide verifiable rewards for cross-stack kernel repair.",
-      "confidence": "high",
-      "signal_count": 1,
-      "signals": [
-        {
-          "id": "61309257d9",
-          "url": "http://arxiv.org/abs/2612.41334v1",
-          "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
-          "published": "2026-12-24",
-          "source_type": "research_paper",
-          "origin": "arxiv",
-          "evidence_quote": "Given a single natural-language request, an agent can autonomously adapt both environments, run experiments, identify the cause, implement and verify a fix, and draft an upstream pull request.",
-          "observation": "Researchers developed an agent framework that autonomously diagnoses and fixes numerical discrepancy issues across GPU and NPU stacks by running experiments and submitting pull requests.",
-          "inferred_need": "Suggests a demand for realistic, interactive RL environments and expert decision traces in hardware/infrastructure engineering to train and evaluate agents on complex multi-environment debugging and cross-stack kernel repair.",
-          "specificity": 4,
-          "confidence": "high",
-          "disconfirming": "If the researchers are entirely satisfied with self-generated synthetic environments and do not require expert hardware-stack debugging traces or verified reward setups.",
-          "score": 0.3491
-        }
-      ],
-      "deep_dive": {
-        "verdict": "inconclusive",
-        "claimed_verdict": "inconclusive",
-        "verdict_adjusted": false,
-        "summary": "",
-        "finished": true,
-        "steps": [
-          {
-            "n": 1,
-            "tool": "search_job_board",
-            "reasoning": "Searching the job board for hardware debugging or RL environment roles to find internal evidence of need.",
-            "args": {
-              "query": "hardware debugging reinforcement learning execution"
-            },
-            "observation": "Unattributed has no public job-board feed. Use search_web instead."
-          },
-          {
-            "n": 2,
-            "tool": "search_web",
-            "reasoning": "Searching the web for the lab's technical blog posts or papers discussing hardware debugging and stateful execution environments.",
-            "args": {
-              "query": "hardware debugging reinforcement learning execution environment"
-            },
-            "observation": "error: search_web failed (HTTP 432 from https://api.tavily.com/search: {\"detail\":{\"error\":\"This request exceeds your plan's set usage limit. Pleas). Try a different action."
-          },
-          {
-            "n": 3,
-            "tool": "finish",
-            "reasoning": "Since search is unavailable due to plan limits, I will finish the task as inconclusive based on existing partial evidence.",
-            "args": {
-              "verdict": "inconclusive"
-            },
-            "observation": "finished"
-          }
-        ],
-        "evidence": [],
-        "searches": 2,
-        "quotes_rejected": 0
-      }
-    },
-    {
-      "id": "6f80a62c72",
-      "lab": "Unattributed",
-      "tier": null,
-      "domain": "healthcare",
-      "product": "expert_decision_data",
-      "score": 35,
-      "headline": "Expert decision data capturing senior clinician reasoning traces when identifying unusual EHR findings and generating single-case hypotheses.",
-      "buyer": "healthcare AI team",
-      "why_now": "Your introduction of the insight generation task for single hospital records highlights an acute need for clinical decision data to train anomaly interpretation.",
-      "opener": "Your paper introduces a single-case discovery task testing LLMs on electronic health record anomaly interpretation. We provide expert decision traces of clinicians identifying unusual hospital records and generating diagnostic hypotheses.",
-      "confidence": "high",
-      "signal_count": 1,
-      "signals": [
-        {
-          "id": "8ab4739467",
-          "url": "http://arxiv.org/abs/2612.41423v1",
-          "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
-          "published": "2026-12-24",
-          "source_type": "research_paper",
-          "origin": "arxiv",
-          "evidence_quote": "We introduce insight generation, a single-case discovery task testing whether LLMs, given only one hospital record and no cues, identify what is unusual and state implications, hypotheses, and research questions.",
-          "observation": "The paper introduces a task testing LLMs on identifying unusual aspects and generating insights from single-hospitalization electronic health record notes.",
-          "inferred_need": "Suggests a requirement for expert decision data and evaluations focused on diagnostic reasoning and clinical anomaly interpretation.",
-          "specificity": 4,
-          "confidence": "high",
-          "disconfirming": "If the insight generation task is intended to be solved purely through unsupervised statistical pattern matching without clinical reasoning priors.",
-          "score": 0.3491
-        }
-      ],
-      "deep_dive": {
-        "verdict": "inconclusive",
-        "claimed_verdict": "inconclusive",
-        "verdict_adjusted": false,
-        "summary": "",
-        "finished": true,
-        "steps": [
-          {
-            "n": 1,
-            "tool": "search_arxiv",
-            "reasoning": "Searching arXiv for clinical reasoning and EHR discovery papers to find the lab identity and their specific need for expert decision data.",
-            "args": {
-              "query": "clinical reasoning EHR discovery unusual findings LLM"
-            },
-            "observation": "no results."
-          },
-          {
-            "n": 2,
-            "tool": "search_web",
-            "reasoning": "Searching the web for the lab's recent publications on clinical reasoning and EHR discovery.",
-            "args": {
-              "query": "clinical reasoning EHR discovery unusual findings LLM insight generation"
-            },
-            "observation": "error: search_web failed (HTTP 432 from https://api.tavily.com/search: {\"detail\":{\"error\":\"This request exceeds your plan's set usage limit. Pleas). Try a different action."
-          },
-          {
-            "n": 3,
-            "tool": "search_job_board",
-            "reasoning": "Since web search is exhausted and arxiv returned no results, I will use search_job_board to look for clinical reasoning roles at the lab.",
-            "args": {
-              "query": "clinical reasoning EHR"
-            },
-            "observation": "Unattributed has no public job-board feed. Use search_web instead."
-          },
-          {
-            "n": 4,
-            "tool": "finish",
-            "reasoning": "Since search tools are exhausted or unavailable, I must conclude the investigation with an inconclusive verdict based on available signals.",
-            "args": {
-              "verdict": "inconclusive"
-            },
-            "observation": "finished"
-          }
-        ],
-        "evidence": [],
-        "searches": 3,
-        "quotes_rejected": 0
-      }
-    },
-    {
       "id": "6be178cb16",
       "lab": "OpenAI",
       "tier": "frontier",
@@ -444,7 +295,7 @@
           "specificity": 3,
           "confidence": "high",
           "disconfirming": "The human data campaigns are strictly operationalized internally using their own dedicated in-house annotation pipelines.",
-          "score": 0.3446
+          "score": 0.3393
         }
       ],
       "deep_dive": {
@@ -510,6 +361,155 @@
       }
     },
     {
+      "id": "0fc59cc5a8",
+      "lab": "Unattributed",
+      "tier": null,
+      "domain": "software_engineering",
+      "product": "rl_environment",
+      "score": 34,
+      "headline": "Stateful GPU and NPU execution environment where reward comes from verified numerical discrepancy resolution across stacks, seeded with senior hardware debugging decision traces.",
+      "buyer": "post-training / RL team",
+      "why_now": "Your research demonstrates agents autonomously adapting environments and fixing cross-stack numerical discrepancies, signaling a direct need for interactive RL environments to train such workflows.",
+      "opener": "I saw your recent paper on agents autonomously diagnosing and fixing numerical discrepancy issues across GPU and NPU stacks. We build stateful RL environments seeded with senior debugging traces that provide verifiable rewards for cross-stack kernel repair.",
+      "confidence": "high",
+      "signal_count": 1,
+      "signals": [
+        {
+          "id": "61309257d9",
+          "url": "http://arxiv.org/abs/2612.41334v1",
+          "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+          "published": "2026-12-24",
+          "source_type": "research_paper",
+          "origin": "arxiv",
+          "evidence_quote": "Given a single natural-language request, an agent can autonomously adapt both environments, run experiments, identify the cause, implement and verify a fix, and draft an upstream pull request.",
+          "observation": "Researchers developed an agent framework that autonomously diagnoses and fixes numerical discrepancy issues across GPU and NPU stacks by running experiments and submitting pull requests.",
+          "inferred_need": "Suggests a demand for realistic, interactive RL environments and expert decision traces in hardware/infrastructure engineering to train and evaluate agents on complex multi-environment debugging and cross-stack kernel repair.",
+          "specificity": 4,
+          "confidence": "high",
+          "disconfirming": "If the researchers are entirely satisfied with self-generated synthetic environments and do not require expert hardware-stack debugging traces or verified reward setups.",
+          "score": 0.3437
+        }
+      ],
+      "deep_dive": {
+        "verdict": "inconclusive",
+        "claimed_verdict": "inconclusive",
+        "verdict_adjusted": false,
+        "summary": "",
+        "finished": true,
+        "steps": [
+          {
+            "n": 1,
+            "tool": "search_job_board",
+            "reasoning": "Searching the job board for hardware debugging or RL environment roles to find internal evidence of need.",
+            "args": {
+              "query": "hardware debugging reinforcement learning execution"
+            },
+            "observation": "Unattributed has no public job-board feed. Use search_web instead."
+          },
+          {
+            "n": 2,
+            "tool": "search_web",
+            "reasoning": "Searching the web for the lab's technical blog posts or papers discussing hardware debugging and stateful execution environments.",
+            "args": {
+              "query": "hardware debugging reinforcement learning execution environment"
+            },
+            "observation": "error: search_web failed (HTTP 432 from https://api.tavily.com/search: {\"detail\":{\"error\":\"This request exceeds your plan's set usage limit. Pleas). Try a different action."
+          },
+          {
+            "n": 3,
+            "tool": "finish",
+            "reasoning": "Since search is unavailable due to plan limits, I will finish the task as inconclusive based on existing partial evidence.",
+            "args": {
+              "verdict": "inconclusive"
+            },
+            "observation": "finished"
+          }
+        ],
+        "evidence": [],
+        "searches": 2,
+        "quotes_rejected": 0
+      }
+    },
+    {
+      "id": "6f80a62c72",
+      "lab": "Unattributed",
+      "tier": null,
+      "domain": "healthcare",
+      "product": "expert_decision_data",
+      "score": 34,
+      "headline": "Expert decision data capturing senior clinician reasoning traces when identifying unusual EHR findings and generating single-case hypotheses.",
+      "buyer": "healthcare AI team",
+      "why_now": "Your introduction of the insight generation task for single hospital records highlights an acute need for clinical decision data to train anomaly interpretation.",
+      "opener": "Your paper introduces a single-case discovery task testing LLMs on electronic health record anomaly interpretation. We provide expert decision traces of clinicians identifying unusual hospital records and generating diagnostic hypotheses.",
+      "confidence": "high",
+      "signal_count": 1,
+      "signals": [
+        {
+          "id": "8ab4739467",
+          "url": "http://arxiv.org/abs/2612.41423v1",
+          "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
+          "published": "2026-12-24",
+          "source_type": "research_paper",
+          "origin": "arxiv",
+          "evidence_quote": "We introduce insight generation, a single-case discovery task testing whether LLMs, given only one hospital record and no cues, identify what is unusual and state implications, hypotheses, and research questions.",
+          "observation": "The paper introduces a task testing LLMs on identifying unusual aspects and generating insights from single-hospitalization electronic health record notes.",
+          "inferred_need": "Suggests a requirement for expert decision data and evaluations focused on diagnostic reasoning and clinical anomaly interpretation.",
+          "specificity": 4,
+          "confidence": "high",
+          "disconfirming": "If the insight generation task is intended to be solved purely through unsupervised statistical pattern matching without clinical reasoning priors.",
+          "score": 0.3437
+        }
+      ],
+      "deep_dive": {
+        "verdict": "inconclusive",
+        "claimed_verdict": "inconclusive",
+        "verdict_adjusted": false,
+        "summary": "",
+        "finished": true,
+        "steps": [
+          {
+            "n": 1,
+            "tool": "search_arxiv",
+            "reasoning": "Searching arXiv for clinical reasoning and EHR discovery papers to find the lab identity and their specific need for expert decision data.",
+            "args": {
+              "query": "clinical reasoning EHR discovery unusual findings LLM"
+            },
+            "observation": "no results."
+          },
+          {
+            "n": 2,
+            "tool": "search_web",
+            "reasoning": "Searching the web for the lab's recent publications on clinical reasoning and EHR discovery.",
+            "args": {
+              "query": "clinical reasoning EHR discovery unusual findings LLM insight generation"
+            },
+            "observation": "error: search_web failed (HTTP 432 from https://api.tavily.com/search: {\"detail\":{\"error\":\"This request exceeds your plan's set usage limit. Pleas). Try a different action."
+          },
+          {
+            "n": 3,
+            "tool": "search_job_board",
+            "reasoning": "Since web search is exhausted and arxiv returned no results, I will use search_job_board to look for clinical reasoning roles at the lab.",
+            "args": {
+              "query": "clinical reasoning EHR"
+            },
+            "observation": "Unattributed has no public job-board feed. Use search_web instead."
+          },
+          {
+            "n": 4,
+            "tool": "finish",
+            "reasoning": "Since search tools are exhausted or unavailable, I must conclude the investigation with an inconclusive verdict based on available signals.",
+            "args": {
+              "verdict": "inconclusive"
+            },
+            "observation": "finished"
+          }
+        ],
+        "evidence": [],
+        "searches": 3,
+        "quotes_rejected": 0
+      }
+    },
+    {
       "id": "984fd06f06",
       "lab": "Unattributed",
       "tier": null,
@@ -536,7 +536,7 @@
           "specificity": 4,
           "confidence": "high",
           "disconfirming": "If the legal allocation benchmark is treated as a one-off academic artifact rather than an ongoing evaluation requirement.",
-          "score": 0.3437
+          "score": 0.3385
         }
       ],
       "deep_dive": {
@@ -594,7 +594,7 @@
       "tier": "emerging",
       "domain": "finance",
       "product": "evaluation",
-      "score": 33,
+      "score": 32,
       "headline": "Professional-competence evaluation benchmark for financial analytics agents featuring ground-truth question sets, abstention cases, and result-level scoring.",
       "buyer": "evaluation / safety team",
       "why_now": "The team is building an evaluation harness to define correct behavior, correct-or-decline rates, and regression testing for analytics agents.",
@@ -615,7 +615,7 @@
           "specificity": 4,
           "confidence": "high",
           "disconfirming": "If their financial agent evaluation harness is already fully scoped and populated with proprietary internal test cases, they will not need external evaluation data.",
-          "score": 0.3297
+          "score": 0.3246
         }
       ]
     },
@@ -646,7 +646,7 @@
           "specificity": 3,
           "confidence": "high",
           "disconfirming": "If the model's recursive self-improvement loop relies exclusively on fully automated online self-play without any human expert traces.",
-          "score": 0.2618
+          "score": 0.2578
         }
       ]
     },
@@ -677,37 +677,6 @@
           "specificity": 3,
           "confidence": "high",
           "disconfirming": "If the lab already maintains an internal proprietary benchmark suite covering all held-out RSI task domains.",
-          "score": 0.2618
-        }
-      ]
-    },
-    {
-      "id": "a0971a1248",
-      "lab": "Unattributed",
-      "tier": null,
-      "domain": "workplace_collaboration",
-      "product": "evaluation",
-      "score": 26,
-      "headline": "Professional-competence benchmark measuring verifier quality and judgment accuracy across enterprise automation domains.",
-      "buyer": "post-training / alignment team",
-      "why_now": "Your AutomationBench evaluation emphasizes the importance of discriminativeness and verifier quality across six enterprise domains.",
-      "opener": "Your evaluation of S1bylSense across AutomationBench highlights the critical role of verifier quality and judgment accuracy. We build professional-competence benchmarks that measure expert-level performance in diverse enterprise domains.",
-      "confidence": "high",
-      "signal_count": 1,
-      "signals": [
-        {
-          "id": "0b8fbe93bb",
-          "url": "http://arxiv.org/abs/2612.39510v1",
-          "title": "S1bylSense: Recursive Verifier Improvement with System 1 as Compute Investor",
-          "published": "2026-12-23",
-          "source_type": "research_paper",
-          "origin": "arxiv",
-          "evidence_quote": "Across all six enterprise domains of AutomationBench, S1bylSense outperforms ground-truth-free baselines in discriminativeness and guidance quality and delivers top-tier judgment accuracy on a favorable quality-cost Pareto frontier",
-          "observation": "The paper evaluates verifier improvement and judgment accuracy across all six enterprise domains of AutomationBench.",
-          "inferred_need": "Suggests a field-wide need for benchmarks and evaluation methods that measure professional competence and verifier quality across diverse enterprise domains.",
-          "specificity": 3,
-          "confidence": "high",
-          "disconfirming": "If the lab's internal evaluation pipeline already covers all required enterprise domains with proprietary test sets.",
           "score": 0.2578
         }
       ]
@@ -785,7 +754,7 @@
           "specificity": 3,
           "confidence": "high",
           "disconfirming": "If Cohere is only running preference-based RLHF without verifiable rewards, this environment type is unneeded.",
-          "score": 0.1657
+          "score": 0.1631
         },
         {
           "id": "c97ded742f",
@@ -801,6 +770,37 @@
           "confidence": "high",
           "disconfirming": "If Cohere relies entirely on internally generated environments and refuses external vendor solutions, this opportunity is closed.",
           "score": 0.102
+        }
+      ]
+    },
+    {
+      "id": "a0971a1248",
+      "lab": "Unattributed",
+      "tier": null,
+      "domain": "workplace_collaboration",
+      "product": "evaluation",
+      "score": 25,
+      "headline": "Professional-competence benchmark measuring verifier quality and judgment accuracy across enterprise automation domains.",
+      "buyer": "post-training / alignment team",
+      "why_now": "Your AutomationBench evaluation emphasizes the importance of discriminativeness and verifier quality across six enterprise domains.",
+      "opener": "Your evaluation of S1bylSense across AutomationBench highlights the critical role of verifier quality and judgment accuracy. We build professional-competence benchmarks that measure expert-level performance in diverse enterprise domains.",
+      "confidence": "high",
+      "signal_count": 1,
+      "signals": [
+        {
+          "id": "0b8fbe93bb",
+          "url": "http://arxiv.org/abs/2612.39510v1",
+          "title": "S1bylSense: Recursive Verifier Improvement with System 1 as Compute Investor",
+          "published": "2026-12-23",
+          "source_type": "research_paper",
+          "origin": "arxiv",
+          "evidence_quote": "Across all six enterprise domains of AutomationBench, S1bylSense outperforms ground-truth-free baselines in discriminativeness and guidance quality and delivers top-tier judgment accuracy on a favorable quality-cost Pareto frontier",
+          "observation": "The paper evaluates verifier improvement and judgment accuracy across all six enterprise domains of AutomationBench.",
+          "inferred_need": "Suggests a field-wide need for benchmarks and evaluation methods that measure professional competence and verifier quality across diverse enterprise domains.",
+          "specificity": 3,
+          "confidence": "high",
+          "disconfirming": "If the lab's internal evaluation pipeline already covers all required enterprise domains with proprietary test sets.",
+          "score": 0.2539
         }
       ]
     },
@@ -902,7 +902,7 @@
       "tier": "emerging",
       "domain": "software_engineering",
       "product": "evaluation",
-      "score": 17,
+      "score": 16,
       "headline": "Held-out software engineering professional-competence evaluation benchmark designed to measure generalization and detect reward hacking.",
       "buyer": "post-training / RL team",
       "why_now": "The team needs to build held-out evaluations that measure generalization to unseen tasks and catch reward hacking and benchmark overfitting.",
@@ -923,7 +923,7 @@
           "specificity": 3,
           "confidence": "high",
           "disconfirming": "If they have already built an internal evaluation framework that fully covers generalization and reward hacking detection, they will not buy external benchmarks.",
-          "score": 0.1657
+          "score": 0.1631
         }
       ]
     },
