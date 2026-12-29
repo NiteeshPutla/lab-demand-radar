@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-28T07:08:56+00:00",
-    "run_url": "https://github.com/NiteeshPutla/lab-demand-radar/actions/runs/52245237975",
+    "generated_at": "2026-12-29T07:30:45+00:00",
+    "run_url": "https://github.com/NiteeshPutla/lab-demand-radar/actions/runs/52473314953",
     "model": "gemini-3.8-flash",
     "labs": [
       "OpenAI",
@@ -23,21 +23,21 @@
       "queries": 43,
       "documents": 232,
       "documents_after_filter": 22,
-      "signals_extracted": 24,
+      "signals_extracted": 25,
       "quotes_rejected": 0,
-      "attributions_corrected": 2,
+      "attributions_corrected": 0,
       "below_specificity": 0,
-      "signals_verified": 24,
-      "signals_mapped": 24,
-      "opportunities": 19,
+      "signals_verified": 25,
+      "signals_mapped": 25,
+      "opportunities": 18,
       "deep_dives": 5,
-      "agent_steps": 19,
-      "agent_searches": 10,
-      "agent_evidence_verified": 2,
+      "agent_steps": 30,
+      "agent_searches": 15,
+      "agent_evidence_verified": 0,
       "agent_quotes_rejected": 0,
-      "agent_corroborated": 2,
+      "agent_corroborated": 0,
       "agent_weakened": 0,
-      "agent_inconclusive": 3
+      "agent_inconclusive": 5
     },
     "errors": [
       {
@@ -163,6 +163,533 @@
   },
   "opportunities": [
     {
+      "id": "e8ce7e32bb",
+      "lab": "Unattributed",
+      "tier": null,
+      "domain": "software_engineering",
+      "product": "evaluation",
+      "score": 63,
+      "headline": "A cross-layer software engineering benchmark that jointly verifies interface, service, and persistence behavior for full-stack web reconstruction tasks.",
+      "buyer": "evaluations team",
+      "why_now": "The recent research paper introduces webProgramBench to evaluate cross-layer software reconstruction and highlights current frontier model failure rates.",
+      "opener": "I saw your recent work introducing webProgramBench for cross-layer software reconstruction evaluation. We build rigorous professional-competence benchmarks that verify full-stack interface, service, and persistence behavior.",
+      "confidence": "high",
+      "signal_count": 2,
+      "signals": [
+        {
+          "id": "3aa562a085",
+          "url": "http://arxiv.org/abs/2612.44359v1",
+          "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+          "published": "2026-12-28",
+          "source_type": "research_paper",
+          "origin": "arxiv",
+          "evidence_quote": "To evaluate task performance, we introduce a novel cross-layer protocol that jointly verifies interface, service, and persistence behavior, preventing frontend-only mocks from passing.",
+          "observation": "Researchers built webProgramBench, a benchmark verifying full-stack software reconstruction across interface, service, and persistence layers, showing current frontier LLMs fail to achieve near-complete reconstruction.",
+          "inferred_need": "Suggests demand for rigorous, multi-tier software engineering evaluations and stateful RL environments where agents must interactively explore live applications and generate verified backend, frontend, and database implementations.",
+          "specificity": 5,
+          "confidence": "high",
+          "disconfirming": "If the lab only cares about frontend mocking evaluations and does not require multi-tier backend verification.",
+          "score": 0.4431
+        },
+        {
+          "id": "138d56cf74",
+          "url": "http://arxiv.org/abs/2612.42872v1",
+          "title": "EVOTEST: Self-Evolving Agent for Test Suite Generation with Repository Context",
+          "published": "2026-12-26",
+          "source_type": "research_paper",
+          "origin": "arxiv",
+          "evidence_quote": "EVOTEST first constructs lightweight structural abstractions of repository entities and dependencies to provide explicit execution constraints and mitigate hallucinated test generation. It then employs a coverage-guided feedback module that transforms raw runtime coverage into structured exploration reports governed by control-flow constraints, enabling targeted exploration of previously uncovered execution paths.",
+          "observation": "Research paper proposes EVOTEST for test suite generation using structural repository abstractions and coverage-guided feedback to handle execution constraints and uncover paths.",
+          "inferred_need": "Suggests a need for specialized RL environments and evaluation benchmarks featuring repository-level software testing tasks with fine-grained execution feedback.",
+          "specificity": 4,
+          "confidence": "high",
+          "disconfirming": "If the lab focuses exclusively on runtime execution without needing specialized structural test evaluation benchmarks.",
+          "score": 0.3437
+        }
+      ],
+      "deep_dive": {
+        "verdict": "inconclusive",
+        "claimed_verdict": "inconclusive",
+        "verdict_adjusted": false,
+        "summary": "",
+        "finished": true,
+        "steps": [
+          {
+            "n": 1,
+            "tool": "search_web",
+            "reasoning": "Search the web to find the lab's blog post or paper discussing cross-layer software engineering evaluation benchmarks.",
+            "args": {
+              "query": "cross-layer software engineering benchmark interface service persistence"
+            },
+            "observation": "error: search_web failed (HTTP 432 from https://api.tavily.com/search: {\"detail\":{\"error\":\"This request exceeds your plan's set usage limit. Pleas). Try a different action."
+          },
+          {
+            "n": 2,
+            "tool": "search_arxiv",
+            "reasoning": "Since web search failed due to usage limits, I will search arXiv for the lab's software engineering benchmark papers to find independent evidence.",
+            "args": {
+              "query": "cross-layer protocol interface service persistence"
+            },
+            "observation": "[d1] 2026-12-28 | webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction? (already in the opportunity's evidence)\n    webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction? Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing "
+          },
+          {
+            "n": 3,
+            "tool": "read",
+            "reasoning": "Read the arXiv paper to find and record a quote supporting the software engineering evaluation offering.",
+            "args": {
+              "doc_id": "d1"
+            },
+            "observation": "[d1] webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?\nhttp://arxiv.org/abs/2612.44359v1\n...webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction? Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repositories, yet building comple"
+          },
+          {
+            "n": 4,
+            "tool": "record_evidence",
+            "reasoning": "Record evidence from the arXiv paper supporting the need for a cross-layer software engineering benchmark.",
+            "args": {
+              "doc_id": "d1",
+              "quote": "To evaluate task performance, we introduce a novel cross-layer protocol that jointly verifies interface, service, and persistence behavior, preventing frontend-",
+              "stance": "supports"
+            },
+            "observation": "REJECTED: this page is already part of the opportunity's evidence. Find an independent source."
+          },
+          {
+            "n": 5,
+            "tool": "search_arxiv",
+            "reasoning": "Since the arXiv result is already in the opportunity's evidence and search_web failed due to plan limits, I will search arXiv for related evaluation benchmarks in software engineering.",
+            "args": {
+              "query": "coding agents full-stack web reconstruction evaluation"
+            },
+            "observation": "[d2] 2026-12-21 | ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?\n    ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications? Coding agents have made substantial progress in bug fixing and feature development, yet their ability to independently build complete, real-world s\n[d3] 2026-05-22 | VISTA: An End-to-End Benchmark for Visual Spec-to-Web-App Coding A"
+          },
+          {
+            "n": 6,
+            "tool": "read",
+            "reasoning": "Read the abstract of the ProgramBench Pro paper to find independent first-hand evidence of the evaluation offering need.",
+            "args": {
+              "doc_id": "d2"
+            },
+            "observation": "[d2] ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?\nhttp://arxiv.org/abs/2612.33947v1\n...ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications? Coding agents have made substantial progress in bug fixing and feature development, yet their ability to independently build complete, real-world software remains insufficiently evaluated. Existing benchmarks eit"
+          },
+          {
+            "n": 7,
+            "tool": "record_evidence",
+            "reasoning": "Record independent supporting evidence from ProgramBench Pro regarding full-stack web and backend verification.",
+            "args": {
+              "doc_id": "d2",
+              "quote": "To close this gap, we introduce ProgramBench Pro, a benchmark of 37 mature applications spanning 5 categories: full-stack web, browser front-end, desktop document, desktop media, and terminal TUI.",
+              "stance": "supports"
+            },
+            "observation": "REJECTED: this page never names Unattributed, so it isn't evidence about them."
+          },
+          {
+            "n": 8,
+            "tool": "finish",
+            "reasoning": "Since our search budget and remaining steps are exhausted and we cannot find first-hand evidence for an unattributed lab, we must conclude the evaluation as inconclusive.",
+            "args": {
+              "verdict": "inconclusive"
+            },
+            "observation": "finished"
+          }
+        ],
+        "evidence": [],
+        "searches": 3,
+        "quotes_rejected": 0
+      }
+    },
+    {
+      "id": "0fc59cc5a8",
+      "lab": "Unattributed",
+      "tier": null,
+      "domain": "software_engineering",
+      "product": "rl_environment",
+      "score": 50,
+      "headline": "An interactive, multi-agent RL environment supporting collaborative self-play rollouts between supervisor and executor roles with verifiable rewards.",
+      "buyer": "post-training / RL team",
+      "why_now": "The paper proposes Collaborative Self-Play reinforcement learning where supervisor and executor models are alternately updated during training.",
+      "opener": "Your recent research on Collaborative Self-Play reinforcement learning outlines distinct update cycles for supervisor and executor models. We build stateful RL environments designed to support multi-agent collaboration with verifiable step-level rewards.",
+      "confidence": "high",
+      "signal_count": 2,
+      "signals": [
+        {
+          "id": "9878a6ea67",
+          "url": "http://arxiv.org/abs/2612.41976v1",
+          "title": "Real-Time Computer Use Agents with Asymmetric Self-Play",
+          "published": "2026-12-25",
+          "source_type": "research_paper",
+          "origin": "arxiv",
+          "evidence_quote": "To enhance model collaboration, we propose Collaborative Self-Play reinforcement learning (RL): each RL round collects collaborative rollouts, updates the supervisor with the executor frozen, and then updates the executor with the new supervisor frozen.",
+          "observation": "Researchers proposed Collaborative Self-Play reinforcement learning where a supervisor model and an executor model are alternately updated during RL training.",
+          "inferred_need": "Suggests a requirement for interactive, stateful RL environments supporting multi-agent collaboration with verifiable rewards and step penalties for computer use agents.",
+          "specificity": 4,
+          "confidence": "high",
+          "disconfirming": "If the lab's collaborative self-play setup relies solely on offline static datasets rather than interactive environments.",
+          "score": 0.3385
+        },
+        {
+          "id": "61309257d9",
+          "url": "http://arxiv.org/abs/2612.41334v1",
+          "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+          "published": "2026-12-24",
+          "source_type": "research_paper",
+          "origin": "arxiv",
+          "evidence_quote": "Given a single natural-language request, an agent can autonomously adapt both environments, run experiments, identify the cause, implement and verify a fix, and draft an upstream pull request.",
+          "observation": "Researchers developed an agent framework that autonomously diagnoses and fixes numerical discrepancy issues across GPU and NPU stacks by running experiments and submitting pull requests.",
+          "inferred_need": "Suggests a demand for realistic, interactive RL environments and expert decision traces in hardware/infrastructure engineering to train and evaluate agents on complex multi-environment debugging and cross-stack kernel repair.",
+          "specificity": 4,
+          "confidence": "medium",
+          "disconfirming": "If the cross-stack debugging research is entirely proof-of-concept and not currently scaling via reinforcement learning loops.",
+          "score": 0.25
+        }
+      ],
+      "deep_dive": {
+        "verdict": "inconclusive",
+        "claimed_verdict": "inconclusive",
+        "verdict_adjusted": false,
+        "summary": "Existing arXiv papers point towards collaborative self-play, but lack independent proof of building or needing this specific RL environment offering.",
+        "finished": true,
+        "steps": [
+          {
+            "n": 1,
+            "tool": "search_web",
+            "reasoning": "Searching the web for the lab's technical blog posts on multi-agent reinforcement learning and collaborative rollouts.",
+            "args": {
+              "query": "Collaborative Self-Play reinforcement learning supervisor executor rollouts"
+            },
+            "observation": "error: search_web failed (HTTP 432 from https://api.tavily.com/search: {\"detail\":{\"error\":\"This request exceeds your plan's set usage limit. Pleas). Try a different action."
+          },
+          {
+            "n": 2,
+            "tool": "search_arxiv",
+            "reasoning": "Since web search failed, I will use search_arxiv to find papers from the lab matching the collaborative self-play supervisor and executor role RL environment offering.",
+            "args": {
+              "query": "Collaborative Self-Play reinforcement learning supervisor executor rollouts"
+            },
+            "observation": "[d1] 2026-12-25 | Real-Time Computer Use Agents with Asymmetric Self-Play (already in the opportunity's evidence)\n    Real-Time Computer Use Agents with Asymmetric Self-Play Computer-use agents (CUAs) increasingly solve complex tasks, but inference latency limits their use in interactive and real-time environments, which keeps changing "
+          },
+          {
+            "n": 3,
+            "tool": "search_arxiv",
+            "reasoning": "Since search_web is unavailable and arxiv query returned a duplicate, I will try a different arxiv query for supervisor and executor roles in software engineering RL environments.",
+            "args": {
+              "query": "multi-agent reinforcement learning supervisor executor software engineering"
+            },
+            "observation": "no results."
+          },
+          {
+            "n": 4,
+            "tool": "finish",
+            "reasoning": "Since searches are exhausted and previous results do not yield independent first-hand evidence outside the opportunity, I will conclude the evaluation as inconclusive.",
+            "args": {
+              "verdict": "inconclusive"
+            },
+            "observation": "finished"
+          }
+        ],
+        "evidence": [],
+        "searches": 3,
+        "quotes_rejected": 0
+      }
+    },
+    {
+      "id": "0415d3011b",
+      "lab": "Unattributed",
+      "tier": null,
+      "domain": "healthcare",
+      "product": "evaluation",
+      "score": 47,
+      "headline": "A localized clinical medical benchmark comprising global-local adaptation scenarios developed with practicing physicians from tertiary hospitals.",
+      "buyer": "medical AI evaluation lead",
+      "why_now": "The lab recently released MedGlocal-Bench, developed with eight practicing physicians from Grade A tertiary hospitals, highlighting an ongoing focus on clinical guideline adaptation.",
+      "opener": "Congratulations on releasing MedGlocal-Bench with physicians from Grade A tertiary hospitals. We design expert-level medical evaluation benchmarks that measure complex clinical adaptation across jurisdictions.",
+      "confidence": "high",
+      "signal_count": 1,
+      "signals": [
+        {
+          "id": "e6984aedd5",
+          "url": "http://arxiv.org/abs/2612.44412v1",
+          "title": "MedGlocal-Bench: Evaluating LLM Adaptation to Chinese and International Healthcare Standards Across Languages",
+          "published": "2026-12-28",
+          "source_type": "eval_release",
+          "origin": "arxiv",
+          "evidence_quote": "We introduce MedGlocal-Bench, a Chinese-English benchmark for global-local adaptation in medical AI. Developed in collaboration with eight practicing physicians from Grade A tertiary hospitals, it comprises 983 scenarios across seven healthcare domains.",
+          "observation": "Researchers created a 983-scenario medical benchmark (MedGlocal-Bench) with physicians from Grade A tertiary hospitals to assess LLM decision adaptation to Chinese vs. international clinical guidelines across languages.",
+          "inferred_need": "Suggests a need for expert clinical decision data and localized medical evaluation benchmarks to train and verify models' adherence to jurisdiction-specific clinical guidelines across multiple languages.",
+          "specificity": 5,
+          "confidence": "high",
+          "disconfirming": "If the lab has already built all necessary internal clinical evaluation pipelines and requires no external benchmark data.",
+          "score": 0.4677
+        }
+      ],
+      "deep_dive": {
+        "verdict": "inconclusive",
+        "claimed_verdict": "inconclusive",
+        "verdict_adjusted": false,
+        "summary": "",
+        "finished": true,
+        "steps": [
+          {
+            "n": 1,
+            "tool": "search_web",
+            "reasoning": "Search the web to find independent evidence or official announcements related to the medical benchmark to corroborate the opportunity.",
+            "args": {
+              "query": "MedGlocal-Bench medical AI benchmark"
+            },
+            "observation": "error: search_web failed (HTTP 432 from https://api.tavily.com/search: {\"detail\":{\"error\":\"This request exceeds your plan's set usage limit. Pleas). Try a different action."
+          },
+          {
+            "n": 2,
+            "tool": "search_arxiv",
+            "reasoning": "Since web search is unavailable, I will use arXiv search to look for papers related to MedGlocal-Bench and clinical benchmarks.",
+            "args": {
+              "query": "MedGlocal-Bench medical AI"
+            },
+            "observation": "[d1] 2026-12-28 | MedGlocal-Bench: Evaluating LLM Adaptation to Chinese and International Healthcare Standards Across Languages (already in the opportunity's evidence)\n    MedGlocal-Bench: Evaluating LLM Adaptation to Chinese and International Healthcare Standards Across Languages Healthcare standards vary across jurisdictions, and the same clinical case may warrant different decisions dep"
+          },
+          {
+            "n": 3,
+            "tool": "read",
+            "reasoning": "Since search_arxiv already confirmed the benchmark paper from the existing evidence, I will read the paper details using its doc id to gather a quote for our evaluation offering.",
+            "args": {
+              "doc_id": "d1"
+            },
+            "observation": "[d1] MedGlocal-Bench: Evaluating LLM Adaptation to Chinese and International Healthcare Standards Across Languages\nhttp://arxiv.org/abs/2612.44412v1\n...MedGlocal-Bench: Evaluating LLM Adaptation to Chinese and International Healthcare Standards Across Languages Healthcare standards vary across jurisdictions, and the same clinical case may warrant different decisions depending on where care is deli"
+          },
+          {
+            "n": 4,
+            "tool": "record_evidence",
+            "reasoning": "I will record the exact quote from the arXiv paper describing the MedGlocal-Bench benchmark and its collaboration with physicians as strong supporting evidence for the evaluation offering.",
+            "args": {
+              "doc_id": "d1",
+              "quote": "We introduce MedGlocal-Bench, a Chinese-English benchmark for global-local adaptation in medical AI. Developed in collaboration with eight practicing physicians from Grade A tertiary hospitals, it comprises 983 scenarios across seven healthcare domains.",
+              "stance": "supports"
+            },
+            "observation": "REJECTED: this page is already part of the opportunity's evidence. Find an independent source."
+          },
+          {
+            "n": 5,
+            "tool": "search_arxiv",
+            "reasoning": "Since web search is unavailable, I will use search_arxiv to find other papers by the same authors or related to clinical medical benchmarks to find independent evidence.",
+            "args": {
+              "query": "global-local adaptation medical AI benchmark"
+            },
+            "observation": "[d1] 2026-12-28 | MedGlocal-Bench: Evaluating LLM Adaptation to Chinese and International Healthcare Standards Across Languages (already in the opportunity's evidence)\n    MedGlocal-Bench: Evaluating LLM Adaptation to Chinese and International Healthcare Standards Across Languages Healthcare standards vary across jurisdictions, and the same clinical case may warrant different decisions dep\n[d2] 20"
+          },
+          {
+            "n": 6,
+            "tool": "finish",
+            "reasoning": "Since search is exhausted and no independent sources are available, the opportunity is inconclusive.",
+            "args": {
+              "verdict": "inconclusive"
+            },
+            "observation": "finished"
+          }
+        ],
+        "evidence": [],
+        "searches": 3,
+        "quotes_rejected": 0
+      }
+    },
+    {
+      "id": "b684eaa089",
+      "lab": "Unattributed",
+      "tier": null,
+      "domain": "finance",
+      "product": "rl_environment",
+      "score": 44,
+      "headline": "A stateful financial simulation environment featuring adversarial fake-headline injection and volatile data streams with verifiable reward mechanics.",
+      "buyer": "post-training / RL team",
+      "why_now": "The research paper establishes a factorial evaluation protocol crossing control configurations with fake-headline injection and volatile synthetic simulations.",
+      "opener": "Your paper on factorial evaluation protocols for financial trading agents under fake-headline injection highlights the need for robust simulation environments. We build stateful RL environments with verifiable trading rewards under adversarial market conditions.",
+      "confidence": "high",
+      "signal_count": 1,
+      "signals": [
+        {
+          "id": "424b94481c",
+          "url": "http://arxiv.org/abs/2612.43316v1",
+          "title": "Who Watches the Trader? A Control Architecture and Factorial Simulation for LLM/Agentic AI Safety in Financial Decision-Making",
+          "published": "2026-12-27",
+          "source_type": "research_paper",
+          "origin": "arxiv",
+          "evidence_quote": "We define a factorial evaluation protocol crossing control configurations with clean, fake-headline injection, and stale-data-plus-volatility scenarios, and run it in a reproducible synthetic simulation",
+          "observation": "The paper outlines a factorial evaluation benchmark and synthetic simulation framework for measuring agentic AI safety and risk bounds in financial trading under adversarial conditions like fake-headline injection and stale data.",
+          "inferred_need": "Suggests a need for rigorous financial evaluation benchmarks and interactive simulation/RL environments that test autonomous trading agents against adversarial data injection, market volatility, and risk boundaries.",
+          "specificity": 5,
+          "confidence": "high",
+          "disconfirming": "If the lab's financial trading research is entirely theoretical and does not utilize interactive synthetic simulation environments.",
+          "score": 0.4363
+        }
+      ],
+      "deep_dive": {
+        "verdict": "inconclusive",
+        "claimed_verdict": "inconclusive",
+        "verdict_adjusted": false,
+        "summary": "Unable to verify independently due to API and search limitations.",
+        "finished": true,
+        "steps": [
+          {
+            "n": 1,
+            "tool": "search_web",
+            "reasoning": "Searching the web for the lab's financial simulation environment or related papers to find independent supporting evidence.",
+            "args": {
+              "query": "financial simulation environment adversarial fake-headline injection volatile data"
+            },
+            "observation": "error: search_web failed (HTTP 432 from https://api.tavily.com/search: {\"detail\":{\"error\":\"This request exceeds your plan's set usage limit. Pleas). Try a different action."
+          },
+          {
+            "n": 2,
+            "tool": "search_arxiv",
+            "reasoning": "Since web search is exhausted, I will use arXiv search to look for papers from this lab on financial simulation environments.",
+            "args": {
+              "query": "financial simulation environment adversarial fake-headline injection"
+            },
+            "observation": "no results."
+          },
+          {
+            "n": 3,
+            "tool": "search_arxiv",
+            "reasoning": "Searching the arXiv with a broader query to find papers related to financial RL environments and adversarial headlines.",
+            "args": {
+              "query": "financial simulation adversarial headline reinforcement learning"
+            },
+            "observation": "no results."
+          },
+          {
+            "n": 4,
+            "tool": "search_job_board",
+            "reasoning": "Since web search is exhausted and arxiv queries returned no results, I will search the lab's job board for roles requiring financial simulation environments or reinforcement learning.",
+            "args": {
+              "query": "financial simulation reinforcement learning"
+            },
+            "observation": "Unattributed has no public job-board feed. Use search_web instead."
+          },
+          {
+            "n": 5,
+            "tool": "finish",
+            "reasoning": "Since search and job boards are exhausted or unavailable, I will finish with an inconclusive verdict due to lack of accessible independent verification.",
+            "args": {
+              "verdict": "inconclusive"
+            },
+            "observation": "finished"
+          }
+        ],
+        "evidence": [],
+        "searches": 4,
+        "quotes_rejected": 0
+      }
+    },
+    {
+      "id": "88e2a8c412",
+      "lab": "Unattributed",
+      "tier": null,
+      "domain": "software_engineering",
+      "product": "expert_decision_data",
+      "score": 42,
+      "headline": "Expert software engineering decision traces and expert-written rubrics built around real agent failures on complex codebases.",
+      "buyer": "post-training / RL team",
+      "why_now": "The paper details post-training GLM-5.3 with reinforcement learning on professional single-request tasks paired with hidden expert rubrics.",
+      "opener": "I saw your post-training work on GLM-5.3 using expert-written rubrics and single-request tasks on real codebases. We supply expert decision traces—what senior engineers saw, weighed, and rejected—to train models on professional judgment.",
+      "confidence": "high",
+      "signal_count": 1,
+      "signals": [
+        {
+          "id": "23a369801c",
+          "url": "http://arxiv.org/abs/2612.42393v1",
+          "title": "Teaching Coding Agents Engineering Judgment",
+          "published": "2026-12-25",
+          "source_type": "research_paper",
+          "origin": "arxiv",
+          "evidence_quote": "We post-train GLM-5.3 with reinforcement learning on Surge AI's End-to-End Software Engineering dataset: 2,209 single-request tasks on 73 real codebases (1,838 prepared for training), each built by a professional engineer around a failure observed in real agent runs and paired with a hidden, expert-written rubric.",
+          "observation": "Researchers post-trained the GLM-5.3 model using reinforcement learning on a dataset of 2,209 single-request software engineering tasks paired with expert-written rubrics.",
+          "inferred_need": "Suggests a demand for expert decision data and RL environments incorporating professional software engineering judgment and rubric-based grading.",
+          "specificity": 5,
+          "confidence": "high",
+          "disconfirming": "If the lab creates all of its software engineering training data exclusively through automated synthesis without human expert traces.",
+          "score": 0.4231
+        }
+      ],
+      "deep_dive": {
+        "verdict": "inconclusive",
+        "claimed_verdict": "inconclusive",
+        "verdict_adjusted": false,
+        "summary": "",
+        "finished": true,
+        "steps": [
+          {
+            "n": 1,
+            "tool": "search_web",
+            "reasoning": "Searching the web for recent software engineering research or blog posts from major labs working on GLM-5 or similar agentic software engineering to check for RL data needs.",
+            "args": {
+              "query": "GLM-5 software engineering reinforcement learning agent codebase"
+            },
+            "observation": "error: search_web failed (HTTP 432 from https://api.tavily.com/search: {\"detail\":{\"error\":\"This request exceeds your plan's set usage limit. Pleas). Try a different action."
+          },
+          {
+            "n": 2,
+            "tool": "search_arxiv",
+            "reasoning": "Since web search is over budget limit, I will use arXiv search to look for papers related to the lab's software engineering agent datasets and RL decision traces.",
+            "args": {
+              "query": "GLM-5 software engineering reinforcement learning agent"
+            },
+            "observation": "[d1] 2026-02-17 | GLM-5: from Vibe Coding to Agentic Engineering\n    GLM-5: from Vibe Coding to Agentic Engineering We present GLM-5, a next-generation foundation model designed to transition the paradigm of vibe coding to agentic engineering. Building upon the agentic, reasoning, and cod"
+          },
+          {
+            "n": 3,
+            "tool": "read",
+            "reasoning": "I need to read the arXiv paper to find details on their expert decision data or RL environment needs for software engineering.",
+            "args": {
+              "doc_id": "d1",
+              "focus": "reinforcement learning"
+            },
+            "observation": "[d1] GLM-5: from Vibe Coding to Agentic Engineering\nhttp://arxiv.org/abs/2602.15763v2\n...ing to agentic engineering. Building upon the agentic, reasoning, and coding (ARC) capabilities of its predecessor, GLM-5 adopts DSA to significantly reduce training and inference costs while maintaining long-context fidelity. To advance model alignment and autonomy, we implement a new asynchronous reinforceme"
+          },
+          {
+            "n": 4,
+            "tool": "read",
+            "reasoning": "I need to read more of the GLM-5 paper to find specific mention of their needs for software engineering decision data or expert rubrics for agent reinforcement learning.",
+            "args": {
+              "doc_id": "d1",
+              "focus": "software engineering"
+            },
+            "observation": "[d1] GLM-5: from Vibe Coding to Agentic Engineering\nhttp://arxiv.org/abs/2602.15763v2\n...rn from complex, long-horizon interactions more effectively. Through these innovations, GLM-5 achieves state-of-the-art performance on major open benchmarks. Most critically, GLM-5 demonstrates unprecedented capability in real-world coding tasks, surpassing previous baselines in handling end-to-end software en"
+          },
+          {
+            "n": 5,
+            "tool": "read",
+            "reasoning": "I will read more of the GLM-5 paper to find specific mentions of reinforcement learning datasets and expert decision data for software engineering.",
+            "args": {
+              "doc_id": "d1",
+              "focus": "Surge AI or reinforcement learning"
+            },
+            "observation": "[d1] GLM-5: from Vibe Coding to Agentic Engineering\nhttp://arxiv.org/abs/2602.15763v2\n...GLM-5: from Vibe Coding to Agentic Engineering We present GLM-5, a next-generation foundation model designed to transition the paradigm of vibe coding to agentic engineering. Building upon the agentic, reasoning, and coding (ARC) capabilities of its predecessor, GLM-5 adopts DSA to significantly reduce trainin"
+          },
+          {
+            "n": 6,
+            "tool": "record_evidence",
+            "reasoning": "I will record evidence from the GLM-5 paper supporting the need for reinforcement learning and agentic software engineering capabilities.",
+            "args": {
+              "doc_id": "d1",
+              "quote": "To advance model alignment and autonomy, we implement a new asynchronous reinforcement learning infrastructure that drastically improves post-training efficiency by decoupling generation from training.",
+              "stance": "supports",
+              "verdict": "corroborated"
+            },
+            "observation": "REJECTED: this page never names Unattributed, so it isn't evidence about them."
+          },
+          {
+            "n": 7,
+            "tool": "finish",
+            "reasoning": "The previous quote was rejected because the paper's lab attribution was not explicitly matched, so I will finish with inconclusive as web search and record evidence limits are exhausted.",
+            "args": {
+              "verdict": "inconclusive"
+            },
+            "observation": "finished"
+          }
+        ],
+        "evidence": [],
+        "searches": 2,
+        "quotes_rejected": 0
+      }
+    },
+    {
       "id": "804bd24164",
       "lab": "OpenAI",
       "tier": "frontier",
@@ -189,7 +716,7 @@
           "specificity": 4,
           "confidence": "high",
           "disconfirming": "OpenAI already has end-to-end proprietary infrastructure for computer use simulation and chooses strictly not to use external execution sandboxes.",
-          "score": 0.2722
+          "score": 0.268
         },
         {
           "id": "88135695f9",
@@ -206,216 +733,7 @@
           "disconfirming": "OpenAI relies entirely on internally generated synthetic environments for all long-horizon RL workflows.",
           "score": 0.12
         }
-      ],
-      "deep_dive": {
-        "verdict": "corroborated",
-        "claimed_verdict": "corroborated",
-        "verdict_adjusted": false,
-        "summary": "",
-        "finished": true,
-        "steps": [
-          {
-            "n": 1,
-            "tool": "search_job_board",
-            "reasoning": "I will search OpenAI's job board for roles related to interactive environments and browser agents to find more first-hand evidence.",
-            "args": {
-              "query": "browser sandbox environment agent"
-            },
-            "observation": "[d1] 2026-10-19 | Agent Post-Training, Computer Use Research - OpenAI (already in the opportunity's evidence)\n    ABOUT THE TEAM The Agent Post-Training team creates the frontier agents OpenAI ships to the world. We are training the models behind our agents in Codex, ChatGPT, the API, and other frontier products: persistent, proacti\n[d2] 2026-05-15 | AI Systems Engineer, Codex Agents - OpenAI\n    "
-          },
-          {
-            "n": 2,
-            "tool": "read",
-            "reasoning": "I will read job document d2 to find details about building agent harnesses and environments.",
-            "args": {
-              "doc_id": "d2"
-            },
-            "observation": "[d2] AI Systems Engineer, Codex Agents - OpenAI\nhttps://jobs.ashbyhq.com/openai/de06790a-7243-4e33-a6f1-e7bd34009588\n...AI Systems Engineer - Codex Core Agents About The Team The Codex Core Agents team builds the agent harness that turns model capability into real-world action. We own the systems around the model: prompting and interpreting model outputs, executing actions safely in real environme"
-          },
-          {
-            "n": 3,
-            "tool": "record_evidence",
-            "reasoning": "Record evidence from d2 showing OpenAI builds sandboxing, orchestration, and execution loops for agents in development environments.",
-            "args": {
-              "doc_id": "d2",
-              "quote": "Build sandboxing, isolation, orchestration, state, and workflow infrastructure for agents operating in real development environments.",
-              "stance": "supports"
-            },
-            "observation": "VERIFIED and recorded (1 piece(s) of evidence so far)."
-          },
-          {
-            "n": 4,
-            "tool": "finish",
-            "reasoning": "I have successfully recorded a strong piece of evidence supporting the offering from an OpenAI job description.",
-            "args": {
-              "verdict": "corroborated"
-            },
-            "observation": "finished"
-          }
-        ],
-        "evidence": [
-          {
-            "url": "https://jobs.ashbyhq.com/openai/de06790a-7243-4e33-a6f1-e7bd34009588",
-            "title": "AI Systems Engineer, Codex Agents - OpenAI",
-            "published": "2026-05-15",
-            "source_type": "job_posting",
-            "quote": "Build sandboxing, isolation, orchestration, state, and workflow infrastructure for agents operating in real development environments.",
-            "stance": "supports",
-            "note": ""
-          }
-        ],
-        "searches": 1,
-        "quotes_rejected": 0
-      }
-    },
-    {
-      "id": "0fc59cc5a8",
-      "lab": "Unattributed",
-      "tier": null,
-      "domain": "software_engineering",
-      "product": "rl_environment",
-      "score": 34,
-      "headline": "Stateful GPU and NPU execution environment where reward comes from verified numerical discrepancy resolution across stacks, seeded with senior hardware debugging decision traces.",
-      "buyer": "post-training / RL team",
-      "why_now": "Your research demonstrates agents autonomously adapting environments and fixing cross-stack numerical discrepancies, signaling a direct need for interactive RL environments to train such workflows.",
-      "opener": "I saw your recent paper on agents autonomously diagnosing and fixing numerical discrepancy issues across GPU and NPU stacks. We build stateful RL environments seeded with senior debugging traces that provide verifiable rewards for cross-stack kernel repair.",
-      "confidence": "high",
-      "signal_count": 1,
-      "signals": [
-        {
-          "id": "61309257d9",
-          "url": "http://arxiv.org/abs/2612.41334v1",
-          "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
-          "published": "2026-12-24",
-          "source_type": "research_paper",
-          "origin": "arxiv",
-          "evidence_quote": "Given a single natural-language request, an agent can autonomously adapt both environments, run experiments, identify the cause, implement and verify a fix, and draft an upstream pull request.",
-          "observation": "Researchers developed an agent framework that autonomously diagnoses and fixes numerical discrepancy issues across GPU and NPU stacks by running experiments and submitting pull requests.",
-          "inferred_need": "Suggests a demand for realistic, interactive RL environments and expert decision traces in hardware/infrastructure engineering to train and evaluate agents on complex multi-environment debugging and cross-stack kernel repair.",
-          "specificity": 4,
-          "confidence": "high",
-          "disconfirming": "If the researchers are entirely satisfied with self-generated synthetic environments and do not require expert hardware-stack debugging traces or verified reward setups.",
-          "score": 0.3385
-        }
-      ],
-      "deep_dive": {
-        "verdict": "inconclusive",
-        "claimed_verdict": "inconclusive",
-        "verdict_adjusted": false,
-        "summary": "",
-        "finished": true,
-        "steps": [
-          {
-            "n": 1,
-            "tool": "search_job_board",
-            "reasoning": "Searching the job board for hardware debugging or RL environment roles to find internal evidence of need.",
-            "args": {
-              "query": "hardware debugging reinforcement learning execution"
-            },
-            "observation": "Unattributed has no public job-board feed. Use search_web instead."
-          },
-          {
-            "n": 2,
-            "tool": "search_web",
-            "reasoning": "Searching the web for the lab's technical blog posts or papers discussing hardware debugging and stateful execution environments.",
-            "args": {
-              "query": "hardware debugging reinforcement learning execution environment"
-            },
-            "observation": "error: search_web failed (HTTP 432 from https://api.tavily.com/search: {\"detail\":{\"error\":\"This request exceeds your plan's set usage limit. Pleas). Try a different action."
-          },
-          {
-            "n": 3,
-            "tool": "finish",
-            "reasoning": "Since search is unavailable due to plan limits, I will finish the task as inconclusive based on existing partial evidence.",
-            "args": {
-              "verdict": "inconclusive"
-            },
-            "observation": "finished"
-          }
-        ],
-        "evidence": [],
-        "searches": 2,
-        "quotes_rejected": 0
-      }
-    },
-    {
-      "id": "6f80a62c72",
-      "lab": "Unattributed",
-      "tier": null,
-      "domain": "healthcare",
-      "product": "expert_decision_data",
-      "score": 34,
-      "headline": "Expert decision data capturing senior clinician reasoning traces when identifying unusual EHR findings and generating single-case hypotheses.",
-      "buyer": "healthcare AI team",
-      "why_now": "Your introduction of the insight generation task for single hospital records highlights an acute need for clinical decision data to train anomaly interpretation.",
-      "opener": "Your paper introduces a single-case discovery task testing LLMs on electronic health record anomaly interpretation. We provide expert decision traces of clinicians identifying unusual hospital records and generating diagnostic hypotheses.",
-      "confidence": "high",
-      "signal_count": 1,
-      "signals": [
-        {
-          "id": "8ab4739467",
-          "url": "http://arxiv.org/abs/2612.41423v1",
-          "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
-          "published": "2026-12-24",
-          "source_type": "research_paper",
-          "origin": "arxiv",
-          "evidence_quote": "We introduce insight generation, a single-case discovery task testing whether LLMs, given only one hospital record and no cues, identify what is unusual and state implications, hypotheses, and research questions.",
-          "observation": "The paper introduces a task testing LLMs on identifying unusual aspects and generating insights from single-hospitalization electronic health record notes.",
-          "inferred_need": "Suggests a requirement for expert decision data and evaluations focused on diagnostic reasoning and clinical anomaly interpretation.",
-          "specificity": 4,
-          "confidence": "high",
-          "disconfirming": "If the insight generation task is intended to be solved purely through unsupervised statistical pattern matching without clinical reasoning priors.",
-          "score": 0.3385
-        }
-      ],
-      "deep_dive": {
-        "verdict": "inconclusive",
-        "claimed_verdict": "inconclusive",
-        "verdict_adjusted": false,
-        "summary": "",
-        "finished": true,
-        "steps": [
-          {
-            "n": 1,
-            "tool": "search_arxiv",
-            "reasoning": "Searching arXiv for clinical reasoning and EHR discovery papers to find the lab identity and their specific need for expert decision data.",
-            "args": {
-              "query": "clinical reasoning EHR discovery unusual findings LLM"
-            },
-            "observation": "no results."
-          },
-          {
-            "n": 2,
-            "tool": "search_web",
-            "reasoning": "Searching the web for the lab's recent publications on clinical reasoning and EHR discovery.",
-            "args": {
-              "query": "clinical reasoning EHR discovery unusual findings LLM insight generation"
-            },
-            "observation": "error: search_web failed (HTTP 432 from https://api.tavily.com/search: {\"detail\":{\"error\":\"This request exceeds your plan's set usage limit. Pleas). Try a different action."
-          },
-          {
-            "n": 3,
-            "tool": "search_job_board",
-            "reasoning": "Since web search is exhausted and arxiv returned no results, I will use search_job_board to look for clinical reasoning roles at the lab.",
-            "args": {
-              "query": "clinical reasoning EHR"
-            },
-            "observation": "Unattributed has no public job-board feed. Use search_web instead."
-          },
-          {
-            "n": 4,
-            "tool": "finish",
-            "reasoning": "Since search tools are exhausted or unavailable, I must conclude the investigation with an inconclusive verdict based on available signals.",
-            "args": {
-              "verdict": "inconclusive"
-            },
-            "observation": "finished"
-          }
-        ],
-        "evidence": [],
-        "searches": 3,
-        "quotes_rejected": 0
-      }
+      ]
     },
     {
       "id": "6be178cb16",
@@ -444,149 +762,9 @@
           "specificity": 3,
           "confidence": "high",
           "disconfirming": "The human data campaigns are strictly operationalized internally using their own dedicated in-house annotation pipelines.",
-          "score": 0.3342
+          "score": 0.329
         }
-      ],
-      "deep_dive": {
-        "verdict": "corroborated",
-        "claimed_verdict": "corroborated",
-        "verdict_adjusted": false,
-        "summary": "OpenAI actively hires for building evaluation pipelines and human data campaigns, corroborating the need for expert decision data and gold sets.",
-        "finished": true,
-        "steps": [
-          {
-            "n": 1,
-            "tool": "search_job_board",
-            "reasoning": "Search OpenAI job board for roles related to software engineering evaluation and expert decision traces to find direct evidence of their need.",
-            "args": {
-              "query": "software engineer evaluation gold set risk"
-            },
-            "observation": "[d1] 2025-05-30 | Software Engineer, Research Sandboxing - OpenAI\n    About the Team AI models need more than training compute: they need environments where they can run code, use tools, interact with software, and learn from the results. Our team builds the sandboxed compute platform that\n[d2] 2026-01-23 | Software Engineer, Research - Human Data - OpenAI\n    ABOUT THE TEAM OpenAI’s mission is to"
-          },
-          {
-            "n": 2,
-            "tool": "read",
-            "reasoning": "I will read the job description for the Research Human Data team to find specific evidence about human data campaigns and gold sets for evaluation.",
-            "args": {
-              "doc_id": "d2"
-            },
-            "observation": "[d2] Software Engineer, Research - Human Data - OpenAI\nhttps://jobs.ashbyhq.com/openai/4d6a5951-9838-434c-830a-22cb938ea228\n...ABOUT THE TEAM OpenAI’s mission is to ensure that artificial general intelligence (AGI) benefits all of humanity. A key part of achieving that mission is training models that deeply understand and reflect human preferences — the Human Data team is at the heart of that effo"
-          },
-          {
-            "n": 3,
-            "tool": "record_evidence",
-            "reasoning": "Record evidence from the Human Data job listing showing OpenAI builds feedback and evaluation pipelines for advanced models.",
-            "args": {
-              "doc_id": "d2",
-              "quote": "Build and maintain robust full-stack systems for feedback collection, data labeling, and evaluation pipelines, while maintaining high levels of security.",
-              "stance": "supports",
-              "verdict": "corroborated"
-            },
-            "observation": "VERIFIED and recorded (1 piece(s) of evidence so far)."
-          },
-          {
-            "n": 4,
-            "tool": "finish",
-            "reasoning": "We have recorded strong supporting evidence from OpenAI's job posting regarding data labeling and evaluation pipelines, so we can now finish and corroborate the opportunity.",
-            "args": {
-              "verdict": "corroborated"
-            },
-            "observation": "finished"
-          }
-        ],
-        "evidence": [
-          {
-            "url": "https://jobs.ashbyhq.com/openai/4d6a5951-9838-434c-830a-22cb938ea228",
-            "title": "Software Engineer, Research - Human Data - OpenAI",
-            "published": "2026-01-23",
-            "source_type": "job_posting",
-            "quote": "Build and maintain robust full-stack systems for feedback collection, data labeling, and evaluation pipelines, while maintaining high levels of security.",
-            "stance": "supports",
-            "note": ""
-          }
-        ],
-        "searches": 1,
-        "quotes_rejected": 0
-      }
-    },
-    {
-      "id": "984fd06f06",
-      "lab": "Unattributed",
-      "tier": null,
-      "domain": "legal",
-      "product": "evaluation",
-      "score": 33,
-      "headline": "Professional-competence legal benchmark of contract allocation problems with solver-certified optima and complex constraint checking.",
-      "buyer": "legal AI team",
-      "why_now": "Your construction of a benchmark of 270 legal allocation problems with solver-certified optima proves the value of rigorous constraint-following evaluation.",
-      "opener": "Your benchmark of 270 legal allocation problems using SEC contracts provides rigorous solver-certified optima. We build professional-competence legal benchmarks that measure complex constraint-following and resource allocation capabilities.",
-      "confidence": "high",
-      "signal_count": 1,
-      "signals": [
-        {
-          "id": "777ae86362",
-          "url": "http://arxiv.org/abs/2612.38286v1",
-          "title": "Towards Optimal Rule-Compliant Legal Decisions: Pairing Large Language Models with Numerical Solvers",
-          "published": "2026-12-23",
-          "source_type": "research_paper",
-          "origin": "arxiv",
-          "evidence_quote": "We build a benchmark of 270 legal allocation problems with solver-certified optima, including clauses from contracts filed with the US Securities and Exchange Commission and impossible, paraphrased and implicit-rule briefs.",
-          "observation": "The researchers constructed a benchmark of 270 legal allocation problems using SEC contracts and various brief types with solver-certified optima.",
-          "inferred_need": "Suggests a need for expert-level legal evaluation benchmarks that measure complex constraint-following and resource allocation capabilities.",
-          "specificity": 4,
-          "confidence": "high",
-          "disconfirming": "If the legal allocation benchmark is treated as a one-off academic artifact rather than an ongoing evaluation requirement.",
-          "score": 0.3333
-        }
-      ],
-      "deep_dive": {
-        "verdict": "inconclusive",
-        "claimed_verdict": "inconclusive",
-        "verdict_adjusted": false,
-        "summary": "The lab previously published on legal allocation benchmarks, but further first-hand verification is blocked by API limits.",
-        "finished": true,
-        "steps": [
-          {
-            "n": 1,
-            "tool": "search_web",
-            "reasoning": "Search the web to find the specific legal AI lab or project behind the benchmark paper to check their hiring or evaluation focus.",
-            "args": {
-              "query": "legal allocation problems benchmark contract clauses US Securities and Exchange"
-            },
-            "observation": "error: search_web failed (HTTP 432 from https://api.tavily.com/search: {\"detail\":{\"error\":\"This request exceeds your plan's set usage limit. Pleas). Try a different action."
-          },
-          {
-            "n": 2,
-            "tool": "search_arxiv",
-            "reasoning": "Since web search is unavailable due to an API limit, I will search the arXiv database to find first-hand evidence for the legal benchmark paper.",
-            "args": {
-              "query": "legal allocation problems benchmark contract clauses"
-            },
-            "observation": "[d1] 2026-12-23 | Towards Optimal Rule-Compliant Legal Decisions: Pairing Large Language Models with Numerical Solvers (already in the opportunity's evidence)\n    Towards Optimal Rule-Compliant Legal Decisions: Pairing Large Language Models with Numerical Solvers Many legal decisions allocate a limited budget under hard rules: which patents to analyse for freedom to operate, which"
-          },
-          {
-            "n": 3,
-            "tool": "search_job_board",
-            "reasoning": "Searching the job board for legal benchmark or solver roles to find independent evidence of the lab's need.",
-            "args": {
-              "query": "legal benchmark contract"
-            },
-            "observation": "Unattributed has no public job-board feed. Use search_web instead."
-          },
-          {
-            "n": 4,
-            "tool": "finish",
-            "reasoning": "Since search web is limited and job boards failed, I will finish with inconclusive as no further distinct sources are accessible.",
-            "args": {
-              "verdict": "inconclusive"
-            },
-            "observation": "finished"
-          }
-        ],
-        "evidence": [],
-        "searches": 3,
-        "quotes_rejected": 0
-      }
+      ]
     },
     {
       "id": "07b109c0e3",
@@ -594,7 +772,7 @@
       "tier": "emerging",
       "domain": "finance",
       "product": "evaluation",
-      "score": 32,
+      "score": 31,
       "headline": "Professional-competence evaluation benchmark for financial analytics agents featuring ground-truth question sets, abstention cases, and result-level scoring.",
       "buyer": "evaluation / safety team",
       "why_now": "The team is building an evaluation harness to define correct behavior, correct-or-decline rates, and regression testing for analytics agents.",
@@ -615,7 +793,7 @@
           "specificity": 4,
           "confidence": "high",
           "disconfirming": "If their financial agent evaluation harness is already fully scoped and populated with proprietary internal test cases, they will not need external evaluation data.",
-          "score": 0.3197
+          "score": 0.3148
         }
       ]
     },
@@ -671,7 +849,7 @@
       "tier": "emerging",
       "domain": "software_engineering",
       "product": "rl_environment",
-      "score": 25,
+      "score": 24,
       "headline": "Stateful software engineering coding environment with automated test suites providing verifiable rewards for iterative code generation.",
       "buyer": "post-training / RL team",
       "why_now": "The team is actively designing and running large-scale RL post-training experiments including RL from verifiable rewards.",
@@ -692,7 +870,7 @@
           "specificity": 3,
           "confidence": "high",
           "disconfirming": "If Cohere is only running preference-based RLHF without verifiable rewards, this environment type is unneeded.",
-          "score": 0.1606
+          "score": 0.1582
         },
         {
           "id": "c97ded742f",
@@ -708,99 +886,6 @@
           "confidence": "high",
           "disconfirming": "If Cohere relies entirely on internally generated environments and refuses external vendor solutions, this opportunity is closed.",
           "score": 0.102
-        }
-      ]
-    },
-    {
-      "id": "88e2a8c412",
-      "lab": "Unattributed",
-      "tier": null,
-      "domain": "software_engineering",
-      "product": "expert_decision_data",
-      "score": 25,
-      "headline": "Expert decision traces of senior engineers optimizing agent harnesses and multi-turn tool use across held-out tasks.",
-      "buyer": "scaling / post-training team",
-      "why_now": "Your evaluation of Claude Opus 5 shows notable RSI lift across held-out tasks, indicating an active focus on improving multi-turn agent harnesses.",
-      "opener": "Your evaluation notes a strong RSI lift for Claude Opus 5 across held-out tasks. We provide expert decision traces of senior engineers optimizing agent harnesses and multi-turn tool use to further boost these generalization metrics.",
-      "confidence": "high",
-      "signal_count": 1,
-      "signals": [
-        {
-          "id": "1a7e903162",
-          "url": "http://arxiv.org/abs/2612.41450v1",
-          "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-          "published": "2026-12-24",
-          "source_type": "research_paper",
-          "origin": "arxiv",
-          "evidence_quote": "Claude Opus 5 achieves an RSI lift of +8.33 percentage points (pp) across all held-out tasks.",
-          "observation": "Claude Opus 5 is evaluated on recursive self-improvement of agent harnesses using task trajectories across multiple domains.",
-          "inferred_need": "Suggests a need for expert decision data and evaluations focused on agent harness optimization and multi-turn tool use.",
-          "specificity": 3,
-          "confidence": "high",
-          "disconfirming": "If the model's recursive self-improvement loop relies exclusively on fully automated online self-play without any human expert traces.",
-          "score": 0.2539
-        }
-      ]
-    },
-    {
-      "id": "e8ce7e32bb",
-      "lab": "Unattributed",
-      "tier": null,
-      "domain": "software_engineering",
-      "product": "evaluation",
-      "score": 25,
-      "headline": "Professional-competence benchmark measuring generalization and recursive self-improvement performance across terminal, environment learning, and software engineering tasks.",
-      "buyer": "evaluation / safety team",
-      "why_now": "Your findings reveal uneven generalization for GPT-5.5 on held-out tasks during recursive self-improvement, highlighting a need for rigorous evaluation frameworks.",
-      "opener": "Your recent evaluation of GPT-5.5 highlights uneven generalization gains on held-out tasks during recursive self-improvement. We build professional-competence benchmarks that rigorously measure generalization across environment learning and software tasks.",
-      "confidence": "high",
-      "signal_count": 1,
-      "signals": [
-        {
-          "id": "e0fc412400",
-          "url": "http://arxiv.org/abs/2612.41450v1",
-          "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-          "published": "2026-12-24",
-          "source_type": "research_paper",
-          "origin": "arxiv",
-          "evidence_quote": "However, for GPT-5.5, the overall gain is small (+0.55 pp) and uneven: it improves on Science training tasks but loses 8.33 pp on held-out tasks",
-          "observation": "GPT-5.5 is tested on recursive self-improvement of agent harnesses using task trajectories across Terminal, Environment Learning, Software Engineering, and Science.",
-          "inferred_need": "Suggests a need for training environments and evaluation frameworks to improve generalization in recursive self-improvement loops.",
-          "specificity": 3,
-          "confidence": "high",
-          "disconfirming": "If the lab already maintains an internal proprietary benchmark suite covering all held-out RSI task domains.",
-          "score": 0.2539
-        }
-      ]
-    },
-    {
-      "id": "a0971a1248",
-      "lab": "Unattributed",
-      "tier": null,
-      "domain": "workplace_collaboration",
-      "product": "evaluation",
-      "score": 25,
-      "headline": "Professional-competence benchmark measuring verifier quality and judgment accuracy across enterprise automation domains.",
-      "buyer": "post-training / alignment team",
-      "why_now": "Your AutomationBench evaluation emphasizes the importance of discriminativeness and verifier quality across six enterprise domains.",
-      "opener": "Your evaluation of S1bylSense across AutomationBench highlights the critical role of verifier quality and judgment accuracy. We build professional-competence benchmarks that measure expert-level performance in diverse enterprise domains.",
-      "confidence": "high",
-      "signal_count": 1,
-      "signals": [
-        {
-          "id": "0b8fbe93bb",
-          "url": "http://arxiv.org/abs/2612.39510v1",
-          "title": "S1bylSense: Recursive Verifier Improvement with System 1 as Compute Investor",
-          "published": "2026-12-23",
-          "source_type": "research_paper",
-          "origin": "arxiv",
-          "evidence_quote": "Across all six enterprise domains of AutomationBench, S1bylSense outperforms ground-truth-free baselines in discriminativeness and guidance quality and delivers top-tier judgment accuracy on a favorable quality-cost Pareto frontier",
-          "observation": "The paper evaluates verifier improvement and judgment accuracy across all six enterprise domains of AutomationBench.",
-          "inferred_need": "Suggests a field-wide need for benchmarks and evaluation methods that measure professional competence and verifier quality across diverse enterprise domains.",
-          "specificity": 3,
-          "confidence": "high",
-          "disconfirming": "If the lab's internal evaluation pipeline already covers all required enterprise domains with proprietary test sets.",
-          "score": 0.25
         }
       ]
     },
@@ -923,7 +1008,7 @@
           "specificity": 3,
           "confidence": "high",
           "disconfirming": "If they have already built an internal evaluation framework that fully covers generalization and reward hacking detection, they will not buy external benchmarks.",
-          "score": 0.1606
+          "score": 0.1582
         }
       ]
     },
